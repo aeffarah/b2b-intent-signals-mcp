@@ -1,0 +1,256 @@
+{
+  "name": "Daily Municipal Pre-RFP Council Budget & SLED Contract Capture Alerts (Apify -> Slack/CRM)",
+  "nodes": [
+    {
+      "parameters": {
+        "content": "## Municipal Pre-RFP Council Budget & SLED Capture Alerts\n1. Set `APIFY_TOKEN` in your n8n environment variables (create a free token at https://console.apify.com/settings/integrations — includes 10 live preview items/run on Free tier).\n2. Set `SLACK_OR_CRM_WEBHOOK_URL` to your Slack Incoming Webhook, Clay Webhook table, or Salesforce/HubSpot SLED capture pipeline.\n3. Customize `cities` with any of 1,000+ Granicus Legistar municipality slugs (e.g. `seattle`, `boston`, `oakland`, `denver`, `columbus`, `chicago`, `nyc`, `austin`, `sanfrancisco`, `miamidade`) and optional `keywords` (e.g. `[\"solar\", \"cybersecurity\", \"software\"]`).\n4. `onlyNewSinceLastRun: true` tracks seen `MatterId` records in Apify Key-Value Store so you catch new capital appropriations 3–9 months before BidNet/SAM.gov RFPs.\n\n**Free 50-Row Sample Dataset (CSV & JSON):**\n- https://github.com/aeffarah/b2b-intent-signals-mcp/blob/main/samples/legistar-prerfp-municipal-radar-sample-50.csv\n- https://apify.com/thundy/legistar-prerfp-municipal-radar",
+        "height": 330,
+        "width": 660
+      },
+      "id": "c3300003-0001-4000-8000-000000000001",
+      "name": "Setup Instructions",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        180,
+        30
+      ]
+    },
+    {
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "hours",
+              "hoursInterval": 24,
+              "triggerAtHour": 6,
+              "triggerAtMinute": 30
+            }
+          ]
+        }
+      },
+      "id": "c3300003-0002-4000-8000-000000000002",
+      "name": "Daily 06:30 Schedule Trigger",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [
+        200,
+        400
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.apify.com/v2/acts/thundy~legistar-prerfp-municipal-radar/run-sync-get-dataset-items",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Authorization",
+              "value": "=Bearer {{ $env.APIFY_TOKEN }}"
+            },
+            {
+              "name": "Content-Type",
+              "value": "application/json"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "{\n  \"cities\": [\"seattle\", \"boston\", \"oakland\", \"denver\", \"columbus\"],\n  \"minPreRfpScore\": 25,\n  \"includeAttachments\": true,\n  \"onlyNewSinceLastRun\": true,\n  \"maxItems\": 100\n}",
+        "options": {
+          "timeout": 300000
+        }
+      },
+      "id": "c3300003-0003-4000-8000-000000000003",
+      "name": "Fetch New Municipal Pre-RFP Council Matters",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        460,
+        400
+      ]
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 2
+          },
+          "conditions": [
+            {
+              "id": "c3300003-0004-4000-8000-000000000041",
+              "leftValue": "={{ Boolean($json.preRfpScore >= 40 || ($json.estimatedDollarAmount && $json.estimatedDollarAmount >= 100000)) }}",
+              "rightValue": "",
+              "operator": {
+                "type": "boolean",
+                "operation": "true",
+                "singleValue": true
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "id": "c3300003-0004-4000-8000-000000000004",
+      "name": "Filter Score >= 40 or Budget >= $100k",
+      "type": "n8n-nodes-base.filter",
+      "typeVersion": 2.2,
+      "position": [
+        720,
+        400
+      ]
+    },
+    {
+      "parameters": {
+        "mode": "manual",
+        "duplicateItem": false,
+        "assignments": {
+          "assignments": [
+            {
+              "id": "c3300003-0005-4000-8000-000000000051",
+              "name": "formattedBudget",
+              "value": "={{ $json.estimatedDollarAmount ? '$' + $json.estimatedDollarAmount.toLocaleString() : 'Budget Unspecified in Title' }}",
+              "type": "string"
+            },
+            {
+              "id": "c3300003-0005-4000-8000-000000000052",
+              "name": "categoriesList",
+              "value": "={{ ($json.signalCategories || []).join(', ') || 'GENERAL_PROCUREMENT' }}",
+              "type": "string"
+            },
+            {
+              "id": "c3300003-0005-4000-8000-000000000053",
+              "name": "matchedTriggers",
+              "value": "={{ ($json.matchedSignals || []).join(' | ') }}",
+              "type": "string"
+            },
+            {
+              "id": "c3300003-0005-4000-8000-000000000054",
+              "name": "primaryAttachmentUrl",
+              "value": "={{ ($json.attachments && $json.attachments.length > 0) ? $json.attachments[0].url : ($json.matterUrl || '') }}",
+              "type": "string"
+            },
+            {
+              "id": "c3300003-0005-4000-8000-000000000055",
+              "name": "sledCaptureAlert",
+              "value": "={{ '🏛️ *[PRE-RFP ' + $json.preRfpScore + '/100]* *' + ($json.cityClient || '').toUpperCase() + '* — ' + ($json.estimatedDollarAmount ? '*$' + $json.estimatedDollarAmount.toLocaleString() + '*' : 'Budget TBD') + ' | Sector: `' + (($json.signalCategories || []).join(', ') || 'GENERAL_PROCUREMENT') + '` | Body: ' + ($json.bodyName || 'City Council') + ' | File: `' + ($json.matterFile || $json.matterId) + '` (' + ($json.matterStatus || 'In Committee') + ') | Agenda: ' + ($json.agendaDate || $json.introDate || 'Upcoming') + ' | Title: ' + ($json.title || '').slice(0, 280) + (($json.attachments && $json.attachments.length > 0) ? ' | Staff PDF: ' + $json.attachments[0].url : ' | Portal: ' + ($json.matterUrl || 'N/A')) }}",
+              "type": "string"
+            }
+          ]
+        },
+        "includeOtherFields": true,
+        "options": {}
+      },
+      "id": "c3300003-0005-4000-8000-000000000005",
+      "name": "Format SLED Capture Alert",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        980,
+        400
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "={{ $env.SLACK_OR_CRM_WEBHOOK_URL }}",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Content-Type",
+              "value": "application/json"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify({\n  text: $json.sledCaptureAlert,\n  formattedBudget: $json.formattedBudget,\n  categories: $json.categoriesList,\n  primaryAttachmentUrl: $json.primaryAttachmentUrl,\n  matter: $json\n}) }}",
+        "options": {}
+      },
+      "id": "c3300003-0006-4000-8000-000000000006",
+      "name": "Send SLED Capture Alert to Slack or CRM Webhook",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        1260,
+        400
+      ]
+    }
+  ],
+  "connections": {
+    "Daily 06:30 Schedule Trigger": {
+      "main": [
+        [
+          {
+            "node": "Fetch New Municipal Pre-RFP Council Matters",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Fetch New Municipal Pre-RFP Council Matters": {
+      "main": [
+        [
+          {
+            "node": "Filter Score >= 40 or Budget >= $100k",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Filter Score >= 40 or Budget >= $100k": {
+      "main": [
+        [
+          {
+            "node": "Format SLED Capture Alert",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Format SLED Capture Alert": {
+      "main": [
+        [
+          {
+            "node": "Send SLED Capture Alert to Slack or CRM Webhook",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "meta": {
+    "templateCredsSetupCompleted": false
+  },
+  "tags": [
+    {
+      "name": "government-contracts"
+    },
+    {
+      "name": "rfp"
+    },
+    {
+      "name": "sled"
+    },
+    {
+      "name": "b2b-intent-signals"
+    },
+    {
+      "name": "sales"
+    }
+  ]
+}
