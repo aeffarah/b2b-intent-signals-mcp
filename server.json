@@ -1,0 +1,46 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
+  "name": "io.github.aeffarah/b2b-intent-signals-mcp",
+  "title": "B2B Intent Signals Radar (HIPAA, Pre-RFP, SaaS Churn & CMS M&A)",
+  "description": "B2B buying signals: HIPAA breaches + DMARC, municipal pre-RFPs, SaaS churn & CMS M&A NPI phones.",
+  "version": "1.0.0",
+  "websiteUrl": "https://apify.com/thundy",
+  "repository": {
+    "url": "https://github.com/aeffarah/b2b-intent-signals-mcp",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registryType": "npm",
+      "registryBaseUrl": "https://registry.npmjs.org",
+      "identifier": "b2b-intent-signals-mcp",
+      "version": "1.0.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "APIFY_TOKEN",
+          "description": "Apify API token from https://console.apify.com/settings/integrations (free tier includes 10 preview leads per run).",
+          "isRequired": true,
+          "isSecret": true,
+          "format": "string"
+        }
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com?tools=thundy/hipaa-breach-security-radar,thundy/legistar-prerfp-municipal-radar,thundy/saas-marketplace-churn-radar,thundy/cms-healthcare-ma-npi-radar",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer <APIFY_TOKEN> from https://console.apify.com/settings/integrations",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}

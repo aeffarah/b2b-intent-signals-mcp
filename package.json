@@ -1,0 +1,54 @@
+{
+  "name": "b2b-intent-signals-mcp",
+  "version": "1.0.0",
+  "description": "Zero-dependency MCP server & RevOps toolkit for high-intent B2B buying signals: HIPAA & State AG data breaches + live DMARC posture, municipal pre-RFP government contract budgets, SaaS competitor churn reviews, and CMS healthcare M&A + NPI executive phone numbers.",
+  "type": "module",
+  "mcpName": "io.github.aeffarah/b2b-intent-signals-mcp",
+  "main": "./bin/mcp-server.mjs",
+  "bin": {
+    "b2b-intent-signals-mcp": "./bin/mcp-server.mjs"
+  },
+  "files": [
+    "bin",
+    "workflows",
+    "server.json",
+    "smithery.yaml",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "start": "node ./bin/mcp-server.mjs",
+    "test": "node --test ./test/mcp-server.test.mjs"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/aeffarah/b2b-intent-signals-mcp.git"
+  },
+  "homepage": "https://github.com/aeffarah/b2b-intent-signals-mcp#readme",
+  "bugs": {
+    "url": "https://github.com/aeffarah/b2b-intent-signals-mcp/issues"
+  },
+  "author": "Andrew Effarah (https://apify.com/thundy)",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "mcp-server",
+    "b2b-leads",
+    "hipaa-breach",
+    "government-contracts",
+    "rfp",
+    "sled",
+    "cms-healthcare",
+    "npi",
+    "saas-churn",
+    "clay",
+    "n8n",
+    "apify",
+    "gtm-engineering",
+    "revops"
+  ]
+}
