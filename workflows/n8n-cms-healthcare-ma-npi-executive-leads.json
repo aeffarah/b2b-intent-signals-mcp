@@ -1,0 +1,256 @@
+{
+  "name": "Daily CMS Healthcare M&A, Fines & NPPES NPI Executive Direct-Phone Leads (Apify -> HubSpot/Slack/Sheets)",
+  "nodes": [
+    {
+      "parameters": {
+        "content": "## CMS Healthcare M&A (CHOW), Fines & NPI Direct-Phone Leads\n1. Set `APIFY_TOKEN` in your n8n environment variables (create a free token at https://console.apify.com/settings/integrations — includes 10 live preview leads/run on Free tier).\n2. Set `SLACK_OR_CRM_WEBHOOK_URL` to your HubSpot Private App/Workflow Webhook, Slack Incoming Webhook, Clay Webhook table, or Google Sheets Apps Script URL.\n3. Queries `SNF_CHOW` (Skilled Nursing Change of Ownership), `HOSPITAL_CHOW` (Hospital M&A), and `NURSING_HOME_PENALTIES` (CMS Fines), cross-joined in memory with NPPES NPI v2.1 Authorized Official names, titles & 10-digit phone numbers (`onlyNewSinceLastRun: true`).\n\n**Free 50-Row Sample Dataset (CSV & JSON):**\n- https://github.com/aeffarah/b2b-intent-signals-mcp/blob/main/samples/cms-healthcare-ma-npi-radar-sample-50.csv\n- https://apify.com/thundy/cms-healthcare-ma-npi-radar",
+        "height": 310,
+        "width": 650
+      },
+      "id": "b2200002-0001-4000-8000-000000000001",
+      "name": "Setup Instructions",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        180,
+        40
+      ]
+    },
+    {
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "hours",
+              "hoursInterval": 24,
+              "triggerAtHour": 7,
+              "triggerAtMinute": 30
+            }
+          ]
+        }
+      },
+      "id": "b2200002-0002-4000-8000-000000000002",
+      "name": "Daily 07:30 Schedule Trigger",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [
+        200,
+        390
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.apify.com/v2/acts/thundy~cms-healthcare-ma-npi-radar/run-sync-get-dataset-items",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Authorization",
+              "value": "=Bearer {{ $env.APIFY_TOKEN }}"
+            },
+            {
+              "name": "Content-Type",
+              "value": "application/json"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "{\n  \"signalTypes\": [\"SNF_CHOW\", \"HOSPITAL_CHOW\", \"NURSING_HOME_PENALTIES\"],\n  \"onlyNewSinceLastRun\": true,\n  \"maxItems\": 100\n}",
+        "options": {
+          "timeout": 300000
+        }
+      },
+      "id": "b2200002-0003-4000-8000-000000000003",
+      "name": "Fetch New CMS M&A & Fines + NPI Phones",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        460,
+        390
+      ]
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 2
+          },
+          "conditions": [
+            {
+              "id": "b2200002-0004-4000-8000-000000000041",
+              "leftValue": "={{ Boolean($json.authorizedOfficialPhone) }}",
+              "rightValue": "",
+              "operator": {
+                "type": "boolean",
+                "operation": "true",
+                "singleValue": true
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "id": "b2200002-0004-4000-8000-000000000004",
+      "name": "Filter Has Direct Executive Phone",
+      "type": "n8n-nodes-base.filter",
+      "typeVersion": 2.2,
+      "position": [
+        720,
+        390
+      ]
+    },
+    {
+      "parameters": {
+        "mode": "manual",
+        "duplicateItem": false,
+        "assignments": {
+          "assignments": [
+            {
+              "id": "b2200002-0005-4000-8000-000000000051",
+              "name": "facilityDisplayName",
+              "value": "={{ $json.dbaName && $json.dbaName !== $json.organizationName ? $json.dbaName + ' (' + $json.organizationName + ')' : $json.organizationName }}",
+              "type": "string"
+            },
+            {
+              "id": "b2200002-0005-4000-8000-000000000052",
+              "name": "locationDisplay",
+              "value": "={{ [$json.city, $json.state].filter(Boolean).join(', ') || 'US' }}",
+              "type": "string"
+            },
+            {
+              "id": "b2200002-0005-4000-8000-000000000053",
+              "name": "triggerHeadline",
+              "value": "={{ $json.signalType === 'NURSING_HOME_PENALTIES' ? 'CMS Civil Monetary Penalty' + ($json.penaltyFineAmount ? ' ($' + $json.penaltyFineAmount.toLocaleString() + ')' : '') : ($json.signalType === 'HOSPITAL_CHOW' ? 'Hospital Change of Ownership (M&A)' : 'Skilled Nursing Change of Ownership (M&A)') + ($json.sellerOrganizationName ? ' from ' + $json.sellerOrganizationName : '') }}",
+              "type": "string"
+            },
+            {
+              "id": "b2200002-0005-4000-8000-000000000054",
+              "name": "executiveContactSummary",
+              "value": "={{ ($json.authorizedOfficialName || 'Authorized Official') + ($json.authorizedOfficialTitle ? ', ' + $json.authorizedOfficialTitle : '') + ' — ' + $json.authorizedOfficialPhone }}",
+              "type": "string"
+            },
+            {
+              "id": "b2200002-0005-4000-8000-000000000055",
+              "name": "executiveLeadCard",
+              "value": "={{ '🏥 *[' + $json.signalType + ']* ' + ($json.dbaName && $json.dbaName !== $json.organizationName ? $json.dbaName + ' (`' + $json.organizationName + '`)' : $json.organizationName) + ' — ' + ([$json.city, $json.state].filter(Boolean).join(', ') || 'US') + ($json.sellerOrganizationName ? ' | Seller: ' + $json.sellerOrganizationName : '') + ($json.penaltyFineAmount ? ' | CMS Fine: *$' + $json.penaltyFineAmount.toLocaleString() + '*' : '') + ' | Date: ' + ($json.effectiveOrPenaltyDate || 'Recent') + ' | Exec: *' + ($json.authorizedOfficialName || 'Authorized Official') + '*' + ($json.authorizedOfficialTitle ? ' (' + $json.authorizedOfficialTitle + ')' : '') + ' | Direct Phone: `' + $json.authorizedOfficialPhone + '`' + ($json.facilityPhone ? ' | Front Desk: `' + $json.facilityPhone + '`' : '') + ' | NPI: `' + ($json.npiNumber || 'N/A') + '` | CCN: `' + ($json.ccn || 'N/A') + '`' + ($json.taxonomyDescription ? ' | Taxonomy: ' + $json.taxonomyDescription : '') }}",
+              "type": "string"
+            }
+          ]
+        },
+        "includeOtherFields": true,
+        "options": {}
+      },
+      "id": "b2200002-0005-4000-8000-000000000005",
+      "name": "Format Ready-to-Call Executive Lead Card",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        980,
+        390
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "={{ $env.SLACK_OR_CRM_WEBHOOK_URL }}",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Content-Type",
+              "value": "application/json"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify({\n  text: $json.executiveLeadCard,\n  triggerHeadline: $json.triggerHeadline,\n  executiveContact: $json.executiveContactSummary,\n  lead: $json\n}) }}",
+        "options": {}
+      },
+      "id": "b2200002-0006-4000-8000-000000000006",
+      "name": "Send to HubSpot, Slack or Google Sheets Webhook",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        1260,
+        390
+      ]
+    }
+  ],
+  "connections": {
+    "Daily 07:30 Schedule Trigger": {
+      "main": [
+        [
+          {
+            "node": "Fetch New CMS M&A & Fines + NPI Phones",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Fetch New CMS M&A & Fines + NPI Phones": {
+      "main": [
+        [
+          {
+            "node": "Filter Has Direct Executive Phone",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Filter Has Direct Executive Phone": {
+      "main": [
+        [
+          {
+            "node": "Format Ready-to-Call Executive Lead Card",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Format Ready-to-Call Executive Lead Card": {
+      "main": [
+        [
+          {
+            "node": "Send to HubSpot, Slack or Google Sheets Webhook",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "meta": {
+    "templateCredsSetupCompleted": false
+  },
+  "tags": [
+    {
+      "name": "healthcare"
+    },
+    {
+      "name": "lead-generation"
+    },
+    {
+      "name": "npi"
+    },
+    {
+      "name": "b2b-intent-signals"
+    },
+    {
+      "name": "sales"
+    }
+  ]
+}
