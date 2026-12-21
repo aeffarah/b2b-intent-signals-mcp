@@ -1,0 +1,1278 @@
+[
+  {
+    "recordId": "legistar:seattle:17792",
+    "cityClient": "seattle",
+    "matterId": 17792,
+    "matterFile": "CB 121355",
+    "matterType": "Ordinance (Ord)",
+    "matterStatus": "Passed",
+    "bodyName": "City Clerk",
+    "introDate": "2026-12-09",
+    "agendaDate": "2026-12-15",
+    "lastModifiedUtc": "2026-12-17T23:38:12.697",
+    "title": "An ordinance appropriating money to pay certain claims for the week of November 30, 2026, through December 4, 2026, and ordering the payment thereof; and ratifying and confirming certain prior acts. — CB 121355",
+    "preRfpScore": 25,
+    "signalCategories": [
+      "GENERAL_PROCUREMENT"
+    ],
+    "matchedSignals": [
+      "Capital appropriation / funding"
+    ],
+    "estimatedDollarAmount": null,
+    "attachments": [],
+    "matterUrl": "https://seattle.legistar.com",
+    "scrapedAt": "2026-12-21T12:07:43.382Z"
+  },
+  {
+    "recordId": "legistar:seattle:17773",
+    "cityClient": "seattle",
+    "matterId": 17773,
+    "matterFile": "CB 121349",
+    "matterType": "Ordinance (Ord)",
+    "matterStatus": "Passed",
+    "bodyName": "City Clerk",
+    "introDate": "2026-12-02",
+    "agendaDate": "2026-12-08",
+    "lastModifiedUtc": "2026-12-10T17:49:57.653",
+    "title": "An ordinance appropriating money to pay certain claims for the week of November 23, 2026, through November 27, 2026, and ordering the payment thereof; and ratifying and confirming certain prior acts. — CB 121349",
+    "preRfpScore": 25,
+    "signalCategories": [
+      "GENERAL_PROCUREMENT"
+    ],
+    "matchedSignals": [
+      "Capital appropriation / funding"
+    ],
+    "estimatedDollarAmount": null,
+    "attachments": [],
+    "matterUrl": "https://seattle.legistar.com",
+    "scrapedAt": "2026-12-21T12:07:43.382Z"
+  },
+  {
+    "recordId": "legistar:seattle:17746",
+    "cityClient": "seattle",
+    "matterId": 17746,
+    "matterFile": "CB 121345",
+    "matterType": "Ordinance (Ord)",
+    "matterStatus": "Passed",
+    "bodyName": "City Clerk",
+    "introDate": "2026-11-25",
+    "agendaDate": "2026-12-01",
+    "lastModifiedUtc": "2026-12-10T17:56:22.497",
+    "title": "An ordinance appropriating money to pay certain claims for the week of November 16, 2026, through November 20, 2026, and ordering the payment thereof; and ratifying and confirming certain prior acts. — CB 121345",
+    "preRfpScore": 25,
+    "signalCategories": [
+      "GENERAL_PROCUREMENT"
+    ],
+    "matchedSignals": [
+      "Capital appropriation / funding"
+    ],
+    "estimatedDollarAmount": null,
+    "attachments": [],
+    "matterUrl": "https://seattle.legistar.com",
+    "scrapedAt": "2026-12-21T12:07:43.382Z"
+  },
+  {
+    "recordId": "legistar:seattle:17721",
+    "cityClient": "seattle",
+    "matterId": 17721,
+    "matterFile": "CB 121344",
+    "matterType": "Ordinance (Ord)",
+    "matterStatus": "Passed",
+    "bodyName": "City Clerk",
+    "introDate": "2026-11-17",
+    "agendaDate": "2026-12-01",
+    "lastModifiedUtc": "2026-12-18T21:22:03.07",
+    "title": "An ordinance appropriating money to pay certain claims for the week of November 9, 2026, through November 13, 2026, and ordering the payment thereof; and ratifying and confirming certain prior acts. — CB 121344",
+    "preRfpScore": 25,
+    "signalCategories": [
+      "GENERAL_PROCUREMENT"
+    ],
+    "matchedSignals": [
+      "Capital appropriation / funding"
+    ],
+    "estimatedDollarAmount": null,
+    "attachments": [],
+    "matterUrl": "https://seattle.legistar.com",
+    "scrapedAt": "2026-12-21T12:07:43.382Z"
+  },
+  {
+    "recordId": "legistar:seattle:17716",
+    "cityClient": "seattle",
+    "matterId": 17716,
+    "matterFile": "CB 121343",
+    "matterType": "Ordinance (Ord)",
+    "matterStatus": "Passed",
+    "bodyName": "City Clerk",
+    "introDate": "2026-11-10",
+    "agendaDate": "2026-11-20",
+    "lastModifiedUtc": "2026-12-12T00:26:16.58",
+    "title": "An ordinance appropriating money to pay certain claims for the week of November 2, 2026, through November 6, 2026, and ordering the payment thereof; and ratifying and confirming certain prior acts. — CB 121343",
+    "preRfpScore": 25,
+    "signalCategories": [
+      "GENERAL_PROCUREMENT"
+    ],
+    "matchedSignals": [
+      "Capital appropriation / funding"
+    ],
+    "estimatedDollarAmount": null,
+    "attachments": [],
+    "matterUrl": "https://seattle.legistar.com",
+    "scrapedAt": "2026-12-21T12:07:43.382Z"
+  },
+  {
+    "recordId": "legistar:seattle:17710",
+    "cityClient": "seattle",
+    "matterId": 17710,
+    "matterFile": "CB 121332",
+    "matterType": "Ordinance (Ord)",
+    "matterStatus": "Passed",
+    "bodyName": "City Clerk",
+    "introDate": "2026-11-03",
+    "agendaDate": "2026-11-10",
+    "lastModifiedUtc": "2026-11-24T19:16:25.45",
+    "title": "An ordinance appropriating money to pay certain claims for the week of October 26, 2026, through October 30, 2026, and ordering the payment thereof; and ratifying and confirming certain prior acts. — CB 121332",
+    "preRfpScore": 25,
+    "signalCategories": [
+      "GENERAL_PROCUREMENT"
+    ],
+    "matchedSignals": [
+      "Capital appropriation / funding"
+    ],
+    "estimatedDollarAmount": null,
+    "attachments": [],
+    "matterUrl": "https://seattle.legistar.com",
+    "scrapedAt": "2026-12-21T12:07:43.382Z"
+  },
+  {
+    "recordId": "legistar:seattle:17687",
+    "cityClient": "seattle",
+    "matterId": 17687,
+    "matterFile": "CB 121331",
+    "matterType": "Ordinance (Ord)",
+    "matterStatus": "Passed",
+    "bodyName": "City Clerk",
+    "introDate": "2026-10-28",
+    "agendaDate": "2026-11-10",
+    "lastModifiedUtc": "2026-11-24T19:16:02.28",
+    "title": "An ordinance appropriating money to pay certain claims for the week of October 19, 2026, through October 23, 2026, and ordering the payment thereof; and ratifying and confirming certain prior acts. — CB 121331",
+    "preRfpScore": 25,
+    "signalCategories": [
+      "GENERAL_PROCUREMENT"
+    ],
+    "matchedSignals": [
+      "Capital appropriation / funding"
+    ],
+    "estimatedDollarAmount": null,
+    "attachments": [],
+    "matterUrl": "https://seattle.legistar.com",
+    "scrapedAt": "2026-12-21T12:07:43.382Z"
+  },
+  {
+    "recordId": "legistar:seattle:17674",
+    "cityClient": "seattle",
+    "matterId": 17674,
+    "matterFile": "CB 121330",
+    "matterType": "Ordinance (Ord)",
+    "matterStatus": "Passed",
+    "bodyName": "City Clerk",
+    "introDate": "2026-10-21",
+    "agendaDate": "2026-11-10",
+    "lastModifiedUtc": "2026-11-24T19:15:38.19",
+    "title": "An ordinance appropriating money to pay certain claims for the week of October 12, 2026, through October 16, 2026, and ordering the payment thereof; and ratifying and confirming certain prior acts. — CB 121330",
+    "preRfpScore": 25,
+    "signalCategories": [
+      "GENERAL_PROCUREMENT"
+    ],
+    "matchedSignals": [
+      "Capital appropriation / funding"
+    ],
+    "estimatedDollarAmount": null,
+    "attachments": [],
+    "matterUrl": "https://seattle.legistar.com",
+    "scrapedAt": "2026-12-21T12:07:43.382Z"
+  },
+  {
+    "recordId": "legistar:seattle:17676",
+    "cityClient": "seattle",
+    "matterId": 17676,
+    "matterFile": "CB 121346",
+    "matterType": "Council Bill (CB)",
+    "matterStatus": "Committee Agenda Ready",
+    "bodyName": "Transportation, Waterfront, and Seattle Center Committee",
+    "introDate": "2026-10-26",
+    "agendaDate": "2026-12-03",
+    "lastModifiedUtc": "2026-12-03T21:19:02.49",
+    "title": "An ordinance relating to the redevelopment and operation of Seattle Public Schools Memorial Stadium at Seattle Center; amending Section 3 of Ordinance 127222 to authorize the Seattle Center Director and City Budget Director to negotiate, for the Mayor’s signature, an operating and maintenance agreement with Memorial Stadium Redevelopment, LLC and Seattle School District No. 1 with a term of ten years; and superseding Attachment 2, Exhibit J of Ordinance 127222. — CB 121346",
+    "preRfpScore": 20,
+    "signalCategories": [],
+    "matchedSignals": [
+      "Contract / procurement action"
+    ],
+    "estimatedDollarAmount": null,
+    "attachments": [],
+    "matterUrl": "https://seattle.legistar.com",
+    "scrapedAt": "2026-12-21T12:07:43.382Z"
+  },
+  {
+    "recordId": "legistar:seattle:17790",
+    "cityClient": "seattle",
+    "matterId": 17790,
+    "matterFile": "Appt 03713",
+    "matterType": "Appointment (Appt)",
+    "matterStatus": "In Committee",
+    "bodyName": "Finance, Native Communities, and Tribal Governments Committee",
+    "introDate": "2026-12-08",
+    "agendaDate": null,
+    "lastModifiedUtc": "2026-12-15T23:21:33.13",
+    "title": "Appointment of Stephen Selam as member, Indigenous Advisory Council, for a term to July 31, 2028.",
+    "preRfpScore": 18,
+    "signalCategories": [
+      "CONSULTING_PROFESSIONAL"
+    ],
+    "matchedSignals": [
+      "Consulting / Professional Services signal"
+    ],
+    "estimatedDollarAmount": null,
+    "attachments": [],
+    "matterUrl": "https://seattle.legistar.com",
+    "scrapedAt": "2026-12-21T12:07:43.382Z"
+  },
+  {
+    "recordId": "legistar:boston:44020",
+    "cityClient": "boston",
+    "matterId": 44020,
+    "matterFile": "2026-2296",
+    "matterType": "Mayor Order",
+    "matterStatus": "Passed",
+    "bodyName": "City Council",
+    "introDate": "2026-12-08",
+    "agendaDate": "2026-12-09",
+    "lastModifiedUtc": "2026-12-10T21:07:08.53",
+    "title": "Message and order authorizing the City of Boston to accept and expend a grant of Five Hundred Thousand Dollars ($500,000.00) from the Massachusetts Department of Transportation, to be administered by the Boston Transportation Department, for the purpose of construction of Wood Avenue Safety Improvements in the Hyde Park section of the City of Boston.",
+    "preRfpScore": 36,
+    "signalCategories": [
+      "CONSTRUCTION_INFRA"
+    ],
+    "matchedSignals": [
+      "Construction / Civil Infrastructure signal",
+      "Dollar value detected ($500,000)"
+    ],
+    "estimatedDollarAmount": 500000,
+    "attachments": [],
+    "matterUrl": "https://boston.legistar.com",
+    "scrapedAt": "2026-12-21T12:07:54.656Z"
+  },
+  {
+    "recordId": "legistar:boston:44044",
+    "cityClient": "boston",
+    "matterId": 44044,
+    "matterFile": "2026-2323",
+    "matterType": "Council Legislative Resolution",
+    "matterStatus": "Passed",
+    "bodyName": "City Council",
+    "introDate": "2026-12-08",
+    "agendaDate": "2026-12-09",
+    "lastModifiedUtc": "2026-12-11T15:58:36.703",
+    "title": "Resolution in support of reinstating the $2 million to renovate the Blackstone Pool from the FY26-30 Capital Plan.",
+    "preRfpScore": 25,
+    "signalCategories": [
+      "GENERAL_PROCUREMENT"
+    ],
+    "matchedSignals": [
+      "Dollar value detected ($2,000,000)"
+    ],
+    "estimatedDollarAmount": 2000000,
+    "attachments": [],
+    "matterUrl": "https://boston.legistar.com",
+    "scrapedAt": "2026-12-21T12:07:54.656Z"
+  },
+  {
+    "recordId": "legistar:boston:44041",
+    "cityClient": "boston",
+    "matterId": 44041,
+    "matterFile": "2026-2321",
+    "matterType": "Council Legislative Resolution",
+    "matterStatus": "Filed",
+    "bodyName": "Committee on Ways and Means",
+    "introDate": "2026-12-08",
+    "agendaDate": "2026-12-09",
+    "lastModifiedUtc": "2026-12-15T15:24:43.4",
+    "title": "Resolution in support of a supplemental appropriation to restore the Office of Food Justice to its FY26 funding level.",
+    "preRfpScore": 25,
+    "signalCategories": [
+      "GENERAL_PROCUREMENT"
+    ],
+    "matchedSignals": [
+      "Capital appropriation / funding"
+    ],
+    "estimatedDollarAmount": null,
+    "attachments": [],
+    "matterUrl": "https://boston.legistar.com",
+    "scrapedAt": "2026-12-21T12:07:54.656Z"
+  },
+  {
+    "recordId": "legistar:boston:44033",
+    "cityClient": "boston",
+    "matterId": 44033,
+    "matterFile": "2026-2313",
+    "matterType": "Council Hearing Order",
+    "matterStatus": "Filed",
+    "bodyName": "Committee on Education",
+    "introDate": "2026-12-08",
+    "agendaDate": "2026-12-09",
+    "lastModifiedUtc": "2026-12-15T17:02:54.327",
+    "title": "Order for a hearing to examine Boston Public Schools' technology and artificial intelligence (AI) policies and acceptable student use.",
+    "preRfpScore": 18,
+    "signalCategories": [
+      "IT_SOFTWARE_CYBER"
+    ],
+    "matchedSignals": [
+      "IT / Software / Cyber signal"
+    ],
+    "estimatedDollarAmount": null,
+    "attachments": [],
+    "matterUrl": "https://boston.legistar.com",
+    "scrapedAt": "2026-12-21T12:07:54.656Z"
+  },
+  {
+    "recordId": "legistar:boston:44031",
+    "cityClient": "boston",
+    "matterId": 44031,
+    "matterFile": "2026-2311",
+    "matterType": "Council Home Rule Petition",
+    "matterStatus": "Agenda Ready",
+    "bodyName": "City Council",
+    "introDate": "2026-12-08",
+    "agendaDate": "2026-12-09",
+    "lastModifiedUtc": "2026-12-11T13:25:17.147",
+    "title": "Petition for a Special Law Regarding An Act Directing the City of Boston Police Department to Waive the Maximum Age Requirement for Police Officers for Willie Keith Alford.",
+    "preRfpScore": 18,
+    "signalCategories": [
+      "PUBLIC_SAFETY_FLEET"
+    ],
+    "matchedSignals": [
+      "Public Safety / Fleet signal"
+    ],
+    "estimatedDollarAmount": null,
+    "attachments": [],
+    "matterUrl": "https://boston.legistar.com",
+    "scrapedAt": "2026-12-21T12:07:54.656Z"
+  },
+  {
+    "recordId": "legistar:boston:44005",
+    "cityClient": "boston",
+    "matterId": 44005,
+    "matterFile": "2026-2310",
+    "matterType": "Council Home Rule Petition",
+    "matterStatus": "Agenda Ready",
+    "bodyName": "City Council",
+    "introDate": "2026-12-04",
+    "agendaDate": "2026-12-09",
+    "lastModifiedUtc": "2026-12-11T13:25:18.147",
+    "title": "Petition for a Special Law Regarding An Act Directing the City of Boston Police Department to Waive the Maximum Age Requirement for Police Officers for Angel Juarbe of West Roxbury.",
+    "preRfpScore": 18,
+    "signalCategories": [
+      "PUBLIC_SAFETY_FLEET"
+    ],
+    "matchedSignals": [
+      "Public Safety / Fleet signal"
+    ],
+    "estimatedDollarAmount": null,
+    "attachments": [],
+    "matterUrl": "https://boston.legistar.com",
+    "scrapedAt": "2026-12-21T12:07:54.656Z"
+  },
+  {
+    "recordId": "legistar:boston:43982",
+    "cityClient": "boston",
+    "matterId": 43982,
+    "matterFile": "2026-2239",
+    "matterType": "Mayor Order",
+    "matterStatus": "Filed",
+    "bodyName": "City Council",
+    "introDate": "2026-11-30",
+    "agendaDate": "2026-12-02",
+    "lastModifiedUtc": "2026-12-03T14:48:21.087",
+    "title": "Message transmitting certain information under Section 17F regarding and drafted, existing, or expired Memoranda of Understanding (MOUs) between the Boston Public Schools and the Boston Police Department, Docket #2105, passed by the City Council on November 4, 2026.",
+    "preRfpScore": 18,
+    "signalCategories": [
+      "PUBLIC_SAFETY_FLEET"
+    ],
+    "matchedSignals": [
+      "Public Safety / Fleet signal"
+    ],
+    "estimatedDollarAmount": null,
+    "attachments": [],
+    "matterUrl": "https://boston.legistar.com",
+    "scrapedAt": "2026-12-21T12:07:54.656Z"
+  },
+  {
+    "recordId": "legistar:boston:43981",
+    "cityClient": "boston",
+    "matterId": 43981,
+    "matterFile": "2026-2229",
+    "matterType": "Mayor Order",
+    "matterStatus": "Filed",
+    "bodyName": "City Council",
+    "introDate": "2026-11-30",
+    "agendaDate": "2026-12-02",
+    "lastModifiedUtc": "2026-12-03T14:46:36.36",
+    "title": "Message transmitting certain information under Section 17F regarding the release of certain body-worn camera footage from the Boston Police Department, Docket #0815, passed by the City Council on April 15, 2026.",
+    "preRfpScore": 18,
+    "signalCategories": [
+      "PUBLIC_SAFETY_FLEET"
+    ],
+    "matchedSignals": [
+      "Public Safety / Fleet signal"
+    ],
+    "estimatedDollarAmount": null,
+    "attachments": [],
+    "matterUrl": "https://boston.legistar.com",
+    "scrapedAt": "2026-12-21T12:07:54.656Z"
+  },
+  {
+    "recordId": "legistar:boston:43978",
+    "cityClient": "boston",
+    "matterId": 43978,
+    "matterFile": "2026-2240",
+    "matterType": "Mayor Order",
+    "matterStatus": "Filed",
+    "bodyName": "City Council",
+    "introDate": "2026-11-30",
+    "agendaDate": "2026-12-02",
+    "lastModifiedUtc": "2026-12-03T14:48:26.813",
+    "title": "Message transmitting certain information under Section 17F regarding the 2026 FIFA World Cup public safety expenditures, police overtime, federal grant funding, and fiscal accountability, Docket #2167, passed by the City Council on November 18, 2026.",
+    "preRfpScore": 18,
+    "signalCategories": [
+      "PUBLIC_SAFETY_FLEET"
+    ],
+    "matchedSignals": [
+      "Public Safety / Fleet signal"
+    ],
+    "estimatedDollarAmount": null,
+    "attachments": [],
+    "matterUrl": "https://boston.legistar.com",
+    "scrapedAt": "2026-12-21T12:07:54.656Z"
+  },
+  {
+    "recordId": "legistar:boston:43969",
+    "cityClient": "boston",
+    "matterId": 43969,
+    "matterFile": "2026-2252",
+    "matterType": "Council Hearing Order",
+    "matterStatus": "Filed",
+    "bodyName": "Committee on Education",
+    "introDate": "2026-11-30",
+    "agendaDate": "2026-12-02",
+    "lastModifiedUtc": "2026-12-15T16:35:26.27",
+    "title": "Order for a hearing to explore the establishment of a Citywide Education Advisory Committee to strengthen community oversight, family engagement, and accountability in Boston Public Schools.",
+    "preRfpScore": 18,
+    "signalCategories": [
+      "CONSULTING_PROFESSIONAL"
+    ],
+    "matchedSignals": [
+      "Consulting / Professional Services signal"
+    ],
+    "estimatedDollarAmount": null,
+    "attachments": [],
+    "matterUrl": "https://boston.legistar.com",
+    "scrapedAt": "2026-12-21T12:07:54.656Z"
+  },
+  {
+    "recordId": "legistar:oakland:37817",
+    "cityClient": "oakland",
+    "matterId": 37817,
+    "matterFile": "27-0312",
+    "matterType": "City Resolution",
+    "matterStatus": "Passed",
+    "bodyName": "* Concurrent Meeting of the Oakland Redevelopment Successor Agency and the City Council",
+    "introDate": "2026-12-08",
+    "agendaDate": "2026-12-15",
+    "lastModifiedUtc": "2026-12-18T23:09:24.223",
+    "title": "Subject: FY26 State Appropriation From Senator Arreguin’s Office From: Department Of Violence Prevention Recommendation: Adopt A Resolution: 1. Accepting And Appropriating Funding From The State Of California, Pursuant To The Fiscal Year 2026 California State Budget Act, In An Amount Not To Exceed One Million Dollars ($1,000,000) For Staffing And Program Enhancements To Reduce Violence; And 2. Authorizing The City Administrator To Oversee The Distribution Of Up To Two Hundred Ninety-Two Thousand Five Hundred Dollars ($292,500) In State Funds For Incentive And Stipend Payments For Life Coaching Participants Who Participate In Cognitive Behavioral Theory Workshops; And 3. Awarding A Grant To Oakland Private Industry Council, Inc. For Workforce Development Services For The Period Of January 1, 2027 To December 31, 2028, In An Amount Not To Exceed Five Hundred Seventeen Thousand Five Hundred Dollars ($517,500); And 4. Increasing The Department Of Violence Prevention’s Operating Budget In An Amount Not To Exceed One Hundred Ninety Thousand Dollars ($190,000); And 5. Authorizing The City Administrator To Reallocate Funding Among The Authorized Purposes, Provided That Such Reallocations Remain Within The Limits Of The State Award. — K# 2026-167",
+    "preRfpScore": 100,
+    "signalCategories": [
+      "CONSULTING_PROFESSIONAL"
+    ],
+    "matchedSignals": [
+      "Capital appropriation / funding",
+      "Contract / procurement action",
+      "Budget cap authorization",
+      "Consulting / Professional Services signal",
+      "Dollar value detected ($1,000,000)"
+    ],
+    "estimatedDollarAmount": 1000000,
+    "attachments": [],
+    "matterUrl": "https://oakland.legistar.com",
+    "scrapedAt": "2026-12-21T12:08:05.933Z"
+  },
+  {
+    "recordId": "legistar:oakland:37767",
+    "cityClient": "oakland",
+    "matterId": 37767,
+    "matterFile": "27-0263",
+    "matterType": "City Resolution",
+    "matterStatus": "Passed",
+    "bodyName": "* Concurrent Meeting of the Oakland Redevelopment Successor Agency and the City Council",
+    "introDate": "2026-11-18",
+    "agendaDate": "2026-12-15",
+    "lastModifiedUtc": "2026-12-18T23:14:44.95",
+    "title": "Subject: Award Construction Contract For AAMLO From: Oakland Public Works Department Recommendation: Adopt A Resolution Authorizing The City Administrator To 1) Award A Construction Contract That Follows All City Advertising And Competitive Bidding Requirements To The Lowest Responsive And Responsible Bidder, In Accordance With Project Plans And Specifications For Project No. 1005845 AAMLO Preservation Of African American Collections And Energy Updates, And With The Contractor's Bid That Includes Base Bid And Partial Or All Optional Items, Inclusive Of Change Order Capacity Up To Twenty-Five (25%) Of The Original Contract Award Amount For An Amount Not To Exceed Six Million Five Hundred Thousand Dollars ($6,500,000.00); 2) If No Valid Bids Are Received, Authorizing The City Administrator To Reject All Bids, Negotiate With The Lowest Bidder And, If Successful, Award The Contract To The Lowest Bidder For An Amount Not To Exceed Six Million Five Hundred Thousand Dollars ($6,500,000.00), Without Return To City Council; 3) If Negotiations With The Lowest Bidder Are Unsuccessful, Authorizing The City Administrator To Award A Construction Contract In The Open Market, Without Return To City Council; And 4) Adopting Appropriate California Environmental Quality Act Findings For Project No. 1005845 AAMLO Preservation Of African American Collections And Energy Updates. — K# 2026-171",
+    "preRfpScore": 100,
+    "signalCategories": [
+      "CONSTRUCTION_INFRA"
+    ],
+    "matchedSignals": [
+      "Capital appropriation / funding",
+      "Contract / procurement action",
+      "Budget cap authorization",
+      "Construction / Civil Infrastructure signal",
+      "Dollar value detected ($6,500,000)"
+    ],
+    "estimatedDollarAmount": 6500000,
+    "attachments": [],
+    "matterUrl": "https://oakland.legistar.com",
+    "scrapedAt": "2026-12-21T12:08:05.933Z"
+  },
+  {
+    "recordId": "legistar:oakland:37761",
+    "cityClient": "oakland",
+    "matterId": 37761,
+    "matterFile": "27-0257",
+    "matterType": "City Resolution",
+    "matterStatus": "Passed",
+    "bodyName": "* Concurrent Meeting of the Oakland Redevelopment Successor Agency and the City Council",
+    "introDate": "2026-11-18",
+    "agendaDate": "2026-12-15",
+    "lastModifiedUtc": "2026-12-18T23:14:47.67",
+    "title": "Subject: Michael Palmertree Contract Amendment From: Oakland Police Department Recommendation: Adopt A Resolution Amending Resolution No. 90755 C.M.S. To: (1) Extend The Term Of The Professional Services Agreement With Michael Palmertree, Marriage Family Therapist, For Behavioral Science Consultation And Training Services To The Oakland Police Department From January 1, 2027 To June 30, 2027; (2) Increase The Contract Amount By Ninety Thousand Dollars ($90,000), For A Total Contract Amount Not To Exceed Two Hundred Ninety-Six Thousand Two Hundred Fifty Dollars ($296,250); And (3) Waive The Competitive Request For Proposal/Qualifications (RFP/Q) Requirements For This Amendment — K# 2026-177",
+    "preRfpScore": 100,
+    "signalCategories": [
+      "PUBLIC_SAFETY_FLEET"
+    ],
+    "matchedSignals": [
+      "RFP/RFQ/ITB solicitation",
+      "Contract / procurement action",
+      "Budget cap authorization",
+      "Public Safety / Fleet signal",
+      "Dollar value detected ($296,250)"
+    ],
+    "estimatedDollarAmount": 296250,
+    "attachments": [],
+    "matterUrl": "https://oakland.legistar.com",
+    "scrapedAt": "2026-12-21T12:08:05.933Z"
+  },
+  {
+    "recordId": "legistar:oakland:37759",
+    "cityClient": "oakland",
+    "matterId": 37759,
+    "matterFile": "27-0255",
+    "matterType": "City Resolution",
+    "matterStatus": "Passed",
+    "bodyName": "* Concurrent Meeting of the Oakland Redevelopment Successor Agency and the City Council",
+    "introDate": "2026-11-18",
+    "agendaDate": "2026-12-15",
+    "lastModifiedUtc": "2026-12-18T22:50:47.71",
+    "title": "Subject: Swift Solar Economic Incentive Agreement From: Economic And Workforce Development Department Recommendation: Conduct A Public Hearing And Upon Conclusion Adopt A Resolution Authorizing The City Administrator To Negotiate And Execute An Economic Incentive Agreement With Swift Solar Inc. With A Rebate Of One Hundred Percent (100%) Of Actual Business Tax Obligations Under Chapter 5.04 Of The Oakland Municipal Code Up To One Million Dollars ($1,000,000) Annually And A Fifty Percent (50%) Rebate Of Tax Liability Above That Amount Over A Period Of Eight Consecutive Business Tax Years With An Estimated Aggregate Value Of Approximately Five Million Eight Hundred Seventy-Two Thousand Six Hundred Twenty-One Dollars ($5,872,621) To Support The Establishment And Continued Operation Of An Advanced Solar Photovoltaic Manufacturing Facility In Oakland; And Adopting Appropriate California Environmental Quality Act Findings — K# 2026-162",
+    "preRfpScore": 100,
+    "signalCategories": [
+      "CONSTRUCTION_INFRA",
+      "ENERGY_SOLAR_DATACENTER"
+    ],
+    "matchedSignals": [
+      "Capital appropriation / funding",
+      "Contract / procurement action",
+      "Construction / Civil Infrastructure signal",
+      "Energy / Solar / Data Center signal",
+      "Dollar value detected ($5,872,621)"
+    ],
+    "estimatedDollarAmount": 5872621,
+    "attachments": [],
+    "matterUrl": "https://oakland.legistar.com",
+    "scrapedAt": "2026-12-21T12:08:05.933Z"
+  },
+  {
+    "recordId": "legistar:oakland:37757",
+    "cityClient": "oakland",
+    "matterId": 37757,
+    "matterFile": "27-0253",
+    "matterType": "City Resolution",
+    "matterStatus": "In Rules Committee ",
+    "bodyName": "* Concurrent Meeting of the Oakland Redevelopment Successor Agency and the City Council",
+    "introDate": "2026-11-18",
+    "agendaDate": "2026-12-15",
+    "lastModifiedUtc": "2026-12-10T21:24:10.74",
+    "title": "Subject: PSA With Oakland Fire Medical Director From: Oakland Fire Department Recommendation: Adopt A Resolution: (1) Authorizing The City Administrator To Enter Into A Six-Month Agreement With Dr. Herbert Gene Hern Doing Business As \"Emergentt Consulting\" To Continue Providing Medical Director Services To The Oakland Fire Department From October 1, 2026, Through March 31, 2027, For A Total Contract Amount Not To Exceed Forty-Nine Thousand Nine Hundred And Ninety-Nine Dollars And Ninety-Nine Cents ($49,999.99); And (2) Waiving The Competitive Request For Proposals/Qualifications Process And Local And Small Business Enterprise (LBE/LSBE) Program Requirements",
+    "preRfpScore": 100,
+    "signalCategories": [
+      "PUBLIC_SAFETY_FLEET",
+      "CONSULTING_PROFESSIONAL"
+    ],
+    "matchedSignals": [
+      "RFP/RFQ/ITB solicitation",
+      "Contract / procurement action",
+      "Budget cap authorization",
+      "Public Safety / Fleet signal",
+      "Consulting / Professional Services signal",
+      "Dollar value detected ($49,999)"
+    ],
+    "estimatedDollarAmount": 49999,
+    "attachments": [],
+    "matterUrl": "https://oakland.legistar.com",
+    "scrapedAt": "2026-12-21T12:08:05.933Z"
+  },
+  {
+    "recordId": "legistar:oakland:37807",
+    "cityClient": "oakland",
+    "matterId": 37807,
+    "matterFile": "27-0302",
+    "matterType": "City Resolution",
+    "matterStatus": "Passed",
+    "bodyName": "Special Concurrent Meeting of the Oakland Redevelopment Successor Agency/City Council",
+    "introDate": "2026-12-01",
+    "agendaDate": "2026-12-15",
+    "lastModifiedUtc": "2026-12-17T23:07:49.27",
+    "title": "Subject: Study Of The Proposed Oakland Living Wage For All Act Of 2026 From: Council President Jenkins Recommendation: Adopt A Resolution (1) Authorizing The City Administrator To Execute A Professional Services Agreement With A Qualified Independent Economic Consultant, To Be Selected, In A Total Amount Not To Exceed Five Hundred Thousand Dollars ($500,000), To Study The Potential Economic And Fiscal Impacts Of The Proposed “Oakland Living Wage For All Act Of 2026,” (2) Waiving The Competitive Process And Local/Small Local Business Enterprise (“L/SLBE”) Program As Needed To Timely Complete The Study, (3) Appropriating Funding For The Agreement, And (4) Directing The City Administrator To Return To Council With An Informational Report Presenting The Consultant’s Findings No Later Than June 30, 2027 — K#2026-161",
+    "preRfpScore": 96,
+    "signalCategories": [
+      "CONSULTING_PROFESSIONAL"
+    ],
+    "matchedSignals": [
+      "Capital appropriation / funding",
+      "Contract / procurement action",
+      "Budget cap authorization",
+      "Consulting / Professional Services signal",
+      "Dollar value detected ($500,000)"
+    ],
+    "estimatedDollarAmount": 500000,
+    "attachments": [],
+    "matterUrl": "https://oakland.legistar.com",
+    "scrapedAt": "2026-12-21T12:08:05.933Z"
+  },
+  {
+    "recordId": "legistar:oakland:37841",
+    "cityClient": "oakland",
+    "matterId": 37841,
+    "matterFile": "27-0334",
+    "matterType": "City Resolution",
+    "matterStatus": "In Committee",
+    "bodyName": "*Life Enrichment Committee",
+    "introDate": "2026-12-17",
+    "agendaDate": "2027-01-12",
+    "lastModifiedUtc": "2026-12-17T23:22:51.18",
+    "title": "Subject: Alameda Alliance & Holland Funding From: Human Services Department Recommendation: Adopt A Resolution: (1) Entering Into A Memorandum Of Understanding With The Alameda Alliance For Health, And Accepting And Appropriating Funding In An Amount Not To Exceed Three Hundred Seven Thousand Three Hundred Forty-Six Dollars ($307,346), For The Expansion Of Case Management To Unsheltered Oaklanders For The Term Of January 15, 2027 Through October 31, 2028; And (2) Accepting And Appropriating State Of California Funds In The Amount Of Seven Hundred Fifty Thousand Dollars ($750,000) Pursuant To The 2026-27 California Budget Bill Jr. (Assembly Bill 113) For Capital Improvements And Operations To Support The Holland Transitional Housing Facility Located At 641 West Grand Avenue; And (3) Making Appropriate California Environmental Quality Act Findings.",
+    "preRfpScore": 76,
+    "signalCategories": [
+      "CONSTRUCTION_INFRA"
+    ],
+    "matchedSignals": [
+      "Capital appropriation / funding",
+      "Budget cap authorization",
+      "Construction / Civil Infrastructure signal",
+      "Dollar value detected ($750,000)"
+    ],
+    "estimatedDollarAmount": 750000,
+    "attachments": [],
+    "matterUrl": "https://oakland.legistar.com",
+    "scrapedAt": "2026-12-21T12:08:05.933Z"
+  },
+  {
+    "recordId": "legistar:oakland:37763",
+    "cityClient": "oakland",
+    "matterId": 37763,
+    "matterFile": "27-0259",
+    "matterType": "City Resolution",
+    "matterStatus": "Passed",
+    "bodyName": "* Concurrent Meeting of the Oakland Redevelopment Successor Agency and the City Council",
+    "introDate": "2026-11-18",
+    "agendaDate": "2026-12-15",
+    "lastModifiedUtc": "2026-12-18T23:18:09.853",
+    "title": "2) A Resolution Authorizing The City Administrator To: 1) Accept And Appropriate The California State Preschool Program (CSPP) Contract In An Amount Of Three Million Four Hundred Seventy Seven Thousand Two Hundred And Six Dollars ($3,477,206), And To Accept The California Prekindergarten Supplemental Grant (CPKS) In The Amount Of Thirty-Two Thousand Five Hundred Dollars ($32,500) From The California Department Of Education (Cde), To Provide California State Preschool (CSPP) Services To Eligible Participants, Ages Three To Five-Years-Old, From July 1, 2027 Through June 30, 2028; And 2) Appropriate A Contribution From The General Purpose Fund In An Estimated Amount Of Five Hundred Ninety-Five Thousand Three Hundred Seventy Dollars ($595,370) Equivalent To The Associated General Services Overhead Costs; And 3) Accept And Appropriate Additional CSPP And CPKS Reimbursement Funding, And/Or California Department Of Education Quality Counts California And First 5 California Funding That Becomes Available For The Same Purposes During The Same Contract Term — K# 2026-175",
+    "preRfpScore": 70,
+    "signalCategories": [
+      "GENERAL_PROCUREMENT"
+    ],
+    "matchedSignals": [
+      "Capital appropriation / funding",
+      "Contract / procurement action",
+      "Dollar value detected ($3,477,206)"
+    ],
+    "estimatedDollarAmount": 3477206,
+    "attachments": [],
+    "matterUrl": "https://oakland.legistar.com",
+    "scrapedAt": "2026-12-21T12:08:05.933Z"
+  },
+  {
+    "recordId": "legistar:oakland:37762",
+    "cityClient": "oakland",
+    "matterId": 37762,
+    "matterFile": "27-0258",
+    "matterType": "City Resolution",
+    "matterStatus": "Passed",
+    "bodyName": "* Concurrent Meeting of the Oakland Redevelopment Successor Agency and the City Council",
+    "introDate": "2026-11-18",
+    "agendaDate": "2026-12-15",
+    "lastModifiedUtc": "2026-12-18T23:23:49.773",
+    "title": "Subject: HSD/ECFS Division Multi-State Contracts (CDSS/CCTR; CDE/CSPP/CPKS; And CDSS/CACFP) For FY 27-28 From: Human Services Department Recommendation: Adopt The Following Pieces Of Legislation: 1) A Resolution Authorizing The City Administrator To: 1) Accept And Appropriate The California Department Of Social Services (CDSS), Child Care And Development Division (CCDD), Contract To Receive State Reimbursement Funding In An Amount Of Three Million Three Hundred Forty-Five Thousand Eight Hundred And Twelve Dollars ($3,345,812) To Provide California General Child Care Program (CCTR) Services To Eligible Participants, Ages Birth To Three Years Old, Effective July 1, 2027, Through June 30, 2028; And 2) Appropriate A Contribution From The General Purpose Fund In An Estimated Amount Of Six Hundred Fifty Thousand Seven Hundred Ninety-Nine Dollars ($650,799) Equivalent To The Associated Central Services Overhead Costs; And 3) Accept And Appropriate Additional California General Child Care Program (CCTR) Reimbursement Funding And/Or California Department Of Social Services, Quality Counts California, And First 5 California Funding That Becomes Available For The Same Purposes During The Same Contract Term; And — K# 2026-174",
+    "preRfpScore": 70,
+    "signalCategories": [
+      "GENERAL_PROCUREMENT"
+    ],
+    "matchedSignals": [
+      "Capital appropriation / funding",
+      "Contract / procurement action",
+      "Dollar value detected ($3,345,812)"
+    ],
+    "estimatedDollarAmount": 3345812,
+    "attachments": [],
+    "matterUrl": "https://oakland.legistar.com",
+    "scrapedAt": "2026-12-21T12:08:05.933Z"
+  },
+  {
+    "recordId": "legistar:oakland:37764",
+    "cityClient": "oakland",
+    "matterId": 37764,
+    "matterFile": "27-0260",
+    "matterType": "City Resolution",
+    "matterStatus": "Passed",
+    "bodyName": "* Concurrent Meeting of the Oakland Redevelopment Successor Agency and the City Council",
+    "introDate": "2026-11-18",
+    "agendaDate": "2026-12-15",
+    "lastModifiedUtc": "2026-12-18T23:19:11.543",
+    "title": "3) A Resolution Authorizing The City Administrator To: 1) Accept And Appropriate The U.S. Department Of Agriculture Child And Adult Care Food Program (CACFP) Contract From The California Department Of Social Services (CDSS) In An Estimated Amount Of Two Hundred Sixty Thousand Three Hundred Ninety-Eight Dollars ($260,398) To Provide Funding For Nutritious Meals From July 1, 2027, Through June 30, 2028; And 2) Accept And Appropriate Additional CACFP Contract Funding That Becomes Available For The Same Purposes During The Same Contract Term — K# 2026-176",
+    "preRfpScore": 63,
+    "signalCategories": [
+      "GENERAL_PROCUREMENT"
+    ],
+    "matchedSignals": [
+      "Capital appropriation / funding",
+      "Contract / procurement action",
+      "Dollar value detected ($260,398)"
+    ],
+    "estimatedDollarAmount": 260398,
+    "attachments": [],
+    "matterUrl": "https://oakland.legistar.com",
+    "scrapedAt": "2026-12-21T12:08:05.933Z"
+  },
+  {
+    "recordId": "legistar:denver:58046",
+    "cityClient": "denver",
+    "matterId": 58046,
+    "matterFile": "26-1904",
+    "matterType": "Resolution",
+    "matterStatus": "Committee Consent",
+    "bodyName": "Health and Safety",
+    "introDate": "2026-12-15",
+    "agendaDate": "2026-12-23",
+    "lastModifiedUtc": "2026-12-15T22:38:07.09",
+    "title": "Amends a contract with La Raza Services, Inc., d/b/a Servicios de La Raza, by adding $2,751,607.94 for a new total of $12,786,607.94 and adding 12 months for a new end date of 12-31-2027 to continue to provide culturally appropriate case management and follow up services for the Support Team Assisted Response (STAR) program, citywide (ENVHL-202264337/ENVHL-202686736-06).",
+    "preRfpScore": 70,
+    "signalCategories": [
+      "GENERAL_PROCUREMENT"
+    ],
+    "matchedSignals": [
+      "Capital appropriation / funding",
+      "Contract / procurement action",
+      "Dollar value detected ($12,786,607)"
+    ],
+    "estimatedDollarAmount": 12786607,
+    "attachments": [],
+    "matterUrl": "https://denver.legistar.com",
+    "scrapedAt": "2026-12-21T12:08:20.561Z"
+  },
+  {
+    "recordId": "legistar:denver:58078",
+    "cityClient": "denver",
+    "matterId": 58078,
+    "matterFile": "26-1936",
+    "matterType": "Resolution",
+    "matterStatus": "Committee Consent",
+    "bodyName": "Governance and Intergovernmental Relations",
+    "introDate": "2026-12-15",
+    "agendaDate": "2026-12-22",
+    "lastModifiedUtc": "2026-12-17T19:16:51.967",
+    "title": "Approves a contract with Fast Enterprises, LLC for $12,291,700.00 with an end date of 12-31-2031 for the purchase of software licensing and ongoing support of the Gentax tax collection software, citywide (TECHS-202685094).",
+    "preRfpScore": 63,
+    "signalCategories": [
+      "IT_SOFTWARE_CYBER"
+    ],
+    "matchedSignals": [
+      "Contract / procurement action",
+      "IT / Software / Cyber signal",
+      "Dollar value detected ($12,291,700)"
+    ],
+    "estimatedDollarAmount": 12291700,
+    "attachments": [],
+    "matterUrl": "https://denver.legistar.com",
+    "scrapedAt": "2026-12-21T12:08:20.561Z"
+  },
+  {
+    "recordId": "legistar:denver:58072",
+    "cityClient": "denver",
+    "matterId": 58072,
+    "matterFile": "26-1930",
+    "matterType": "Resolution",
+    "matterStatus": "Committee Consent",
+    "bodyName": "Transportation and Infrastructure",
+    "introDate": "2026-12-15",
+    "agendaDate": "2026-12-23",
+    "lastModifiedUtc": "2026-12-15T21:45:52.233",
+    "title": "Amends a contract with Flatiron Dragados Constructors, Inc. to add $12,384,065.49 for a new total of $24,522,132.00 and to add 130 days for a new end date of 12-31-2027 for Morrison Road Improvements CM/GC Construction Services from Stuart Street to Nevada Place, in Council District 3 (DOTI-202684509/DOTI-202686737-01).",
+    "preRfpScore": 63,
+    "signalCategories": [
+      "CONSTRUCTION_INFRA"
+    ],
+    "matchedSignals": [
+      "Contract / procurement action",
+      "Construction / Civil Infrastructure signal",
+      "Dollar value detected ($24,522,132)"
+    ],
+    "estimatedDollarAmount": 24522132,
+    "attachments": [],
+    "matterUrl": "https://denver.legistar.com",
+    "scrapedAt": "2026-12-21T12:08:20.561Z"
+  },
+  {
+    "recordId": "legistar:denver:58068",
+    "cityClient": "denver",
+    "matterId": 58068,
+    "matterFile": "26-1926",
+    "matterType": "Resolution",
+    "matterStatus": "Committee Consent",
+    "bodyName": "Health and Safety",
+    "introDate": "2026-12-15",
+    "agendaDate": "2026-12-23",
+    "lastModifiedUtc": "2026-12-15T22:41:06.623",
+    "title": "Approves a contract with Pinyon Environmental Inc for $2,000,000.00 for a contract term of 7-31-2031 to furnish environmental, engineering, scientific or other necessary services (including furnishing all labor and tools, supplies, equipment, oversight, superintendence, materials and everything necessary for and required to perform and complete the services authorized by a notice to proceed, including any changes thereto) as requested to supplement the Division of Environmental Quality’s (DEQ) work efforts, citywide (ENVHL-202685675).",
+    "preRfpScore": 63,
+    "signalCategories": [
+      "CONSTRUCTION_INFRA"
+    ],
+    "matchedSignals": [
+      "Contract / procurement action",
+      "Construction / Civil Infrastructure signal",
+      "Dollar value detected ($2,000,000)"
+    ],
+    "estimatedDollarAmount": 2000000,
+    "attachments": [],
+    "matterUrl": "https://denver.legistar.com",
+    "scrapedAt": "2026-12-21T12:08:20.561Z"
+  },
+  {
+    "recordId": "legistar:denver:58020",
+    "cityClient": "denver",
+    "matterId": 58020,
+    "matterFile": "26-1878",
+    "matterType": "Resolution",
+    "matterStatus": "Approved for Filing",
+    "bodyName": "South Platte River Committee",
+    "introDate": "2026-12-08",
+    "agendaDate": "2026-12-16",
+    "lastModifiedUtc": "2026-12-16T21:28:44.52",
+    "title": "Amends a contract with David Garcia to add $850,000.00 for a new total of $2,350,000.00 to continue fabrication and installation of Public Art for Denver Arts & Venues at the Bettie Cram Drive Bridge, near the National Western Center. No change to contract term, in Council District 9 (THTRS-202054700/THTRS-202686644-02).",
+    "preRfpScore": 63,
+    "signalCategories": [
+      "CONSTRUCTION_INFRA"
+    ],
+    "matchedSignals": [
+      "Contract / procurement action",
+      "Construction / Civil Infrastructure signal",
+      "Dollar value detected ($2,350,000)"
+    ],
+    "estimatedDollarAmount": 2350000,
+    "attachments": [],
+    "matterUrl": "https://denver.legistar.com",
+    "scrapedAt": "2026-12-21T12:08:20.561Z"
+  },
+  {
+    "recordId": "legistar:denver:58019",
+    "cityClient": "denver",
+    "matterId": 58019,
+    "matterFile": "26-1877",
+    "matterType": "Resolution",
+    "matterStatus": "Approved for Filing",
+    "bodyName": "Community Planning and Housing",
+    "introDate": "2026-12-08",
+    "agendaDate": "2026-12-15",
+    "lastModifiedUtc": "2026-12-15T22:15:25.85",
+    "title": "Approves a contract with The Denver Foundation for $2,250,000.00 with an end date of 12-31-2029 to administer and manage the Denver Immigrant Legal Services Fund (DILSF), citywide (ATTNY-202686605).",
+    "preRfpScore": 63,
+    "signalCategories": [
+      "CONSULTING_PROFESSIONAL"
+    ],
+    "matchedSignals": [
+      "Contract / procurement action",
+      "Consulting / Professional Services signal",
+      "Dollar value detected ($2,250,000)"
+    ],
+    "estimatedDollarAmount": 2250000,
+    "attachments": [],
+    "matterUrl": "https://denver.legistar.com",
+    "scrapedAt": "2026-12-21T12:08:20.561Z"
+  },
+  {
+    "recordId": "legistar:denver:58013",
+    "cityClient": "denver",
+    "matterId": 58013,
+    "matterFile": "26-1871",
+    "matterType": "Resolution",
+    "matterStatus": "Approved for Filing",
+    "bodyName": "Health and Safety",
+    "introDate": "2026-12-08",
+    "agendaDate": "2026-12-16",
+    "lastModifiedUtc": "2026-12-16T22:27:05.927",
+    "title": "Approves a contract with Parsons Transportation Group Inc for $2,000,000.00 with a term of five years to furnish environmental, engineering, scientific or other necessary services (including furnishing all labor and tools, supplies, equipment, oversight, superintendence, materials and everything necessary for and required to perform and complete the services authorized by a notice to proceed, including any changes thereto) as requested to supplement the Division of Environmental Quality’s (DEQ) work efforts, citywide (ENVHL-202685676).",
+    "preRfpScore": 63,
+    "signalCategories": [
+      "CONSTRUCTION_INFRA"
+    ],
+    "matchedSignals": [
+      "Contract / procurement action",
+      "Construction / Civil Infrastructure signal",
+      "Dollar value detected ($2,000,000)"
+    ],
+    "estimatedDollarAmount": 2000000,
+    "attachments": [],
+    "matterUrl": "https://denver.legistar.com",
+    "scrapedAt": "2026-12-21T12:08:20.561Z"
+  },
+  {
+    "recordId": "legistar:denver:58076",
+    "cityClient": "denver",
+    "matterId": 58076,
+    "matterFile": "26-1934",
+    "matterType": "Resolution",
+    "matterStatus": "Committee Consent",
+    "bodyName": "Transportation and Infrastructure",
+    "introDate": "2026-12-15",
+    "agendaDate": "2026-12-23",
+    "lastModifiedUtc": "2026-12-15T21:46:52.043",
+    "title": "Amends a contract with WM Curbside, LLC to add $225,000.00 for a new total of $1,050,000.00 and to add 1 year for a new end date of 12-14-2027 to collect and dispose of Household Hazardous Waste citywide (DOTI-202160692/DOTI-202686687-04).",
+    "preRfpScore": 45,
+    "signalCategories": [
+      "GENERAL_PROCUREMENT"
+    ],
+    "matchedSignals": [
+      "Contract / procurement action",
+      "Dollar value detected ($1,050,000)"
+    ],
+    "estimatedDollarAmount": 1050000,
+    "attachments": [],
+    "matterUrl": "https://denver.legistar.com",
+    "scrapedAt": "2026-12-21T12:08:20.561Z"
+  },
+  {
+    "recordId": "legistar:denver:58075",
+    "cityClient": "denver",
+    "matterId": 58075,
+    "matterFile": "26-1933",
+    "matterType": "Resolution",
+    "matterStatus": "Committee Consent",
+    "bodyName": "Health and Safety",
+    "introDate": "2026-12-15",
+    "agendaDate": "2026-12-23",
+    "lastModifiedUtc": "2026-12-15T22:42:08.16",
+    "title": "Amends an Intergovernmental Agreement with Denver Health and Hospital Authority to add $3,213,851.00 for a new total of $7,553,213.00 and to add two years for a new end date of 12-31-2028 to continue providing medical services to Denver children and youth in coordination with Denver Human Services, Child Welfare Services, citywide (SOCSV-202371268/SOCSV-202685763-02).",
+    "preRfpScore": 45,
+    "signalCategories": [
+      "GENERAL_PROCUREMENT"
+    ],
+    "matchedSignals": [
+      "Contract / procurement action",
+      "Dollar value detected ($7,553,213)"
+    ],
+    "estimatedDollarAmount": 7553213,
+    "attachments": [],
+    "matterUrl": "https://denver.legistar.com",
+    "scrapedAt": "2026-12-21T12:08:20.561Z"
+  },
+  {
+    "recordId": "legistar:denver:58074",
+    "cityClient": "denver",
+    "matterId": 58074,
+    "matterFile": "26-1932",
+    "matterType": "Resolution",
+    "matterStatus": "Committee Consent",
+    "bodyName": "Community Planning and Housing",
+    "introDate": "2026-12-15",
+    "agendaDate": "2026-12-22",
+    "lastModifiedUtc": "2026-12-17T16:30:32.083",
+    "title": "Approves a contract with Catholic Charities & Community Services of the Archdiocese of Denver, INC for $13,917,326.00 with an and date of 12-31-2029 for providing low-barrier 24/7 shelter services for women at 4330 E 48th Ave, in Council District 8 (HOST-202686288).",
+    "preRfpScore": 45,
+    "signalCategories": [
+      "GENERAL_PROCUREMENT"
+    ],
+    "matchedSignals": [
+      "Contract / procurement action",
+      "Dollar value detected ($13,917,326)"
+    ],
+    "estimatedDollarAmount": 13917326,
+    "attachments": [],
+    "matterUrl": "https://denver.legistar.com",
+    "scrapedAt": "2026-12-21T12:08:20.561Z"
+  },
+  {
+    "recordId": "legistar:columbus:139361",
+    "cityClient": "columbus",
+    "matterId": 139361,
+    "matterFile": "3422-2026",
+    "matterType": "Ordinance",
+    "matterStatus": "Passed",
+    "bodyName": "Public Safety & Criminal Justice Committee",
+    "introDate": "2026-11-30",
+    "agendaDate": "2026-12-14",
+    "lastModifiedUtc": "2026-12-18T15:37:54.25",
+    "title": "To authorize the Director of Public Safety to enter into an aircraft purchase agreement with AOG-Thurd Ferguson LLC for the sale of an MD 530F helicopter, Serial Number 0717FF, Registration Number N557CP no longer in use by the Division of Police; to authorize a brokerage commission of 3% of the sale price, not to exceed $67,500.00; to authorize the payment of escrow and title fees not to exceed $6,000.00; to authorize the appropriation and expenditure of $73,500.00 from the Income Tax Set Aside Fund; and to declare an emergency. ($73,500.00) — Sale of Helicopter and Payment of Brokerage Fees",
+    "preRfpScore": 88,
+    "signalCategories": [
+      "PUBLIC_SAFETY_FLEET"
+    ],
+    "matchedSignals": [
+      "Capital appropriation / funding",
+      "Contract / procurement action",
+      "Budget cap authorization",
+      "Public Safety / Fleet signal",
+      "Dollar value detected ($73,500)"
+    ],
+    "estimatedDollarAmount": 73500,
+    "attachments": [],
+    "matterUrl": "https://columbus.legistar.com",
+    "scrapedAt": "2026-12-21T12:08:31.102Z"
+  },
+  {
+    "recordId": "legistar:columbus:139452",
+    "cityClient": "columbus",
+    "matterId": 139452,
+    "matterFile": "3509-2026",
+    "matterType": "Ordinance",
+    "matterStatus": "Passed",
+    "bodyName": "Finance & Governance Committee",
+    "introDate": "2026-12-09",
+    "agendaDate": "2026-12-14",
+    "lastModifiedUtc": "2026-12-18T15:36:42.273",
+    "title": "To authorize the Director of Finance and Management, on behalf of the Office of Construction Management, to enter into a service agreement with General Temperature Control, Incorporated to procure and install a temporary boiler at the Police Academy for the Department of Public Safety; to authorize a transfer of $400,000.00 between object classes within the General Fund; to authorize the expenditure of $400,000.00 from the General Fund; to waive competitive bidding provisions of Chapter 329 of the Columbus City Code; and to declare an emergency. ($400,000.00) — OCM/Safety/Police Academy Temporary Boiler/General Temperature Control/Bid Waiver/service agreement — PM: John Hanson",
+    "preRfpScore": 74,
+    "signalCategories": [
+      "CONSTRUCTION_INFRA",
+      "PUBLIC_SAFETY_FLEET"
+    ],
+    "matchedSignals": [
+      "Contract / procurement action",
+      "Construction / Civil Infrastructure signal",
+      "Public Safety / Fleet signal",
+      "Dollar value detected ($400,000)"
+    ],
+    "estimatedDollarAmount": 400000,
+    "attachments": [],
+    "matterUrl": "https://columbus.legistar.com",
+    "scrapedAt": "2026-12-21T12:08:31.102Z"
+  },
+  {
+    "recordId": "legistar:columbus:139442",
+    "cityClient": "columbus",
+    "matterId": 139442,
+    "matterFile": "3499-2026",
+    "matterType": "Ordinance",
+    "matterStatus": "Passed",
+    "bodyName": "Neighborhoods, Recreation, & Parks Committee",
+    "introDate": "2026-12-08",
+    "agendaDate": "2026-12-14",
+    "lastModifiedUtc": "2026-12-18T15:36:51.77",
+    "title": "To authorize the City Auditor to appropriate $50,000.00 from the unappropriated balance of the Neighborhoods Initiative Subfund; to authorize the expenditure of $50,000.00, or so much thereof as may be needed, to fund a request for proposals for the Commission on Immigrant and Refugee Affairs; and to create an ACPO. ($50,000.00) — CIRA Facilitator",
+    "preRfpScore": 70,
+    "signalCategories": [
+      "GENERAL_PROCUREMENT"
+    ],
+    "matchedSignals": [
+      "RFP/RFQ/ITB solicitation",
+      "Capital appropriation / funding",
+      "Dollar value detected ($50,000)"
+    ],
+    "estimatedDollarAmount": 50000,
+    "attachments": [],
+    "matterUrl": "https://columbus.legistar.com",
+    "scrapedAt": "2026-12-21T12:08:31.102Z"
+  },
+  {
+    "recordId": "legistar:columbus:139360",
+    "cityClient": "columbus",
+    "matterId": 139360,
+    "matterFile": "3421-2026",
+    "matterType": "Ordinance",
+    "matterStatus": "Passed",
+    "bodyName": "Neighborhoods, Recreation, & Parks Committee",
+    "introDate": "2026-11-30",
+    "agendaDate": "2026-12-14",
+    "lastModifiedUtc": "2026-12-18T15:37:56.197",
+    "title": "To authorize the Director of the Recreation and Parks Department to enter into a grant agreement with the United States Tennis Association Incorporated (USTA) for improvements to tennis courts throughout the city; to accept a grant in the amount of $1,000,000.00; and to declare an emergency. ($1,000,000.00) — USTA Grant Acceptance",
+    "preRfpScore": 70,
+    "signalCategories": [
+      "GENERAL_PROCUREMENT"
+    ],
+    "matchedSignals": [
+      "Capital appropriation / funding",
+      "Contract / procurement action",
+      "Dollar value detected ($1,000,000)"
+    ],
+    "estimatedDollarAmount": 1000000,
+    "attachments": [],
+    "matterUrl": "https://columbus.legistar.com",
+    "scrapedAt": "2026-12-21T12:08:31.102Z"
+  },
+  {
+    "recordId": "legistar:columbus:139392",
+    "cityClient": "columbus",
+    "matterId": 139392,
+    "matterFile": "3451-2026",
+    "matterType": "Ordinance",
+    "matterStatus": "Passed",
+    "bodyName": "Finance & Governance Committee",
+    "introDate": "2026-12-02",
+    "agendaDate": "2026-12-14",
+    "lastModifiedUtc": "2026-12-18T16:36:36.69",
+    "title": "To authorize the Director of the Department of Finance and Management to associate all General Budget Reservations and to establish various purchase orders for parts, supplies, and fuel on behalf of the Fleet Management Division, per the terms and conditions of previously established Universal Term Contracts; to authorize the appropriation of up to $4,180,000.00 in the Fleet Management Operating Fund; to authorize the expenditure of up to $4,180,000.00 from the Fleet Management Operating Fund; and to declare an emergency. ($4,180,000.00) — Dept of Finance - Fleet Management - UTC Automotive Parts Automotive Tires Diesel/Biodeiesl Unleaded Fuel Retail Fleet Fuel",
+    "preRfpScore": 68,
+    "signalCategories": [
+      "PUBLIC_SAFETY_FLEET"
+    ],
+    "matchedSignals": [
+      "Capital appropriation / funding",
+      "Public Safety / Fleet signal",
+      "Dollar value detected ($4,180,000)"
+    ],
+    "estimatedDollarAmount": 4180000,
+    "attachments": [],
+    "matterUrl": "https://columbus.legistar.com",
+    "scrapedAt": "2026-12-21T12:08:31.102Z"
+  },
+  {
+    "recordId": "legistar:columbus:139460",
+    "cityClient": "columbus",
+    "matterId": 139460,
+    "matterFile": "3517-2026",
+    "matterType": "Ordinance",
+    "matterStatus": "Passed",
+    "bodyName": "Economic Development & Small and Minority Business Committee",
+    "introDate": "2026-12-10",
+    "agendaDate": "2026-12-14",
+    "lastModifiedUtc": "2026-12-18T15:36:40.02",
+    "title": "To authorize the Director of the Department of Development to enter into contract with One Columbus in an amount up to $150,000.00 to provide support to the minimum revenue guarantee for Columbus’ first transatlantic flight. To authorize the appropriation in an amount up to $150,000.00 within the Neighborhood Economic Development fund; and to authorize the expenditure of $150,000.00 within the Neighborhood Economic Development Fund. ($150,000.00) — One Columbus",
+    "preRfpScore": 63,
+    "signalCategories": [
+      "GENERAL_PROCUREMENT"
+    ],
+    "matchedSignals": [
+      "Capital appropriation / funding",
+      "Contract / procurement action",
+      "Dollar value detected ($150,000)"
+    ],
+    "estimatedDollarAmount": 150000,
+    "attachments": [],
+    "matterUrl": "https://columbus.legistar.com",
+    "scrapedAt": "2026-12-21T12:08:31.102Z"
+  },
+  {
+    "recordId": "legistar:columbus:139439",
+    "cityClient": "columbus",
+    "matterId": 139439,
+    "matterFile": "3496-2026",
+    "matterType": "Ordinance",
+    "matterStatus": "Passed",
+    "bodyName": "Workforce, Education, & Labor Committee",
+    "introDate": "2026-12-08",
+    "agendaDate": "2026-12-14",
+    "lastModifiedUtc": "2026-12-18T15:36:54.307",
+    "title": "To authorize the Director of the Office of Education to modify a contract with Columbus State Community College to add funding for student support services associated with the Columbus Promise program; and to authorize an appropriation and expenditure within the Neighborhood Initiatives subfund. ($605,777.65) — Columbus Promise Spring 2027 Contract Mod",
+    "preRfpScore": 63,
+    "signalCategories": [
+      "GENERAL_PROCUREMENT"
+    ],
+    "matchedSignals": [
+      "Capital appropriation / funding",
+      "Contract / procurement action",
+      "Dollar value detected ($605,778)"
+    ],
+    "estimatedDollarAmount": 605778,
+    "attachments": [],
+    "matterUrl": "https://columbus.legistar.com",
+    "scrapedAt": "2026-12-21T12:08:31.102Z"
+  },
+  {
+    "recordId": "legistar:columbus:139432",
+    "cityClient": "columbus",
+    "matterId": 139432,
+    "matterFile": "3489-2026",
+    "matterType": "Ordinance",
+    "matterStatus": "Passed",
+    "bodyName": "Workforce, Education, & Labor Committee",
+    "introDate": "2026-12-04",
+    "agendaDate": "2026-12-14",
+    "lastModifiedUtc": "2026-12-18T15:36:56.383",
+    "title": "To authorize the City Clerk to modify and extend an advanced payment grant agreement with the Columbus Board of Education in support of the second year of the Northland Community School Pilot Program; to authorize an expenditure within the General Fund; and to authorize an appropriation and expenditure within the Neighborhood Initiatives subfund. ($125,000.00) — Northland Community Campus Pilot Modification",
+    "preRfpScore": 63,
+    "signalCategories": [
+      "GENERAL_PROCUREMENT"
+    ],
+    "matchedSignals": [
+      "Capital appropriation / funding",
+      "Contract / procurement action",
+      "Dollar value detected ($125,000)"
+    ],
+    "estimatedDollarAmount": 125000,
+    "attachments": [],
+    "matterUrl": "https://columbus.legistar.com",
+    "scrapedAt": "2026-12-21T12:08:31.102Z"
+  },
+  {
+    "recordId": "legistar:columbus:139430",
+    "cityClient": "columbus",
+    "matterId": 139430,
+    "matterFile": "3487-2026",
+    "matterType": "Ordinance",
+    "matterStatus": "Passed",
+    "bodyName": "Public Safety & Criminal Justice Committee",
+    "introDate": "2026-12-04",
+    "agendaDate": "2026-12-14",
+    "lastModifiedUtc": "2026-12-18T15:36:58.59",
+    "title": "To authorize and direct the City Clerk to enter an advance payment grant agreement with Legal Aid of Southeast and Central Ohio in support of their Reentry Team and to authorize an appropriation and expenditure from the Neighborhood Initiatives Subfund. ($112,771.00) — Legal Aid Reentry Team 2026 Grant",
+    "preRfpScore": 63,
+    "signalCategories": [
+      "GENERAL_PROCUREMENT"
+    ],
+    "matchedSignals": [
+      "Capital appropriation / funding",
+      "Contract / procurement action",
+      "Dollar value detected ($112,000)"
+    ],
+    "estimatedDollarAmount": 112000,
+    "attachments": [],
+    "matterUrl": "https://columbus.legistar.com",
+    "scrapedAt": "2026-12-21T12:08:31.102Z"
+  },
+  {
+    "recordId": "legistar:columbus:139402",
+    "cityClient": "columbus",
+    "matterId": 139402,
+    "matterFile": "3461-2026",
+    "matterType": "Ordinance",
+    "matterStatus": "Passed",
+    "bodyName": "Housing, Homelessness, & Building Committee",
+    "introDate": "2026-12-03",
+    "agendaDate": "2026-12-07",
+    "lastModifiedUtc": "2026-12-10T20:33:50.153",
+    "title": "To authorize the Director of the Department of Development to enter into a service contract with Community Shelter Board in support of their work transitioning current affected residents of the southside encampment closure; to authorize an appropriation and expenditure within the Neighborhood Initiatives subfund; to allow for expenses incurred prior to the creation of the purchase order; and to declare an emergency. ($600,000.00) — CSB transition for southside encampment",
+    "preRfpScore": 63,
+    "signalCategories": [
+      "GENERAL_PROCUREMENT"
+    ],
+    "matchedSignals": [
+      "Capital appropriation / funding",
+      "Contract / procurement action",
+      "Dollar value detected ($600,000)"
+    ],
+    "estimatedDollarAmount": 600000,
+    "attachments": [],
+    "matterUrl": "https://columbus.legistar.com",
+    "scrapedAt": "2026-12-21T12:08:31.102Z"
+  }
+]
