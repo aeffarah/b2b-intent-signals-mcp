@@ -1,0 +1,280 @@
+{
+  "name": "Daily HIPAA & State AG Data Breach + High DMARC Spoofing-Risk Cyber Alerts (Apify -> Slack/CRM)",
+  "nodes": [
+    {
+      "parameters": {
+        "content": "## HIPAA & State AG Breach + Live DMARC Cyber Alerts\n1. Set `APIFY_TOKEN` in your n8n environment variables (get a free API token at https://console.apify.com/settings/integrations — includes 10 live preview records/run on Free tier).\n2. Set `SLACK_OR_CRM_WEBHOOK_URL` to your Slack Incoming Webhook, Clay Webhook table URL, or HubSpot/Salesforce router.\n3. `onlyNewSinceLastRun: true` deduplicates against seen `recordId` hashes in Apify Key-Value Store so daily runs strictly emit and bill for brand-new federal HHS OCR & California AG filings.\n\n**Free 50-Row Sample Dataset (CSV & JSON):**\n- https://github.com/aeffarah/b2b-intent-signals-mcp/blob/main/samples/hipaa-breach-security-radar-sample-50.csv\n- https://apify.com/thundy/hipaa-breach-security-radar",
+        "height": 300,
+        "width": 620
+      },
+      "id": "a1100001-0001-4000-8000-000000000001",
+      "name": "Setup Instructions",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        180,
+        40
+      ]
+    },
+    {
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "hours",
+              "hoursInterval": 24,
+              "triggerAtHour": 7,
+              "triggerAtMinute": 0
+            }
+          ]
+        }
+      },
+      "id": "a1100001-0002-4000-8000-000000000002",
+      "name": "Daily 07:00 Schedule Trigger",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [
+        200,
+        380
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.apify.com/v2/acts/thundy~hipaa-breach-security-radar/run-sync-get-dataset-items",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Authorization",
+              "value": "=Bearer {{ $env.APIFY_TOKEN }}"
+            },
+            {
+              "name": "Content-Type",
+              "value": "application/json"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "{\n  \"sources\": [\"HHS_OCR\", \"CA_AG\"],\n  \"onlyNewSinceLastRun\": true,\n  \"enrichDomainSecurity\": true,\n  \"maxItems\": 100\n}",
+        "options": {
+          "timeout": 300000
+        }
+      },
+      "id": "a1100001-0003-4000-8000-000000000003",
+      "name": "Fetch New Breaches + Live DNS Posture",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        460,
+        380
+      ]
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 2
+          },
+          "conditions": [
+            {
+              "id": "a1100001-0004-4000-8000-000000000041",
+              "leftValue": "={{ Boolean($json.securityPosture && $json.securityPosture.spoofingRisk === \"HIGH\") }}",
+              "rightValue": "",
+              "operator": {
+                "type": "boolean",
+                "operation": "true",
+                "singleValue": true
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "id": "a1100001-0004-4000-8000-000000000004",
+      "name": "Filter High DMARC Spoofing Risk",
+      "type": "n8n-nodes-base.filter",
+      "typeVersion": 2.2,
+      "position": [
+        720,
+        380
+      ]
+    },
+    {
+      "parameters": {
+        "mode": "manual",
+        "duplicateItem": false,
+        "assignments": {
+          "assignments": [
+            {
+              "id": "a1100001-0005-4000-8000-000000000051",
+              "name": "emailProvider",
+              "value": "={{ $json.securityPosture?.emailProvider || 'Unknown' }}",
+              "type": "string"
+            },
+            {
+              "id": "a1100001-0005-4000-8000-000000000052",
+              "name": "emailSecurityGateway",
+              "value": "={{ $json.securityPosture?.emailSecurityGateway || 'None Detected' }}",
+              "type": "string"
+            },
+            {
+              "id": "a1100001-0005-4000-8000-000000000053",
+              "name": "dmarcPolicy",
+              "value": "={{ $json.securityPosture?.dmarcPolicy || 'missing' }}",
+              "type": "string"
+            },
+            {
+              "id": "a1100001-0005-4000-8000-000000000054",
+              "name": "spfStrictness",
+              "value": "={{ $json.securityPosture?.spfStrictness || 'neutral_or_none' }}",
+              "type": "string"
+            },
+            {
+              "id": "a1100001-0005-4000-8000-000000000055",
+              "name": "spoofingRisk",
+              "value": "={{ $json.securityPosture?.spoofingRisk || 'HIGH' }}",
+              "type": "string"
+            },
+            {
+              "id": "a1100001-0005-4000-8000-000000000056",
+              "name": "securityGapScore",
+              "value": "={{ Number($json.securityPosture?.securityGapScore ?? 0) }}",
+              "type": "number"
+            },
+            {
+              "id": "a1100001-0005-4000-8000-000000000057",
+              "name": "detectedSaasStack",
+              "value": "={{ ($json.securityPosture?.detectedSaasTools || []).join(', ') || 'None in TXT' }}",
+              "type": "string"
+            },
+            {
+              "id": "a1100001-0005-4000-8000-000000000058",
+              "name": "outreachAngle",
+              "value": "={{ $json.entityName + ' filed a ' + $json.source + ' breach notice on ' + ($json.breachSubmittedDate || 'recent filing') + ($json.individualsAffected ? ' (' + $json.individualsAffected.toLocaleString() + ' affected)' : '') + ', while live DNS on ' + ($json.inferredDomain || 'their corporate domain') + ' shows DMARC=' + ($json.securityPosture?.dmarcPolicy || 'missing') + ' and SPF=' + ($json.securityPosture?.spfStrictness || 'neutral_or_none') + ' on ' + ($json.securityPosture?.emailProvider || 'their mail host') + ' (Gateway: ' + ($json.securityPosture?.emailSecurityGateway || 'None') + ').' }}",
+              "type": "string"
+            },
+            {
+              "id": "a1100001-0005-4000-8000-000000000059",
+              "name": "outreachBrief",
+              "value": "={{ '🚨 *HIGH DMARC SPOOFING RISK BREACH*: ' + $json.entityName + ' (' + ($json.state || 'US') + ') | Registry: `' + $json.source + '` | Submitted: ' + ($json.breachSubmittedDate || 'N/A') + ' | Affected: ' + ($json.individualsAffected ? $json.individualsAffected.toLocaleString() : 'CA AG Filing') + ' | Vector: ' + ($json.breachType || 'Data Breach') + ($json.locationOfBreachedInfo ? ' (' + $json.locationOfBreachedInfo + ')' : '') + ' | Domain: `' + ($json.inferredDomain || 'N/A') + '` | Mail: ' + ($json.securityPosture?.emailProvider || 'Unknown') + ' (SEG: ' + ($json.securityPosture?.emailSecurityGateway || 'None') + ') | DMARC: `' + ($json.securityPosture?.dmarcPolicy || 'missing') + '` | SPF: `' + ($json.securityPosture?.spfStrictness || 'neutral_or_none') + '` | Gap Score: *' + ($json.securityPosture?.securityGapScore ?? 'N/A') + '/100* | Filing: ' + ($json.detailUrl || 'N/A') }}",
+              "type": "string"
+            }
+          ]
+        },
+        "includeOtherFields": true,
+        "options": {}
+      },
+      "id": "a1100001-0005-4000-8000-000000000005",
+      "name": "Format Cyber Outreach Brief",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        980,
+        380
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "={{ $env.SLACK_OR_CRM_WEBHOOK_URL }}",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Content-Type",
+              "value": "application/json"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify({\n  text: $json.outreachBrief,\n  outreachAngle: $json.outreachAngle,\n  lead: $json\n}) }}",
+        "options": {}
+      },
+      "id": "a1100001-0006-4000-8000-000000000006",
+      "name": "Send Alert to Slack or CRM Webhook",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        1240,
+        380
+      ]
+    }
+  ],
+  "connections": {
+    "Daily 07:00 Schedule Trigger": {
+      "main": [
+        [
+          {
+            "node": "Fetch New Breaches + Live DNS Posture",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Fetch New Breaches + Live DNS Posture": {
+      "main": [
+        [
+          {
+            "node": "Filter High DMARC Spoofing Risk",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Filter High DMARC Spoofing Risk": {
+      "main": [
+        [
+          {
+            "node": "Format Cyber Outreach Brief",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Format Cyber Outreach Brief": {
+      "main": [
+        [
+          {
+            "node": "Send Alert to Slack or CRM Webhook",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "meta": {
+    "templateCredsSetupCompleted": false
+  },
+  "tags": [
+    {
+      "name": "cybersecurity"
+    },
+    {
+      "name": "hipaa"
+    },
+    {
+      "name": "dmarc"
+    },
+    {
+      "name": "b2b-intent-signals"
+    },
+    {
+      "name": "sales"
+    }
+  ]
+}
