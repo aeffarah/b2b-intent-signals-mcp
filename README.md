@@ -5,6 +5,7 @@
 [![Zero Dependencies](https://img.shields.io/badge/dependencies-0-success.svg)](./package.json)
 [![MCP Compatible](https://img.shields.io/badge/MCP-Stdio%20%26%20Hosted%20HTTP-purple.svg)](https://mcp.apify.com)
 [![OpenAPI 3.1](https://img.shields.io/badge/OpenAPI-3.1-009688.svg)](./openapi.yaml)
+[![Glama MCP Server](https://glama.ai/mcp/servers/aeffarah/b2b-intent-signals-mcp/badges/score.svg)](https://glama.ai/mcp/servers/aeffarah/b2b-intent-signals-mcp)
 
 Zero-dependency **Model Context Protocol (MCP)** server, **OpenAPI 3.1 Action Spec** (Custom GPTs / Dify / Relevance AI / CrewAI), and ready-to-import **Clay.com / n8n** workflow toolkit exposing **six deterministic, high-ACV B2B buying-intent radars**:
 
@@ -127,6 +128,14 @@ Import any JSON template from [`./workflows/`](./workflows/) directly into **n8n
 3. [`workflows/n8n-hipaa-breach-dmarc-cyber-alerts.json`](./workflows/n8n-hipaa-breach-dmarc-cyber-alerts.json) — *HIPAA & State AG Data Breaches with High DMARC Spoofing Risk*
 4. [`workflows/n8n-cms-healthcare-ma-npi-executive-leads.json`](./workflows/n8n-cms-healthcare-ma-npi-executive-leads.json) — *CMS Healthcare M&A (CHOW) & Fines + NPI Executive Direct Phones*
 5. [`workflows/n8n-municipal-prerfp-budget-capture.json`](./workflows/n8n-municipal-prerfp-budget-capture.json) — *Pre-RFP City Council Budgets Months Before BidNet*
+
+---
+
+## Glama MCP Directory & Online Inspector
+
+Listed on Glama at **[https://glama.ai/mcp/servers/aeffarah/b2b-intent-signals-mcp](https://glama.ai/mcp/servers/aeffarah/b2b-intent-signals-mcp)** where you can:
+- Browse all 6 B2B buying-intent tool schemas and inspect the server's quality & security score.
+- Test the server online before local installation using **[Glama MCP Inspector](https://glama.ai/mcp/inspector)**.
 
 ---
 
