@@ -1,9 +1,9 @@
 {
-  "name": "Daily SEC Form D Newly Funded Startups ($1M+) + Executive Direct Phone Alerts (Apify -> Slack/CRM)",
+  "name": "Daily SEC Form D Newly Funded Startups + Executive Direct Phone Alerts (SEC EDGAR -> Slack/CRM)",
   "nodes": [
     {
       "parameters": {
-        "content": "## SEC Form D Newly Funded Startups + Executive Direct Phones\n1. Set `APIFY_TOKEN` in your n8n environment variables (grab a free API token at https://console.apify.com/settings/integrations — includes 10 live preview leads/run on Free tier).\n2. Set `SLACK_OR_CRM_WEBHOOK_URL` to your Slack Incoming Webhook, Clay Webhook table URL, or HubSpot/Salesforce router.\n3. `excludeInvestmentFunds: true` drops hedge/PE fund filings automatically, and `onlyNewSinceLastRun: true` persists seen SEC accession numbers so daily runs strictly emit brand-new startup funding rounds.\n\n**Free 50-Row Sample Dataset (CSV & JSON):**\n- https://github.com/aeffarah/b2b-intent-signals-mcp/blob/main/samples/sec-edgar-form-d-funded-startups-radar-sample-50.csv\n- https://github.com/aeffarah/b2b-intent-signals-mcp",
+        "content": "## SEC Form D Newly Funded Startups + Executive Direct Phones\n1. Queries the official U.S. SEC EDGAR EFTS Form D JSON search index + `primary_doc.xml` directly (zero API key required — uses a compliant SEC `User-Agent` header).\n2. Set `SLACK_OR_CRM_WEBHOOK_URL` in your n8n environment variables to your Slack Incoming Webhook, Clay Webhook table URL, or HubSpot/Salesforce router.\n3. Automatically excludes Pooled Investment / Hedge / PE funds and parses startup offering amounts, named **Executive Officers**, and normalized **direct 10-digit company phone numbers**.\n\n**Free 50-Row Sample Dataset (CSV & JSON) & MCP Server:**\n- https://github.com/aeffarah/b2b-intent-signals-mcp/blob/main/samples/sec-edgar-form-d-funded-startups-radar-sample-50.csv\n- https://github.com/aeffarah/b2b-intent-signals-mcp",
         "height": 300,
         "width": 640
       },
@@ -40,30 +40,52 @@
     },
     {
       "parameters": {
-        "method": "POST",
-        "url": "https://api.apify.com/v2/acts/thundy~sec-edgar-form-d-funded-startups-radar/run-sync-get-dataset-items",
+        "method": "GET",
+        "url": "https://efts.sec.gov/LATEST/search-index",
+        "sendQuery": true,
+        "queryParameters": {
+          "parameters": [
+            {
+              "name": "forms",
+              "value": "D"
+            },
+            {
+              "name": "startdt",
+              "value": "={{ new Date(Date.now() - 2 * 86400000).toISOString().slice(0, 10) }}"
+            },
+            {
+              "name": "enddt",
+              "value": "={{ new Date().toISOString().slice(0, 10) }}"
+            },
+            {
+              "name": "from",
+              "value": "0"
+            },
+            {
+              "name": "size",
+              "value": "30"
+            }
+          ]
+        },
         "sendHeaders": true,
         "headerParameters": {
           "parameters": [
             {
-              "name": "Authorization",
-              "value": "=Bearer {{ $env.APIFY_TOKEN }}"
+              "name": "Accept",
+              "value": "application/json"
             },
             {
-              "name": "Content-Type",
-              "value": "application/json"
+              "name": "User-Agent",
+              "value": "={{ $env.SEC_USER_AGENT || 'SignalFactoryB2B-n8n/1.1 (ops@signalfactory-b2b.dev)' }}"
             }
           ]
         },
-        "sendBody": true,
-        "specifyBody": "json",
-        "jsonBody": "{\n  \"daysBack\": 7,\n  \"minAmountSoldUsd\": 1000000,\n  \"excludeInvestmentFunds\": true,\n  \"includeAmendments\": false,\n  \"onlyNewSinceLastRun\": true,\n  \"maxItems\": 100\n}",
         "options": {
-          "timeout": 240000
+          "timeout": 30000
         }
       },
       "id": "c3300001-0003-4000-8000-000000000003",
-      "name": "Fetch New SEC Form D Funded Startups",
+      "name": "Query SEC EDGAR Form D Index",
       "type": "n8n-nodes-base.httpRequest",
       "typeVersion": 4.2,
       "position": [
@@ -73,33 +95,12 @@
     },
     {
       "parameters": {
-        "conditions": {
-          "options": {
-            "caseSensitive": true,
-            "leftValue": "",
-            "typeValidation": "strict",
-            "version": 2
-          },
-          "conditions": [
-            {
-              "id": "c3300001-0004-4000-8000-000000000041",
-              "leftValue": "={{ Boolean($json.primaryExecutiveName) }}",
-              "rightValue": "",
-              "operator": {
-                "type": "boolean",
-                "operation": "true",
-                "singleValue": true
-              }
-            }
-          ],
-          "combinator": "and"
-        },
-        "options": {}
+        "jsCode": "const hits = $input.first()?.json?.hits?.hits || [];\nconst seen = new Set();\nconst out = [];\nfor (const h of hits) {\n  const adsh = String(h?._source?.adsh || String(h?._id || '').split(':')[0] || '').trim();\n  const cik = String(h?._source?.ciks?.[0] || adsh.split('-')[0] || '').trim();\n  if (!/^\\d{10}-\\d{2}-\\d{6}$/.test(adsh) || !cik || seen.has(adsh)) continue;\n  if (String(h?._source?.form || 'D').toUpperCase() !== 'D') continue;\n  seen.add(adsh);\n  const cikInt = cik.replace(/\\D+/g, '').replace(/^0+/, '') || '0';\n  const accNoHyphen = adsh.replace(/-/g, '');\n  out.push({\n    json: {\n      cik: cik.padStart(10, '0'),\n      accessionNumber: adsh,\n      filingDate: h?._source?.file_date || new Date().toISOString().slice(0, 10),\n      companyNameHint: h?._source?.display_names?.[0] || 'Startup Issuer',\n      filingUrl: `https://www.sec.gov/Archives/edgar/data/${cikInt}/${accNoHyphen}/${adsh}-index.htm`,\n      xmlUrl: `https://www.sec.gov/Archives/edgar/data/${cikInt}/${accNoHyphen}/primary_doc.xml`\n    }\n  });\n  if (out.length >= 15) break;\n}\nreturn out;"
       },
       "id": "c3300001-0004-4000-8000-000000000004",
-      "name": "Filter Has Named Executive Officer",
-      "type": "n8n-nodes-base.filter",
-      "typeVersion": 2.2,
+      "name": "Deduplicate Form D Accession Filings",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
       "position": [
         720,
         380
@@ -107,33 +108,49 @@
     },
     {
       "parameters": {
-        "mode": "manual",
-        "duplicateItem": false,
-        "assignments": {
-          "assignments": [
+        "method": "GET",
+        "url": "={{ $json.xmlUrl }}",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
             {
-              "id": "c3300001-0005-4000-8000-000000000051",
-              "name": "formattedRaiseAmount",
-              "value": "={{ '$' + Number($json.totalAmountSoldUsd || $json.totalOfferingAmountUsd || 0).toLocaleString() }}",
-              "type": "string"
+              "name": "Accept",
+              "value": "application/xml, text/xml"
             },
             {
-              "id": "c3300001-0005-4000-8000-000000000052",
-              "name": "fundingLeadCard",
-              "value": "={{ '💰 *NEW SEC FORM D FUNDED STARTUP*: ' + $json.companyName + ' (' + ($json.city || 'US') + ', ' + ($json.state || '') + ') | Raised: *' + ('$' + Number($json.totalAmountSoldUsd || $json.totalOfferingAmountUsd || 0).toLocaleString()) + '* | Sector: `' + ($json.industryGroupType || 'Operating Company') + '` | Exec: *' + $json.primaryExecutiveName + '* (' + ($json.primaryExecutiveRole || 'Executive') + ') | Phone: `' + ($json.issuerPhone || 'N/A') + '` | Filing: ' + $json.filingUrl }}",
-              "type": "string"
+              "name": "User-Agent",
+              "value": "={{ $env.SEC_USER_AGENT || 'SignalFactoryB2B-n8n/1.1 (ops@signalfactory-b2b.dev)' }}"
             }
           ]
         },
-        "includeOtherFields": true,
-        "options": {}
+        "options": {
+          "response": {
+            "response": {
+              "responseFormat": "text"
+            }
+          },
+          "timeout": 20000
+        }
       },
       "id": "c3300001-0005-4000-8000-000000000005",
-      "name": "Format Funded Startup Executive Card",
-      "type": "n8n-nodes-base.set",
-      "typeVersion": 3.4,
+      "name": "Fetch Form D primary_doc.xml",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
       "position": [
         980,
+        380
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "function tag(xml, name) {\n  const m = new RegExp(`<(?:[A-Za-z0-9_]+:)?${name}\\\\b[^>]*>([\\\\s\\\\S]*?)<\\\\/(?:[A-Za-z0-9_]+:)?${name}>`, 'i').exec(xml || '');\n  return m ? m[1].replace(/<[^>]+>/g, ' ').replace(/\\s+/g, ' ').trim() : null;\n}\nconst out = [];\nfor (let i = 0; i < $input.all().length; i++) {\n  const xml = String($input.all()[i].json?.data || '');\n  const meta = $('Deduplicate Form D Accession Filings').all()[i]?.json || {};\n  const industry = tag(xml, 'industryGroupType') || '';\n  if (/pooled investment|hedge fund|venture capital fund|private equity fund/i.test(industry) || /<investmentFundInfo/i.test(xml)) continue;\n  const sold = Number(String(tag(xml, 'totalAmountSold') || '0').replace(/[^0-9.]/g, '')) || 0;\n  const offered = Number(String(tag(xml, 'totalOfferingAmount') || '0').replace(/[^0-9.]/g, '')) || 0;\n  if (Math.max(sold, offered) < 1000000) continue;\n  const companyName = tag(xml, 'entityName') || meta.companyNameHint;\n  const city = tag(xml, 'city') || 'US';\n  const state = (tag(xml, 'stateOrCountry') || '').toUpperCase();\n  const rawPhone = String(tag(xml, 'issuerPhoneNumber') || '').replace(/\\D+/g, '');\n  const issuerPhone = rawPhone.length === 10 ? `+1-${rawPhone.slice(0,3)}-${rawPhone.slice(3,6)}-${rawPhone.slice(6)}` : tag(xml, 'issuerPhoneNumber');\n  const fn = (tag(xml, 'firstName') || '').replace(/^[-–—_\\s]+/, '').trim();\n  const ln = (tag(xml, 'lastName') || '').replace(/^[-–—_\\s]+/, '').trim();\n  const primaryExecutiveName = [fn, ln].filter(Boolean).join(' ') || null;\n  if (!primaryExecutiveName) continue;\n  const raiseUsd = sold || offered;\n  out.push({\n    json: {\n      ...meta,\n      companyName,\n      city,\n      state,\n      industryGroupType: industry,\n      totalAmountSoldUsd: sold || null,\n      totalOfferingAmountUsd: offered || null,\n      primaryExecutiveName,\n      issuerPhone,\n      fundingLeadCard: `💰 *NEW SEC FORM D FUNDED STARTUP*: ${companyName} (${city}, ${state}) | Raised: *$${raiseUsd.toLocaleString()}* | Sector: \\`${industry || 'Operating Startup'}\\` | Exec: *${primaryExecutiveName}* | Phone: \\`${issuerPhone || 'N/A'}\\` | Filing: ${meta.filingUrl}`\n    }\n  });\n}\nreturn out;"
+      },
+      "id": "c3300001-0006-4000-8000-000000000006",
+      "name": "Filter Operating Startups >= $1M & Extract Exec Phone",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1240,
         380
       ]
     },
@@ -155,12 +172,12 @@
         "jsonBody": "={{ JSON.stringify({\n  text: $json.fundingLeadCard,\n  lead: $json\n}) }}",
         "options": {}
       },
-      "id": "c3300001-0006-4000-8000-000000000006",
+      "id": "c3300001-0007-4000-8000-000000000007",
       "name": "Send Funded Startup Lead to Slack or CRM",
       "type": "n8n-nodes-base.httpRequest",
       "typeVersion": 4.2,
       "position": [
-        1240,
+        1500,
         380
       ]
     }
@@ -170,36 +187,47 @@
       "main": [
         [
           {
-            "node": "Fetch New SEC Form D Funded Startups",
+            "node": "Query SEC EDGAR Form D Index",
             "type": "main",
             "index": 0
           }
         ]
       ]
     },
-    "Fetch New SEC Form D Funded Startups": {
+    "Query SEC EDGAR Form D Index": {
       "main": [
         [
           {
-            "node": "Filter Has Named Executive Officer",
+            "node": "Deduplicate Form D Accession Filings",
             "type": "main",
             "index": 0
           }
         ]
       ]
     },
-    "Filter Has Named Executive Officer": {
+    "Deduplicate Form D Accession Filings": {
       "main": [
         [
           {
-            "node": "Format Funded Startup Executive Card",
+            "node": "Fetch Form D primary_doc.xml",
             "type": "main",
             "index": 0
           }
         ]
       ]
     },
-    "Format Funded Startup Executive Card": {
+    "Fetch Form D primary_doc.xml": {
+      "main": [
+        [
+          {
+            "node": "Filter Operating Startups >= $1M & Extract Exec Phone",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Filter Operating Startups >= $1M & Extract Exec Phone": {
       "main": [
         [
           {

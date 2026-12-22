@@ -9,7 +9,7 @@
     "dateOfFirstSale": null,
     "companyName": "PSSF I Seattle Side Car, LLC",
     "entityType": "Limited Liability Company",
-    "yearOfIncorporation": null,
+    "yearOfIncorporation": "2026",
     "street1": "3500 LENOX ROAD, SUITE 625",
     "city": "ATLANTA",
     "state": "GA",
@@ -30,12 +30,12 @@
     "totalRemainingUsd": 10285714,
     "minimumInvestmentUsd": null,
     "totalInvestorsCount": 0,
-    "primaryExecutiveName": "-- DF Capital II, LLC",
+    "primaryExecutiveName": "DF Capital II, LLC",
     "primaryExecutiveRole": "Executive Officer",
     "executives": [
       {
-        "fullName": "-- DF Capital II, LLC",
-        "firstName": "--",
+        "fullName": "DF Capital II, LLC",
+        "firstName": "",
         "lastName": "DF Capital II, LLC",
         "roles": [
           "Executive Officer",
@@ -45,8 +45,8 @@
         "state": "GA"
       },
       {
-        "fullName": "-- DF Capital TR, LLC",
-        "firstName": "--",
+        "fullName": "DF Capital TR, LLC",
+        "firstName": "",
         "lastName": "DF Capital TR, LLC",
         "roles": [
           "Executive Officer",
@@ -103,7 +103,7 @@
     "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2171374/000217137426000001/primary_doc.xml",
     "inferredDomain": "pssfiseattlesidecar.com",
     "securityPosture": null,
-    "scrapedAt": "2026-12-22T00:50:50.230Z"
+    "scrapedAt": "2026-12-22T01:25:46.095Z"
   },
   {
     "recordId": "formd:0002171373-26-000001",
@@ -115,7 +115,7 @@
     "dateOfFirstSale": "2026-12-11",
     "companyName": "Pathway RMS Holdings, LP",
     "entityType": "Limited Partnership",
-    "yearOfIncorporation": null,
+    "yearOfIncorporation": "2025",
     "street1": "C/O CLARION CAPITAL PARTNERS, LLC",
     "city": "NEW YORK",
     "state": "NY",
@@ -185,7 +185,7 @@
     "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2171373/000217137326000001/primary_doc.xml",
     "inferredDomain": "pathwayrms.com",
     "securityPosture": null,
-    "scrapedAt": "2026-12-22T00:50:50.420Z"
+    "scrapedAt": "2026-12-22T01:25:45.963Z"
   },
   {
     "recordId": "formd:0002171332-26-000001",
@@ -197,7 +197,7 @@
     "dateOfFirstSale": "2026-12-14",
     "companyName": "Hammad LLC",
     "entityType": "Limited Liability Company",
-    "yearOfIncorporation": null,
+    "yearOfIncorporation": "2025",
     "street1": "38 MELVILLE AVE",
     "city": "BOSTON",
     "state": "MA",
@@ -236,7 +236,7 @@
     "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2171332/000217133226000001/primary_doc.xml",
     "inferredDomain": "hammad.com",
     "securityPosture": null,
-    "scrapedAt": "2026-12-22T00:50:50.172Z"
+    "scrapedAt": "2026-12-22T01:25:45.959Z"
   },
   {
     "recordId": "formd:0002171326-26-000001",
@@ -248,7 +248,7 @@
     "dateOfFirstSale": "2026-12-07",
     "companyName": "Corvus Corax Inc.",
     "entityType": "Corporation",
-    "yearOfIncorporation": null,
+    "yearOfIncorporation": "2026",
     "street1": "2093 PHILADELPHIA PIKE #1103",
     "city": "CLAYMONT",
     "state": "DE",
@@ -288,7 +288,7 @@
     "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2171326/000217132626000001/primary_doc.xml",
     "inferredDomain": "corvuscorax.com",
     "securityPosture": null,
-    "scrapedAt": "2026-12-22T00:50:51.012Z"
+    "scrapedAt": "2026-12-22T01:25:46.520Z"
   },
   {
     "recordId": "formd:0002171315-26-000001",
@@ -300,7 +300,7 @@
     "dateOfFirstSale": "2026-12-11",
     "companyName": "Latis Materials PBC",
     "entityType": "Other",
-    "yearOfIncorporation": null,
+    "yearOfIncorporation": "2026",
     "street1": "122 PLEASANT ST",
     "city": "SACO",
     "state": "ME",
@@ -340,7 +340,7 @@
     "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2171315/000217131526000001/primary_doc.xml",
     "inferredDomain": "latismaterialspbc.com",
     "securityPosture": null,
-    "scrapedAt": "2026-12-22T00:50:51.040Z"
+    "scrapedAt": "2026-12-22T01:25:46.469Z"
   },
   {
     "recordId": "formd:0002171290-26-000001",
@@ -352,7 +352,7 @@
     "dateOfFirstSale": "2026-12-15",
     "companyName": "Plutos Savings, Inc.",
     "entityType": "Corporation",
-    "yearOfIncorporation": null,
+    "yearOfIncorporation": "2026",
     "street1": "920 BALBOA AVE",
     "city": "CORONADO",
     "state": "CA",
@@ -413,7 +413,7 @@
     "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2171290/000217129026000001/primary_doc.xml",
     "inferredDomain": "plutossavings.com",
     "securityPosture": null,
-    "scrapedAt": "2026-12-22T00:50:51.161Z"
+    "scrapedAt": "2026-12-22T01:25:46.519Z"
   },
   {
     "recordId": "formd:0002171276-26-000001",
@@ -425,7 +425,7 @@
     "dateOfFirstSale": "2026-12-02",
     "companyName": "COMPLEXE, INC.",
     "entityType": "Corporation",
-    "yearOfIncorporation": null,
+    "yearOfIncorporation": "2026",
     "street1": "161 WATER STREET",
     "city": "NEW YORK",
     "state": "NY",
@@ -466,7 +466,7 @@
     "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2171276/000217127626000001/primary_doc.xml",
     "inferredDomain": "complexe.com",
     "securityPosture": null,
-    "scrapedAt": "2026-12-22T00:50:51.020Z"
+    "scrapedAt": "2026-12-22T01:25:46.470Z"
   },
   {
     "recordId": "formd:0002171257-26-000001",
@@ -478,7 +478,7 @@
     "dateOfFirstSale": "2026-11-19",
     "companyName": "Unrivaled III, a series of Capitalize Investments LLC",
     "entityType": "Limited Liability Company",
-    "yearOfIncorporation": null,
+    "yearOfIncorporation": "2026",
     "street1": "1887 WHITNEY MESA DR #8885",
     "city": "HENDERSON",
     "state": "NV",
@@ -517,7 +517,7 @@
     "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2171257/000217125726000001/primary_doc.xml",
     "inferredDomain": "unrivalediiiaseriesofcapitalizeinvestmen.com",
     "securityPosture": null,
-    "scrapedAt": "2026-12-22T00:50:51.731Z"
+    "scrapedAt": "2026-12-22T01:25:46.993Z"
   },
   {
     "recordId": "formd:0002171250-26-000001",
@@ -529,7 +529,7 @@
     "dateOfFirstSale": "2026-12-07",
     "companyName": "Kara I, a series of Capitalize Investments LLC",
     "entityType": "Limited Liability Company",
-    "yearOfIncorporation": null,
+    "yearOfIncorporation": "2026",
     "street1": "1887 WHITNEY MESA DR #8885",
     "city": "HENDERSON",
     "state": "NV",
@@ -568,7 +568,7 @@
     "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2171250/000217125026000001/primary_doc.xml",
     "inferredDomain": "karaiaseriesofcapitalizeinvestments.com",
     "securityPosture": null,
-    "scrapedAt": "2026-12-22T00:50:51.753Z"
+    "scrapedAt": "2026-12-22T01:25:46.943Z"
   },
   {
     "recordId": "formd:0002171180-26-000001",
@@ -580,7 +580,7 @@
     "dateOfFirstSale": "2026-11-16",
     "companyName": "Grace Care Navigation Services, Inc",
     "entityType": "Corporation",
-    "yearOfIncorporation": null,
+    "yearOfIncorporation": "2025",
     "street1": "251 Little Falls Drive",
     "city": "Wilmington",
     "state": "DE",
@@ -632,7 +632,7 @@
     "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2171180/000217118026000001/primary_doc.xml",
     "inferredDomain": "gracecarenavigationservices.com",
     "securityPosture": null,
-    "scrapedAt": "2026-12-22T00:50:52.280Z"
+    "scrapedAt": "2026-12-22T01:25:47.291Z"
   },
   {
     "recordId": "formd:0002171142-26-000001",
@@ -644,7 +644,7 @@
     "dateOfFirstSale": "2026-12-10",
     "companyName": "Save Hivemind, Inc.",
     "entityType": "Corporation",
-    "yearOfIncorporation": null,
+    "yearOfIncorporation": "2026",
     "street1": "407 W UNIVERSITY AVENUE",
     "city": "CHAMPAIGN",
     "state": "IL",
@@ -695,7 +695,7 @@
     "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2171142/000217114226000001/primary_doc.xml",
     "inferredDomain": "savehivemind.com",
     "securityPosture": null,
-    "scrapedAt": "2026-12-22T00:50:52.508Z"
+    "scrapedAt": "2026-12-22T01:25:47.300Z"
   },
   {
     "recordId": "formd:0002171128-26-000001",
@@ -707,7 +707,7 @@
     "dateOfFirstSale": "2026-12-06",
     "companyName": "Eubiosis Labs Inc.",
     "entityType": "Corporation",
-    "yearOfIncorporation": null,
+    "yearOfIncorporation": "2026",
     "street1": "888 Hilgard Ave, #215",
     "city": "Los Angeles",
     "state": "CA",
@@ -768,7 +768,7 @@
     "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2171128/000217112826000001/primary_doc.xml",
     "inferredDomain": "eubiosislabs.com",
     "securityPosture": null,
-    "scrapedAt": "2026-12-22T00:50:53.268Z"
+    "scrapedAt": "2026-12-22T01:25:47.732Z"
   },
   {
     "recordId": "formd:0002171037-26-000001",
@@ -780,7 +780,7 @@
     "dateOfFirstSale": "2026-12-17",
     "companyName": "PEP A Holdings, LLC",
     "entityType": "Limited Liability Company",
-    "yearOfIncorporation": null,
+    "yearOfIncorporation": "2025",
     "street1": "1111 WEST 6TH STREET, BLDG. A, SUITE 200",
     "city": "AUSTIN",
     "state": "TX",
@@ -862,7 +862,7 @@
     "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2171037/000217103726000001/primary_doc.xml",
     "inferredDomain": "pepa.com",
     "securityPosture": null,
-    "scrapedAt": "2026-12-22T00:50:53.990Z"
+    "scrapedAt": "2026-12-22T01:25:48.151Z"
   },
   {
     "recordId": "formd:0002171025-26-000001",
@@ -874,7 +874,7 @@
     "dateOfFirstSale": "2026-12-01",
     "companyName": "Cadenza AI, Inc.",
     "entityType": "Corporation",
-    "yearOfIncorporation": null,
+    "yearOfIncorporation": "2026",
     "street1": "1801 CENTURY PARK EAST",
     "city": "LOS ANGELES",
     "state": "CA",
@@ -917,7 +917,7 @@
     "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2171025/000217102526000001/primary_doc.xml",
     "inferredDomain": "cadenzaai.com",
     "securityPosture": null,
-    "scrapedAt": "2026-12-22T00:50:53.868Z"
+    "scrapedAt": "2026-12-22T01:25:48.030Z"
   },
   {
     "recordId": "formd:0002170983-26-000001",
@@ -929,7 +929,7 @@
     "dateOfFirstSale": "2026-12-04",
     "companyName": "SiTera Inc.",
     "entityType": "Corporation",
-    "yearOfIncorporation": null,
+    "yearOfIncorporation": "2025",
     "street1": "4427 NEWTON STREET",
     "city": "TORRANCE",
     "state": "CA",
@@ -979,7 +979,7 @@
     "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2170983/000217098326000001/primary_doc.xml",
     "inferredDomain": "sitera.com",
     "securityPosture": null,
-    "scrapedAt": "2026-12-22T00:50:54.931Z"
+    "scrapedAt": "2026-12-22T01:25:48.452Z"
   },
   {
     "recordId": "formd:0002170881-26-000001",
@@ -991,7 +991,7 @@
     "dateOfFirstSale": "2026-12-17",
     "companyName": "Exeter 4002 Galvin, L.P.",
     "entityType": "Limited Partnership",
-    "yearOfIncorporation": null,
+    "yearOfIncorporation": "Over 5 Years Ago",
     "street1": "FIVE RADNOR CORPORATE CENTER",
     "city": "RADNOR",
     "state": "PA",
@@ -1043,7 +1043,7 @@
     "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2170881/000217088126000001/primary_doc.xml",
     "inferredDomain": "exeter4002galvinlp.com",
     "securityPosture": null,
-    "scrapedAt": "2026-12-22T00:50:55.509Z"
+    "scrapedAt": "2026-12-22T01:25:48.981Z"
   },
   {
     "recordId": "formd:0002170870-26-000001",
@@ -1055,7 +1055,7 @@
     "dateOfFirstSale": "2026-12-10",
     "companyName": "Sabrina Inc.",
     "entityType": "Corporation",
-    "yearOfIncorporation": null,
+    "yearOfIncorporation": "2026",
     "street1": "12A WINSHIP LANE",
     "city": "WALNUT CREEK",
     "state": "CA",
@@ -1095,7 +1095,7 @@
     "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2170870/000217087026000001/primary_doc.xml",
     "inferredDomain": "sabrina.com",
     "securityPosture": null,
-    "scrapedAt": "2026-12-22T00:50:55.449Z"
+    "scrapedAt": "2026-12-22T01:25:48.886Z"
   },
   {
     "recordId": "formd:0002170773-26-000001",
@@ -1107,7 +1107,7 @@
     "dateOfFirstSale": null,
     "companyName": "4901 Timberline, LLC",
     "entityType": "Limited Liability Company",
-    "yearOfIncorporation": null,
+    "yearOfIncorporation": "2026",
     "street1": "17470 E REED PARKS RD",
     "city": "JONESTOWN",
     "state": "TX",
@@ -1156,7 +1156,7 @@
     "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2170773/000217077326000001/primary_doc.xml",
     "inferredDomain": "4901timberline.com",
     "securityPosture": null,
-    "scrapedAt": "2026-12-22T00:50:56.098Z"
+    "scrapedAt": "2026-12-22T01:25:49.310Z"
   },
   {
     "recordId": "formd:0002170717-26-000001",
@@ -1168,7 +1168,7 @@
     "dateOfFirstSale": "2026-12-04",
     "companyName": "Hokali, Inc.",
     "entityType": "Corporation",
-    "yearOfIncorporation": null,
+    "yearOfIncorporation": "Over 5 Years Ago",
     "street1": "4310 IRVING STREET",
     "city": "SAN FRANCISCO",
     "state": "CA",
@@ -1224,7 +1224,7 @@
     "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2170717/000217071726000001/primary_doc.xml",
     "inferredDomain": "hokali.com",
     "securityPosture": null,
-    "scrapedAt": "2026-12-22T00:50:56.029Z"
+    "scrapedAt": "2026-12-22T01:25:49.320Z"
   },
   {
     "recordId": "formd:0002170664-26-000001",
@@ -1236,7 +1236,7 @@
     "dateOfFirstSale": "2026-12-09",
     "companyName": "Huckleberry Signals, Inc.",
     "entityType": "Corporation",
-    "yearOfIncorporation": null,
+    "yearOfIncorporation": "2025",
     "street1": "15316 SAVIK LANE",
     "city": "FRENCHTOWN",
     "state": "MT",
@@ -1287,7 +1287,7 @@
     "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2170664/000217066426000001/primary_doc.xml",
     "inferredDomain": "huckleberrysignals.com",
     "securityPosture": null,
-    "scrapedAt": "2026-12-22T00:50:56.570Z"
+    "scrapedAt": "2026-12-22T01:25:49.701Z"
   },
   {
     "recordId": "formd:0002170636-26-000001",
@@ -1299,7 +1299,7 @@
     "dateOfFirstSale": "2026-12-18",
     "companyName": "Doogo Research, Inc.",
     "entityType": "Corporation",
-    "yearOfIncorporation": null,
+    "yearOfIncorporation": "2026",
     "street1": "13624 Paigewood Road",
     "city": "Midlothian",
     "state": "VA",
@@ -1340,7 +1340,7 @@
     "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2170636/000217063626000001/primary_doc.xml",
     "inferredDomain": "doogoresearch.com",
     "securityPosture": null,
-    "scrapedAt": "2026-12-22T00:50:56.611Z"
+    "scrapedAt": "2026-12-22T01:25:49.712Z"
   },
   {
     "recordId": "formd:0002170485-26-000001",
@@ -1352,7 +1352,7 @@
     "dateOfFirstSale": "2026-12-08",
     "companyName": "Digital Economy Real Estate Partners REIT II LLC",
     "entityType": "Limited Liability Company",
-    "yearOfIncorporation": null,
+    "yearOfIncorporation": "2026",
     "street1": "9830 COLONNADE BLVD, SUITE 700",
     "city": "SAN ANTONIO",
     "state": "TX",
@@ -1391,7 +1391,7 @@
     "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2170485/000217048526000001/primary_doc.xml",
     "inferredDomain": "digitaleconomyrealestatepartnersreitii.com",
     "securityPosture": null,
-    "scrapedAt": "2026-12-22T00:50:56.761Z"
+    "scrapedAt": "2026-12-22T01:25:49.800Z"
   },
   {
     "recordId": "formd:0002170484-26-000001",
@@ -1403,7 +1403,7 @@
     "dateOfFirstSale": "2026-12-08",
     "companyName": "Digital Economy Real Estate Partners REIT III LLC",
     "entityType": "Limited Liability Company",
-    "yearOfIncorporation": null,
+    "yearOfIncorporation": "2026",
     "street1": "9830 COLONNADE BLVD, SUITE 700",
     "city": "SAN ANTONIO",
     "state": "TX",
@@ -1442,7 +1442,7 @@
     "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2170484/000217048426000001/primary_doc.xml",
     "inferredDomain": "digitaleconomyrealestatepartnersreitiii.com",
     "securityPosture": null,
-    "scrapedAt": "2026-12-22T00:50:57.330Z"
+    "scrapedAt": "2026-12-22T01:25:50.282Z"
   },
   {
     "recordId": "formd:0002170483-26-000001",
@@ -1454,7 +1454,7 @@
     "dateOfFirstSale": "2026-12-08",
     "companyName": "Digital Economy Real Estate Partners REIT IV LLC",
     "entityType": "Limited Liability Company",
-    "yearOfIncorporation": null,
+    "yearOfIncorporation": "2026",
     "street1": "9830 COLONNADE BLVD, SUITE 700",
     "city": "SAN ANTONIO",
     "state": "TX",
@@ -1493,7 +1493,7 @@
     "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2170483/000217048326000001/primary_doc.xml",
     "inferredDomain": "digitaleconomyrealestatepartnersreitiv.com",
     "securityPosture": null,
-    "scrapedAt": "2026-12-22T00:50:57.346Z"
+    "scrapedAt": "2026-12-22T01:25:50.254Z"
   },
   {
     "recordId": "formd:0002170112-26-000003",
@@ -1505,7 +1505,7 @@
     "dateOfFirstSale": "2026-12-10",
     "companyName": "Avid Holdings LLC",
     "entityType": "Limited Liability Company",
-    "yearOfIncorporation": null,
+    "yearOfIncorporation": "Over 5 Years Ago",
     "street1": "14 EAST 33RD STREET",
     "city": "NEW YORK",
     "state": "NY",
@@ -1544,7 +1544,7 @@
     "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2170112/000217011226000003/primary_doc.xml",
     "inferredDomain": "avid.com",
     "securityPosture": null,
-    "scrapedAt": "2026-12-22T00:50:58.551Z"
+    "scrapedAt": "2026-12-22T01:25:51.081Z"
   },
   {
     "recordId": "formd:0002170043-26-000002",
@@ -1556,7 +1556,7 @@
     "dateOfFirstSale": "2023-12-29",
     "companyName": "Ability.AI Inc.",
     "entityType": "Corporation",
-    "yearOfIncorporation": null,
+    "yearOfIncorporation": "2023",
     "street1": "254 CHAPMAN ROAD",
     "city": "NEWARK",
     "state": "DE",
@@ -1599,7 +1599,7 @@
     "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2170043/000217004326000002/primary_doc.xml",
     "inferredDomain": "abilityai.com",
     "securityPosture": null,
-    "scrapedAt": "2026-12-22T00:50:58.565Z"
+    "scrapedAt": "2026-12-22T01:25:50.993Z"
   },
   {
     "recordId": "formd:0002169988-26-000001",
@@ -1611,7 +1611,7 @@
     "dateOfFirstSale": "2026-11-20",
     "companyName": "Tops Foods Inc.",
     "entityType": "Corporation",
-    "yearOfIncorporation": null,
+    "yearOfIncorporation": "2024",
     "street1": "2600 E. SOUTHLAKE BLVD.",
     "city": "SOUTHLAKE",
     "state": "TX",
@@ -1683,7 +1683,7 @@
     "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2169988/000216998826000001/primary_doc.xml",
     "inferredDomain": "topsfoods.com",
     "securityPosture": null,
-    "scrapedAt": "2026-12-22T00:50:59.298Z"
+    "scrapedAt": "2026-12-22T01:25:51.481Z"
   },
   {
     "recordId": "formd:0002169963-26-000001",
@@ -1695,7 +1695,7 @@
     "dateOfFirstSale": "2026-12-10",
     "companyName": "ARAME, Inc.",
     "entityType": "Corporation",
-    "yearOfIncorporation": null,
+    "yearOfIncorporation": "2023",
     "street1": "65 Rock Rd",
     "city": "Englewood Cliffs",
     "state": "NJ",
@@ -1737,7 +1737,7 @@
     "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2169963/000216996326000001/primary_doc.xml",
     "inferredDomain": "arame.com",
     "securityPosture": null,
-    "scrapedAt": "2026-12-22T00:50:59.247Z"
+    "scrapedAt": "2026-12-22T01:25:51.480Z"
   },
   {
     "recordId": "formd:0002169834-26-000002",
@@ -1749,7 +1749,7 @@
     "dateOfFirstSale": "2026-12-07",
     "companyName": "Radix Capital Management LLC",
     "entityType": "Limited Liability Company",
-    "yearOfIncorporation": null,
+    "yearOfIncorporation": "2026",
     "street1": "100 W MATSONFORD RD, SUITE 2-104",
     "city": "WAYNE",
     "state": "PA",
@@ -1810,7 +1810,7 @@
     "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2169834/000216983426000002/primary_doc.xml",
     "inferredDomain": "radixcapitalmanagement.com",
     "securityPosture": null,
-    "scrapedAt": "2026-12-22T00:50:59.878Z"
+    "scrapedAt": "2026-12-22T01:25:51.944Z"
   },
   {
     "recordId": "formd:0002169705-26-000001",
@@ -1822,7 +1822,7 @@
     "dateOfFirstSale": "2026-12-08",
     "companyName": "PRESSPREO REIT I LLC",
     "entityType": "Limited Liability Company",
-    "yearOfIncorporation": null,
+    "yearOfIncorporation": "2025",
     "street1": "650 Newport Center Dr.",
     "city": "Newport Beach",
     "state": "CA",
@@ -1884,7 +1884,7 @@
     "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2169705/000216970526000001/primary_doc.xml",
     "inferredDomain": "presspreoreiti.com",
     "securityPosture": null,
-    "scrapedAt": "2026-12-22T00:51:00.063Z"
+    "scrapedAt": "2026-12-22T01:25:51.945Z"
   },
   {
     "recordId": "formd:0002169434-26-000001",
@@ -1896,7 +1896,7 @@
     "dateOfFirstSale": "2026-12-09",
     "companyName": "Phoros OGD LLC",
     "entityType": "Limited Liability Company",
-    "yearOfIncorporation": null,
+    "yearOfIncorporation": "2026",
     "street1": "202 WASHINGTON STREET",
     "city": "BROOKLINE",
     "state": "MA",
@@ -1945,7 +1945,7 @@
     "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2169434/000216943426000001/primary_doc.xml",
     "inferredDomain": "phorosogd.com",
     "securityPosture": null,
-    "scrapedAt": "2026-12-22T00:51:01.308Z"
+    "scrapedAt": "2026-12-22T01:25:52.741Z"
   },
   {
     "recordId": "formd:0002169052-26-000003",
@@ -1957,7 +1957,7 @@
     "dateOfFirstSale": "2026-11-24",
     "companyName": "Monokrew, Inc",
     "entityType": "Corporation",
-    "yearOfIncorporation": null,
+    "yearOfIncorporation": "2026",
     "street1": "836 MCCAULEY WAY",
     "city": "SAINT CHARLES",
     "state": "MO",
@@ -2000,7 +2000,7 @@
     "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2169052/000216905226000003/primary_doc.xml",
     "inferredDomain": "monokrew.com",
     "securityPosture": null,
-    "scrapedAt": "2026-12-22T00:51:01.998Z"
+    "scrapedAt": "2026-12-22T01:25:53.193Z"
   },
   {
     "recordId": "formd:0002168024-26-000002",
@@ -2012,7 +2012,7 @@
     "dateOfFirstSale": "2026-12-08",
     "companyName": "BH Real Property Investments, LLC",
     "entityType": "Limited Liability Company",
-    "yearOfIncorporation": null,
+    "yearOfIncorporation": "2026",
     "street1": "4020 ASPEN GROVE DRIVE, SUITE 900",
     "city": "FRANKLIN",
     "state": "TN",
@@ -2074,7 +2074,7 @@
     "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2168024/000216802426000002/primary_doc.xml",
     "inferredDomain": "bhrealpropertyinvestments.com",
     "securityPosture": null,
-    "scrapedAt": "2026-12-22T00:51:02.605Z"
+    "scrapedAt": "2026-12-22T01:25:53.701Z"
   },
   {
     "recordId": "formd:0002167779-26-000001",
@@ -2086,7 +2086,7 @@
     "dateOfFirstSale": "2026-12-16",
     "companyName": "RoadGame, Inc.",
     "entityType": "Corporation",
-    "yearOfIncorporation": null,
+    "yearOfIncorporation": "2026",
     "street1": "11155 MERIDIAN HILL WAY",
     "city": "UPPER MARLBORO",
     "state": "MD",
@@ -2127,7 +2127,7 @@
     "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2167779/000216777926000001/primary_doc.xml",
     "inferredDomain": "roadgame.com",
     "securityPosture": null,
-    "scrapedAt": "2026-12-22T00:51:03.089Z"
+    "scrapedAt": "2026-12-22T01:25:54.251Z"
   },
   {
     "recordId": "formd:0002167566-26-000001",
@@ -2139,7 +2139,7 @@
     "dateOfFirstSale": "2026-12-04",
     "companyName": "Laevon Holdings, Inc.",
     "entityType": "Corporation",
-    "yearOfIncorporation": null,
+    "yearOfIncorporation": "2026",
     "street1": "680 Route 211 E",
     "city": "Middletown",
     "state": "NY",
@@ -2179,7 +2179,7 @@
     "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2167566/000216756626000001/primary_doc.xml",
     "inferredDomain": "laevon.com",
     "securityPosture": null,
-    "scrapedAt": "2026-12-22T00:51:03.172Z"
+    "scrapedAt": "2026-12-22T01:25:54.390Z"
   },
   {
     "recordId": "formd:0002167139-26-000001",
@@ -2191,7 +2191,7 @@
     "dateOfFirstSale": "2026-12-08",
     "companyName": "Vin Apartments REIT LLC",
     "entityType": "Limited Liability Company",
-    "yearOfIncorporation": null,
+    "yearOfIncorporation": "2026",
     "street1": "777 S. CALIFORNIA AVE.",
     "city": "PALO ALTO",
     "state": "CA",
@@ -2253,7 +2253,7 @@
     "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2167139/000216713926000001/primary_doc.xml",
     "inferredDomain": "vinapartmentsreit.com",
     "securityPosture": null,
-    "scrapedAt": "2026-12-22T00:51:03.830Z"
+    "scrapedAt": "2026-12-22T01:25:54.827Z"
   },
   {
     "recordId": "formd:0002167137-26-000001",
@@ -2265,7 +2265,7 @@
     "dateOfFirstSale": "2026-12-08",
     "companyName": "Next on Sixth REIT LLC",
     "entityType": "Limited Liability Company",
-    "yearOfIncorporation": null,
+    "yearOfIncorporation": "2026",
     "street1": "777 S. CALIFORNIA AVE.",
     "city": "PALO ALTO",
     "state": "CA",
@@ -2327,7 +2327,7 @@
     "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2167137/000216713726000001/primary_doc.xml",
     "inferredDomain": "nextonsixthreit.com",
     "securityPosture": null,
-    "scrapedAt": "2026-12-22T00:51:03.959Z"
+    "scrapedAt": "2026-12-22T01:25:54.782Z"
   },
   {
     "recordId": "formd:0002167030-26-000001",
@@ -2339,7 +2339,7 @@
     "dateOfFirstSale": "2026-12-17",
     "companyName": "Missing Piece Guardian, LLC",
     "entityType": "Limited Liability Company",
-    "yearOfIncorporation": null,
+    "yearOfIncorporation": "2026",
     "street1": "503 HIGHLAND AVE",
     "city": "JEANNETE",
     "state": "PA",
@@ -2378,7 +2378,7 @@
     "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2167030/000216703026000001/primary_doc.xml",
     "inferredDomain": "missingpieceguardian.com",
     "securityPosture": null,
-    "scrapedAt": "2026-12-22T00:51:04.529Z"
+    "scrapedAt": "2026-12-22T01:25:55.350Z"
   },
   {
     "recordId": "formd:0002166827-26-000001",
@@ -2390,7 +2390,7 @@
     "dateOfFirstSale": "2026-12-09",
     "companyName": "Flipside 38, LLC",
     "entityType": "Limited Liability Company",
-    "yearOfIncorporation": null,
+    "yearOfIncorporation": "2026",
     "street1": "1344 LA FRANCE STREET NE",
     "city": "ATLANTA",
     "state": "GA",
@@ -2449,7 +2449,7 @@
     "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2166827/000216682726000001/primary_doc.xml",
     "inferredDomain": "flipside38.com",
     "securityPosture": null,
-    "scrapedAt": "2026-12-22T00:51:04.629Z"
+    "scrapedAt": "2026-12-22T01:25:55.342Z"
   },
   {
     "recordId": "formd:0002166634-26-000001",
@@ -2461,7 +2461,7 @@
     "dateOfFirstSale": "2026-12-12",
     "companyName": "Evolve Veterinary Care, Inc",
     "entityType": "Corporation",
-    "yearOfIncorporation": null,
+    "yearOfIncorporation": "2025",
     "street1": "4836 FOX HUNT TRL",
     "city": "BOCA RATON",
     "state": "FL",
@@ -2510,7 +2510,7 @@
     "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2166634/000216663426000001/primary_doc.xml",
     "inferredDomain": "evolveveterinarycare.com",
     "securityPosture": null,
-    "scrapedAt": "2026-12-22T00:51:05.129Z"
+    "scrapedAt": "2026-12-22T01:25:56.161Z"
   },
   {
     "recordId": "formd:0002166533-26-000001",
@@ -2522,7 +2522,7 @@
     "dateOfFirstSale": "2026-12-10",
     "companyName": "Gaingels Marble LLC",
     "entityType": "Limited Liability Company",
-    "yearOfIncorporation": null,
+    "yearOfIncorporation": "2026",
     "street1": "C/O GAINGELS MANAGEMENT LLC",
     "city": "BURLINGTON",
     "state": "VT",
@@ -2564,7 +2564,7 @@
     "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2166533/000216653326000001/primary_doc.xml",
     "inferredDomain": "gaingelsmarble.com",
     "securityPosture": null,
-    "scrapedAt": "2026-12-22T00:51:05.203Z"
+    "scrapedAt": "2026-12-22T01:25:56.154Z"
   },
   {
     "recordId": "formd:0002166304-26-000001",
@@ -2576,7 +2576,7 @@
     "dateOfFirstSale": "2026-12-18",
     "companyName": "Acretrader 301 LLC",
     "entityType": "Limited Liability Company",
-    "yearOfIncorporation": null,
+    "yearOfIncorporation": "2026",
     "street1": "112 WEST CENTER STREET",
     "city": "FAYETTEVILLE",
     "state": "AR",
@@ -2615,6 +2615,590 @@
     "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2166304/000216630426000001/primary_doc.xml",
     "inferredDomain": "acretrader301.com",
     "securityPosture": null,
-    "scrapedAt": "2026-12-22T00:51:05.906Z"
+    "scrapedAt": "2026-12-22T01:25:56.613Z"
+  },
+  {
+    "recordId": "formd:0002165762-26-000002",
+    "cik": "0002165762",
+    "accessionNumber": "0002165762-26-000002",
+    "formType": "D",
+    "isAmendment": false,
+    "filingDate": "2026-12-21",
+    "dateOfFirstSale": "2026-06-19",
+    "companyName": "Telesti Labs Inc.",
+    "entityType": "Corporation",
+    "yearOfIncorporation": "2026",
+    "street1": "7219 Auburn Blaze Lane",
+    "city": "Austin",
+    "state": "TX",
+    "zipCode": "78744",
+    "issuerPhone": "+1-413-320-9556",
+    "industryGroupType": "Biotechnology",
+    "isInvestmentFund": false,
+    "revenueRange": "No Revenues",
+    "exemptionsClaimed": [
+      "06b"
+    ],
+    "securityTypes": [
+      "Other"
+    ],
+    "totalOfferingAmountUsd": 325000,
+    "isIndefiniteOffering": false,
+    "totalAmountSoldUsd": 325000,
+    "totalRemainingUsd": 0,
+    "minimumInvestmentUsd": null,
+    "totalInvestorsCount": 7,
+    "primaryExecutiveName": "Graham Pilger",
+    "primaryExecutiveRole": "Executive Officer",
+    "executives": [
+      {
+        "fullName": "Graham Pilger",
+        "firstName": "Graham",
+        "lastName": "Pilger",
+        "roles": [
+          "Executive Officer",
+          "Director"
+        ],
+        "city": "Austin",
+        "state": "TX"
+      },
+      {
+        "fullName": "Uros Laban",
+        "firstName": "Uros",
+        "lastName": "Laban",
+        "roles": [
+          "Executive Officer",
+          "Director"
+        ],
+        "city": "Austin",
+        "state": "TX"
+      }
+    ],
+    "filingUrl": "https://www.sec.gov/Archives/edgar/data/2165762/000216576226000002/0002165762-26-000002-index.htm",
+    "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2165762/000216576226000002/primary_doc.xml",
+    "inferredDomain": "telestilabs.com",
+    "securityPosture": null,
+    "scrapedAt": "2026-12-22T01:25:57.143Z"
+  },
+  {
+    "recordId": "formd:0002165762-26-000001",
+    "cik": "0002165762",
+    "accessionNumber": "0002165762-26-000001",
+    "formType": "D",
+    "isAmendment": false,
+    "filingDate": "2026-12-21",
+    "dateOfFirstSale": "2026-12-10",
+    "companyName": "Telesti Labs Inc.",
+    "entityType": "Corporation",
+    "yearOfIncorporation": "2026",
+    "street1": "7219 Auburn Blaze Lane",
+    "city": "Austin",
+    "state": "TX",
+    "zipCode": "78744",
+    "issuerPhone": "+1-413-320-9556",
+    "industryGroupType": "Biotechnology",
+    "isInvestmentFund": false,
+    "revenueRange": "No Revenues",
+    "exemptionsClaimed": [
+      "06b"
+    ],
+    "securityTypes": [
+      "Other"
+    ],
+    "totalOfferingAmountUsd": 1000000,
+    "isIndefiniteOffering": false,
+    "totalAmountSoldUsd": 175000,
+    "totalRemainingUsd": 825000,
+    "minimumInvestmentUsd": null,
+    "totalInvestorsCount": 3,
+    "primaryExecutiveName": "Graham Pilger",
+    "primaryExecutiveRole": "Executive Officer",
+    "executives": [
+      {
+        "fullName": "Graham Pilger",
+        "firstName": "Graham",
+        "lastName": "Pilger",
+        "roles": [
+          "Executive Officer",
+          "Director"
+        ],
+        "city": "Austin",
+        "state": "TX"
+      },
+      {
+        "fullName": "Uros Laban",
+        "firstName": "Uros",
+        "lastName": "Laban",
+        "roles": [
+          "Executive Officer",
+          "Director"
+        ],
+        "city": "Austin",
+        "state": "TX"
+      }
+    ],
+    "filingUrl": "https://www.sec.gov/Archives/edgar/data/2165762/000216576226000001/0002165762-26-000001-index.htm",
+    "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2165762/000216576226000001/primary_doc.xml",
+    "inferredDomain": "telestilabs.com",
+    "securityPosture": null,
+    "scrapedAt": "2026-12-22T01:25:57.170Z"
+  },
+  {
+    "recordId": "formd:0002164273-26-000001",
+    "cik": "0002164273",
+    "accessionNumber": "0002164273-26-000001",
+    "formType": "D",
+    "isAmendment": false,
+    "filingDate": "2026-12-21",
+    "dateOfFirstSale": "2026-12-10",
+    "companyName": "SGP - Cramerton, LLC",
+    "entityType": "Limited Liability Company",
+    "yearOfIncorporation": "2026",
+    "street1": "4521 SHARON ROAD SUITE 275",
+    "city": "CHARLOTTE",
+    "state": "NC",
+    "zipCode": "28211",
+    "issuerPhone": "+1-704-909-4500",
+    "industryGroupType": "Commercial",
+    "isInvestmentFund": false,
+    "revenueRange": "$1,000,001 - $5,000,000",
+    "exemptionsClaimed": [
+      "06c"
+    ],
+    "securityTypes": [
+      "Equity"
+    ],
+    "totalOfferingAmountUsd": 2275000,
+    "isIndefiniteOffering": false,
+    "totalAmountSoldUsd": 0,
+    "totalRemainingUsd": 2275000,
+    "minimumInvestmentUsd": null,
+    "totalInvestorsCount": 19,
+    "primaryExecutiveName": "George A Morgan III",
+    "primaryExecutiveRole": "Executive Officer",
+    "executives": [
+      {
+        "fullName": "George A Morgan III",
+        "firstName": "George",
+        "lastName": "Morgan III",
+        "roles": [
+          "Executive Officer"
+        ],
+        "city": "Charlotte",
+        "state": "NC"
+      },
+      {
+        "fullName": "Derek Lee Copeland",
+        "firstName": "Derek",
+        "lastName": "Copeland",
+        "roles": [
+          "Executive Officer"
+        ],
+        "city": "Charlotte",
+        "state": "NC"
+      }
+    ],
+    "filingUrl": "https://www.sec.gov/Archives/edgar/data/2164273/000216427326000001/0002164273-26-000001-index.htm",
+    "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2164273/000216427326000001/primary_doc.xml",
+    "inferredDomain": "sgpcramerton.com",
+    "securityPosture": null,
+    "scrapedAt": "2026-12-22T01:25:57.563Z"
+  },
+  {
+    "recordId": "formd:0002163214-26-000001",
+    "cik": "0002163214",
+    "accessionNumber": "0002163214-26-000001",
+    "formType": "D",
+    "isAmendment": false,
+    "filingDate": "2026-12-21",
+    "dateOfFirstSale": "2026-11-03",
+    "companyName": "RECO Technologies, Inc.",
+    "entityType": "Corporation",
+    "yearOfIncorporation": "2023",
+    "street1": "1 HALLOCK PLACE",
+    "city": "ARMONK",
+    "state": "NY",
+    "zipCode": "10504",
+    "issuerPhone": "+1-914-365-0565",
+    "industryGroupType": "Retailing",
+    "isInvestmentFund": false,
+    "revenueRange": "Decline to Disclose",
+    "exemptionsClaimed": [
+      "06b"
+    ],
+    "securityTypes": [
+      "Option / Warrant",
+      "SAFE / Security to be Acquired"
+    ],
+    "totalOfferingAmountUsd": 385000,
+    "isIndefiniteOffering": false,
+    "totalAmountSoldUsd": 385000,
+    "totalRemainingUsd": 0,
+    "minimumInvestmentUsd": null,
+    "totalInvestorsCount": 6,
+    "primaryExecutiveName": "Doron Pakravan",
+    "primaryExecutiveRole": "Executive Officer",
+    "executives": [
+      {
+        "fullName": "Doron Pakravan",
+        "firstName": "Doron",
+        "lastName": "Pakravan",
+        "roles": [
+          "Executive Officer",
+          "Director"
+        ],
+        "city": "ARMONK",
+        "state": "NY"
+      },
+      {
+        "fullName": "Nolan Laub Weiss",
+        "firstName": "Nolan",
+        "lastName": "Weiss",
+        "roles": [
+          "Executive Officer",
+          "Director"
+        ],
+        "city": "ARMONK",
+        "state": "NY"
+      }
+    ],
+    "filingUrl": "https://www.sec.gov/Archives/edgar/data/2163214/000216321426000001/0002163214-26-000001-index.htm",
+    "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2163214/000216321426000001/primary_doc.xml",
+    "inferredDomain": "recotechnologies.com",
+    "securityPosture": null,
+    "scrapedAt": "2026-12-22T01:25:57.961Z"
+  },
+  {
+    "recordId": "formd:0002163201-26-000001",
+    "cik": "0002163201",
+    "accessionNumber": "0002163201-26-000001",
+    "formType": "D",
+    "isAmendment": false,
+    "filingDate": "2026-12-21",
+    "dateOfFirstSale": "2026-09-30",
+    "companyName": "Rado Royalties III, LLC",
+    "entityType": "Limited Liability Company",
+    "yearOfIncorporation": "2026",
+    "street1": "5 INVERNESS DRIVE EAST",
+    "city": "ENGLEWOOD",
+    "state": "CO",
+    "zipCode": "80112",
+    "issuerPhone": "+1-970-695-2600",
+    "industryGroupType": "Oil and Gas",
+    "isInvestmentFund": false,
+    "revenueRange": "Decline to Disclose",
+    "exemptionsClaimed": [
+      "06b"
+    ],
+    "securityTypes": [
+      "Equity"
+    ],
+    "totalOfferingAmountUsd": 22000000,
+    "isIndefiniteOffering": false,
+    "totalAmountSoldUsd": 19425000,
+    "totalRemainingUsd": 2575000,
+    "minimumInvestmentUsd": null,
+    "totalInvestorsCount": 46,
+    "primaryExecutiveName": "Chad Michael Isaacs",
+    "primaryExecutiveRole": "Executive Officer",
+    "executives": [
+      {
+        "fullName": "Chad Michael Isaacs",
+        "firstName": "Chad",
+        "lastName": "Isaacs",
+        "roles": [
+          "Executive Officer"
+        ],
+        "city": "Englewood",
+        "state": "CO"
+      }
+    ],
+    "filingUrl": "https://www.sec.gov/Archives/edgar/data/2163201/000216320126000001/0002163201-26-000001-index.htm",
+    "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2163201/000216320126000001/primary_doc.xml",
+    "inferredDomain": "radoroyaltiesiii.com",
+    "securityPosture": null,
+    "scrapedAt": "2026-12-22T01:25:58.341Z"
+  },
+  {
+    "recordId": "formd:0002162828-26-000001",
+    "cik": "0002162828",
+    "accessionNumber": "0002162828-26-000001",
+    "formType": "D",
+    "isAmendment": false,
+    "filingDate": "2026-12-21",
+    "dateOfFirstSale": null,
+    "companyName": "TDC Opportunity Fund V, L.P.",
+    "entityType": "Limited Partnership",
+    "yearOfIncorporation": "2024",
+    "street1": "3411 RICHMOND AVENUE",
+    "city": "HOUSTON",
+    "state": "TX",
+    "zipCode": "77046",
+    "issuerPhone": "+1-888-610-1200",
+    "industryGroupType": "Commercial",
+    "isInvestmentFund": false,
+    "revenueRange": "Decline to Disclose",
+    "exemptionsClaimed": [
+      "06b"
+    ],
+    "securityTypes": [
+      "Equity",
+      "Pooled Investment Fund Interest"
+    ],
+    "totalOfferingAmountUsd": null,
+    "isIndefiniteOffering": true,
+    "totalAmountSoldUsd": 0,
+    "totalRemainingUsd": null,
+    "minimumInvestmentUsd": null,
+    "totalInvestorsCount": 0,
+    "primaryExecutiveName": "(none) TDC Opportunity FV, LLC",
+    "primaryExecutiveRole": "Executive Officer",
+    "executives": [
+      {
+        "fullName": "(none) TDC Opportunity FV, LLC",
+        "firstName": "(none)",
+        "lastName": "TDC Opportunity FV, LLC",
+        "roles": [
+          "Executive Officer"
+        ],
+        "city": "Houston",
+        "state": "TX"
+      },
+      {
+        "fullName": "Brian Dinerstein",
+        "firstName": "Brian",
+        "lastName": "Dinerstein",
+        "roles": [
+          "Executive Officer",
+          "Director"
+        ],
+        "city": "Houston",
+        "state": "TX"
+      },
+      {
+        "fullName": "John Caltagirone",
+        "firstName": "John",
+        "lastName": "Caltagirone",
+        "roles": [
+          "Executive Officer",
+          "Director"
+        ],
+        "city": "Houston",
+        "state": "TX"
+      },
+      {
+        "fullName": "Jack Dinerstein",
+        "firstName": "Jack",
+        "lastName": "Dinerstein",
+        "roles": [
+          "Executive Officer"
+        ],
+        "city": "Houston",
+        "state": "TX"
+      },
+      {
+        "fullName": "Tom Caltagirone",
+        "firstName": "Tom",
+        "lastName": "Caltagirone",
+        "roles": [
+          "Executive Officer"
+        ],
+        "city": "Houston",
+        "state": "TX"
+      },
+      {
+        "fullName": "Brad Dinerstein",
+        "firstName": "Brad",
+        "lastName": "Dinerstein",
+        "roles": [
+          "Executive Officer"
+        ],
+        "city": "Houston",
+        "state": "TX"
+      },
+      {
+        "fullName": "Ryan Sims",
+        "firstName": "Ryan",
+        "lastName": "Sims",
+        "roles": [
+          "Executive Officer"
+        ],
+        "city": "Houston",
+        "state": "TX"
+      }
+    ],
+    "filingUrl": "https://www.sec.gov/Archives/edgar/data/2162828/000216282826000001/0002162828-26-000001-index.htm",
+    "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2162828/000216282826000001/primary_doc.xml",
+    "inferredDomain": "tdcopportunityfundvlp.com",
+    "securityPosture": null,
+    "scrapedAt": "2026-12-22T01:25:58.359Z"
+  },
+  {
+    "recordId": "formd:0002160092-26-000001",
+    "cik": "0002160092",
+    "accessionNumber": "0002160092-26-000001",
+    "formType": "D",
+    "isAmendment": false,
+    "filingDate": "2026-12-21",
+    "dateOfFirstSale": null,
+    "companyName": "TDC V SPV, L.P.",
+    "entityType": "Limited Partnership",
+    "yearOfIncorporation": "2026",
+    "street1": "3411 RICHMOND AVENUE",
+    "city": "HOUSTON",
+    "state": "TX",
+    "zipCode": "77046",
+    "issuerPhone": "+1-888-610-1200",
+    "industryGroupType": "Commercial",
+    "isInvestmentFund": false,
+    "revenueRange": "Decline to Disclose",
+    "exemptionsClaimed": [
+      "06b"
+    ],
+    "securityTypes": [
+      "Equity",
+      "Pooled Investment Fund Interest"
+    ],
+    "totalOfferingAmountUsd": null,
+    "isIndefiniteOffering": true,
+    "totalAmountSoldUsd": 0,
+    "totalRemainingUsd": null,
+    "minimumInvestmentUsd": null,
+    "totalInvestorsCount": 0,
+    "primaryExecutiveName": "Brian Dinerstein",
+    "primaryExecutiveRole": "Executive Officer",
+    "executives": [
+      {
+        "fullName": "Brian Dinerstein",
+        "firstName": "Brian",
+        "lastName": "Dinerstein",
+        "roles": [
+          "Executive Officer",
+          "Director"
+        ],
+        "city": "Houston",
+        "state": "TX"
+      },
+      {
+        "fullName": "John Caltagirone",
+        "firstName": "John",
+        "lastName": "Caltagirone",
+        "roles": [
+          "Executive Officer",
+          "Director"
+        ],
+        "city": "Houston",
+        "state": "TX"
+      },
+      {
+        "fullName": "Jack Dinerstein",
+        "firstName": "Jack",
+        "lastName": "Dinerstein",
+        "roles": [
+          "Executive Officer"
+        ],
+        "city": "Houston",
+        "state": "TX"
+      },
+      {
+        "fullName": "Tom Caltagirone",
+        "firstName": "Tom",
+        "lastName": "Caltagirone",
+        "roles": [
+          "Executive Officer"
+        ],
+        "city": "Houston",
+        "state": "TX"
+      },
+      {
+        "fullName": "Brad Dinerstein",
+        "firstName": "Brad",
+        "lastName": "Dinerstein",
+        "roles": [
+          "Executive Officer"
+        ],
+        "city": "Houston",
+        "state": "TX"
+      },
+      {
+        "fullName": "Ryan Sims",
+        "firstName": "Ryan",
+        "lastName": "Sims",
+        "roles": [
+          "Executive Officer"
+        ],
+        "city": "Houston",
+        "state": "TX"
+      },
+      {
+        "fullName": "N/A TDC Opportunity FV, LLC",
+        "firstName": "N/A",
+        "lastName": "TDC Opportunity FV, LLC",
+        "roles": [
+          "Executive Officer"
+        ],
+        "city": "Houston",
+        "state": "TX"
+      }
+    ],
+    "filingUrl": "https://www.sec.gov/Archives/edgar/data/2160092/000216009226000001/0002160092-26-000001-index.htm",
+    "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2160092/000216009226000001/primary_doc.xml",
+    "inferredDomain": "tdcvspvlp.com",
+    "securityPosture": null,
+    "scrapedAt": "2026-12-22T01:25:59.198Z"
+  },
+  {
+    "recordId": "formd:0002155293-26-000001",
+    "cik": "0002155293",
+    "accessionNumber": "0002155293-26-000001",
+    "formType": "D",
+    "isAmendment": false,
+    "filingDate": "2026-12-21",
+    "dateOfFirstSale": "2026-12-10",
+    "companyName": "Gaingels Bharat Semi LLC",
+    "entityType": "Limited Liability Company",
+    "yearOfIncorporation": "2026",
+    "street1": "C/O GAINGELS MANAGEMENT LLC",
+    "city": "BURLINGTON",
+    "state": "VT",
+    "zipCode": "05401",
+    "issuerPhone": "+1-773-837-1889",
+    "industryGroupType": "Other",
+    "isInvestmentFund": false,
+    "revenueRange": "Decline to Disclose",
+    "exemptionsClaimed": [
+      "06b",
+      "3C",
+      "3C.1"
+    ],
+    "securityTypes": [
+      "Equity",
+      "Pooled Investment Fund Interest"
+    ],
+    "totalOfferingAmountUsd": 198057,
+    "isIndefiniteOffering": false,
+    "totalAmountSoldUsd": 0,
+    "totalRemainingUsd": 198057,
+    "minimumInvestmentUsd": null,
+    "totalInvestorsCount": 12,
+    "primaryExecutiveName": "Paul Grossinger",
+    "primaryExecutiveRole": "Executive Officer",
+    "executives": [
+      {
+        "fullName": "Paul Grossinger",
+        "firstName": "Paul",
+        "lastName": "Grossinger",
+        "roles": [
+          "Executive Officer"
+        ],
+        "city": "Burlington",
+        "state": "VT"
+      }
+    ],
+    "filingUrl": "https://www.sec.gov/Archives/edgar/data/2155293/000215529326000001/0002155293-26-000001-index.htm",
+    "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2155293/000215529326000001/primary_doc.xml",
+    "inferredDomain": "gaingelsbharatsemi.com",
+    "securityPosture": null,
+    "scrapedAt": "2026-12-22T01:26:00.521Z"
   }
 ]

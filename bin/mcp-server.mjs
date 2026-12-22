@@ -4,7 +4,7 @@ import process from 'node:process';
 import { pathToFileURL } from 'node:url';
 
 const SERVER_NAME = 'b2b-intent-signals-mcp';
-const SERVER_VERSION = '1.1.0';
+const SERVER_VERSION = '1.1.1';
 const SUPPORTED_PROTOCOL_VERSIONS = ['2025-06-18', '2025-03-26', '2024-11-05'];
 const DEFAULT_PROTOCOL_VERSION = '2024-11-05';
 const APIFY_SETUP_URL = 'https://console.apify.com/settings/integrations';
@@ -485,7 +485,65 @@ function parseOptionalInt(raw) {
   return Number.isFinite(n) && n >= 0 ? Math.round(n) : null;
 }
 
-async function fetchDirectFormDFallback(rawArguments, options = {}) {
+function formatUsPhone(raw) {
+  if (!raw) return null;
+  const digits = String(raw).replace(/\D+/g, '');
+  if (digits.length === 10) {
+    return `+1-${digits.slice(0, 3)}-${digits.slice(3, 6)}-${digits.slice(6)}`;
+  }
+  if (digits.length === 11 && digits.startsWith('1')) {
+    return `+1-${digits.slice(1, 4)}-${digits.slice(4, 7)}-${digits.slice(7)}`;
+  }
+  const cleaned = String(raw).trim();
+  return cleaned.length >= 7 ? cleaned : null;
+}
+
+function cleanPersonNamePart(raw) {
+  if (!raw) return '';
+  const stripped = String(raw)
+    .trim()
+    .replace(/^[-–—_\s]+/, '')
+    .replace(/[-–—_\s]+$/, '')
+    .trim();
+  return /[A-Za-z0-9]/.test(stripped) ? stripped : '';
+}
+
+function parseYearOfIncorporation(issuerXml) {
+  const yearBlock =
+    extractXmlBlock(issuerXml, 'yearOfInc') || extractXmlBlock(issuerXml, 'yearOfIncorporation');
+  if (!yearBlock) return null;
+  const explicitYear = extractXmlText(yearBlock, 'value');
+  if (explicitYear && /^\d{4}$/.test(explicitYear)) return explicitYear;
+  if (/^true$/i.test(extractXmlText(yearBlock, 'yetToBeFormed') || '')) return 'Yet to Be Formed';
+  if (/^true$/i.test(extractXmlText(yearBlock, 'overFiveYears') || '')) return 'Over 5 Years Ago';
+  const direct = yearBlock.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
+  return /^\d{4}$/.test(direct) ? direct : null;
+}
+
+function inferDomainSimple(entityName) {
+  const cleaned = String(entityName || '')
+    .toLowerCase()
+    .replace(
+      /\b(?:inc|incorporated|corp|corporation|llc|l\.l\.c|lp|l\.p|ltd|limited|holdings|group|co|company)\b\.?/g,
+      ' '
+    )
+    .replace(/[^a-z0-9]+/g, '')
+    .trim();
+  return cleaned.length >= 3 ? `${cleaned}.com` : null;
+}
+
+const SECURITY_TAG_LABELS = [
+  ['isEquityType', 'Equity'],
+  ['isDebtType', 'Debt'],
+  ['isOptionToAcquireType', 'Option / Warrant'],
+  ['isSecurityToBeAcquiredType', 'SAFE / Security to be Acquired'],
+  ['isPooledInvestmentFundType', 'Pooled Investment Fund Interest'],
+  ['isTenantInCommonType', 'Tenant-in-Common'],
+  ['isMineralPropertyType', 'Mineral Property'],
+  ['isOtherType', 'Other'],
+];
+
+export async function fetchDirectFormDFallback(rawArguments = {}, options = {}) {
   const fetchFn = options.fetchImpl || globalThis.fetch;
   const envObj = options.env || process.env;
   const eftsBase = (envObj.SEC_EFTS_BASE_URL || 'https://efts.sec.gov').replace(/\/+$/, '');
@@ -498,45 +556,55 @@ async function fetchDirectFormDFallback(rawArguments, options = {}) {
   const daysBack = Math.min(90, Math.max(1, Number(rawArguments.daysBack ?? 14)));
   const includeAmendments = Boolean(rawArguments.includeAmendments);
   const excludeFunds = rawArguments.excludeInvestmentFunds !== false;
-  const hardCap = Math.min(10, Math.max(1, Number(rawArguments.maxItems ?? 10)));
+  const hardCap = Math.min(250, Math.max(1, Number(rawArguments.maxItems ?? 10)));
 
   const now = new Date();
   const endIso = now.toISOString().slice(0, 10);
   const startIso = new Date(now.getTime() - daysBack * 86_400_000).toISOString().slice(0, 10);
-  const qs = new URLSearchParams({
-    forms: includeAmendments ? 'D,D/A' : 'D',
-    startdt: startIso,
-    enddt: endIso,
-    from: '0',
-    size: '60',
-  });
-  if (typeof rawArguments.searchQuery === 'string' && rawArguments.searchQuery.trim()) {
-    qs.set('q', rawArguments.searchQuery.trim());
-  }
-
-  const listRes = await fetchFn(`${eftsBase}/LATEST/search-index?${qs.toString()}`, {
-    headers: { Accept: 'application/json', 'User-Agent': secUa },
-    signal: AbortSignal.timeout(25_000),
-  });
-  if (!listRes.ok) {
-    throw new Error(`SEC EDGAR EFTS returned HTTP ${listRes.status}`);
-  }
-  const listJson = await listRes.json();
-  const hits = listJson?.hits?.hits ?? [];
+  const targetCandidates = Math.min(300, Math.max(50, hardCap * 3));
   const filings = [];
   const seen = new Set();
 
-  for (const h of hits) {
-    const adsh = String(h?._source?.adsh || String(h?._id || '').split(':')[0] || '').trim();
-    const cik = String(h?._source?.ciks?.[0] || adsh.split('-')[0] || '').trim();
-    if (!/^\d{10}-\d{2}-\d{6}$/.test(adsh) || !cik || seen.has(adsh)) continue;
-    seen.add(adsh);
-    filings.push({
-      cik,
-      accessionNumber: adsh,
-      filingDate: h?._source?.file_date || endIso,
-      formType: h?._source?.form === 'D/A' ? 'D/A' : 'D',
+  for (let fromOffset = 0; fromOffset < 400 && filings.length < targetCandidates; fromOffset += 100) {
+    const qs = new URLSearchParams({
+      forms: includeAmendments ? 'D,D/A' : 'D',
+      startdt: startIso,
+      enddt: endIso,
+      from: String(fromOffset),
+      size: '100',
     });
+    if (typeof rawArguments.searchQuery === 'string' && rawArguments.searchQuery.trim()) {
+      qs.set('q', rawArguments.searchQuery.trim());
+    }
+
+    const listRes = await fetchFn(`${eftsBase}/LATEST/search-index?${qs.toString()}`, {
+      headers: { Accept: 'application/json', 'User-Agent': secUa },
+      signal: AbortSignal.timeout(25_000),
+    });
+    if (!listRes.ok) {
+      if (fromOffset === 0) throw new Error(`SEC EDGAR EFTS returned HTTP ${listRes.status}`);
+      break;
+    }
+    const listJson = await listRes.json();
+    const hits = listJson?.hits?.hits ?? [];
+
+    for (const h of hits) {
+      const adsh = String(h?._source?.adsh || String(h?._id || '').split(':')[0] || '').trim();
+      const cik = String(h?._source?.ciks?.[0] || adsh.split('-')[0] || '').trim();
+      if (!/^\d{10}-\d{2}-\d{6}$/.test(adsh) || !cik || seen.has(adsh)) continue;
+      const rawForm = String(h?._source?.form || 'D').trim().toUpperCase();
+      if (rawForm !== 'D' && rawForm !== 'D/A') continue;
+      if (rawForm === 'D/A' && !includeAmendments) continue;
+      seen.add(adsh);
+      filings.push({
+        cik,
+        accessionNumber: adsh,
+        filingDate: h?._source?.file_date || endIso,
+        formType: rawForm === 'D/A' ? 'D/A' : 'D',
+      });
+    }
+
+    if (hits.length < 100) break;
   }
 
   const items = [];
@@ -545,6 +613,7 @@ async function fetchDirectFormDFallback(rawArguments, options = {}) {
     const cikInt = f.cik.replace(/\D+/g, '').replace(/^0+/, '') || '0';
     const accNoHyphen = f.accessionNumber.replace(/-/g, '');
     const xmlUrl = `${archivesBase}/Archives/edgar/data/${cikInt}/${accNoHyphen}/primary_doc.xml`;
+    const filingUrl = `${archivesBase}/Archives/edgar/data/${cikInt}/${accNoHyphen}/${f.accessionNumber}-index.htm`;
     const xmlRes = await fetchFn(xmlUrl, {
       headers: { Accept: 'application/xml, text/xml', 'User-Agent': secUa },
       signal: AbortSignal.timeout(15_000),
@@ -557,12 +626,12 @@ async function fetchDirectFormDFallback(rawArguments, options = {}) {
     const offering = extractXmlBlock(xml, 'offeringData') || xml;
     const industryBlock = extractXmlBlock(offering, 'industryGroup');
     const industryGroupType = extractXmlText(industryBlock, 'industryGroupType');
-    const isFund =
+    const isInvestmentFund =
       extractXmlBlock(industryBlock || '', 'investmentFundInfo') !== null ||
       /pooled investment|hedge fund|venture capital fund|private equity fund/i.test(
         industryGroupType || ''
       );
-    if (excludeFunds && isFund) continue;
+    if (excludeFunds && isInvestmentFund) continue;
 
     const state = (extractXmlText(addr, 'stateOrCountry') || '').toUpperCase() || null;
     if (
@@ -574,8 +643,11 @@ async function fetchDirectFormDFallback(rawArguments, options = {}) {
     }
 
     const amounts = extractXmlBlock(offering, 'offeringSalesAmounts');
-    const totalOfferingAmountUsd = parseOptionalInt(extractXmlText(amounts, 'totalOfferingAmount'));
+    const rawOfferingAmt = extractXmlText(amounts, 'totalOfferingAmount');
+    const isIndefiniteOffering = /indefinite/i.test(rawOfferingAmt || '');
+    const totalOfferingAmountUsd = parseOptionalInt(rawOfferingAmt);
     const totalAmountSoldUsd = parseOptionalInt(extractXmlText(amounts, 'totalAmountSold'));
+    const totalRemainingUsd = parseOptionalInt(extractXmlText(amounts, 'totalRemaining'));
     const minSold = Number(rawArguments.minAmountSoldUsd ?? 0);
     if (minSold > 0 && (totalAmountSoldUsd ?? totalOfferingAmountUsd ?? 0) < minSold) continue;
 
@@ -590,41 +662,113 @@ async function fetchDirectFormDFallback(rawArguments, options = {}) {
       continue;
     }
 
+    const filingTypeBlock = extractXmlBlock(offering, 'typeOfFiling');
+    const submissionType = (extractXmlText(xml, 'submissionType') || f.formType || 'D').toUpperCase();
+    const isAmendmentTag = extractXmlText(
+      extractXmlBlock(filingTypeBlock || '', 'newOrAmendment'),
+      'isAmendment'
+    );
+    const isAmendment = submissionType === 'D/A' || /^true$/i.test(isAmendmentTag || '');
+    if (isAmendment && !includeAmendments) continue;
+
+    const dateOfFirstSale = extractXmlText(
+      extractXmlBlock(filingTypeBlock || '', 'dateOfFirstSale'),
+      'value'
+    );
+    const exemptionsClaimed = extractAllXmlBlocks(
+      extractXmlBlock(offering, 'federalExemptionsExclusions') || '',
+      'item'
+    )
+      .map((x) => x.trim())
+      .filter(Boolean);
+    const securitiesBlock = extractXmlBlock(offering, 'typesOfSecuritiesOffered');
+    const securityTypes = [];
+    for (const [tag, label] of SECURITY_TAG_LABELS) {
+      if (/^true$/i.test(extractXmlText(securitiesBlock, tag) || '')) {
+        securityTypes.push(label);
+      }
+    }
+    const minimumInvestmentUsd = parseOptionalInt(
+      extractXmlText(extractXmlBlock(offering, 'minimumInvestment'), 'minimumInvestmentAccepted')
+    );
+    const investorsRaw = extractXmlText(
+      extractXmlBlock(offering, 'investors'),
+      'totalNumberAlreadyInvested'
+    );
+    const investorsNum = investorsRaw ? Number(investorsRaw.replace(/\D+/g, '')) : NaN;
+    const totalInvestorsCount = Number.isFinite(investorsNum) ? investorsNum : null;
+
     const executives = [];
-    for (const pb of extractAllXmlBlocks(xml, 'relatedPersonInfo')) {
-      const nb = extractXmlBlock(pb, 'relatedPersonName') || pb;
-      const fn = extractXmlText(nb, 'firstName') || '';
-      const mn = extractXmlText(nb, 'middleName') || '';
-      const ln = extractXmlText(nb, 'lastName') || '';
-      const fullName = [fn, mn, ln].filter(Boolean).join(' ').trim();
+    for (const pb of [
+      ...extractAllXmlBlocks(xml, 'relatedPersonInfo'),
+      ...extractAllXmlBlocks(xml, 'relatedPersonData'),
+    ]) {
+      const nb = extractXmlBlock(pb, 'relatedPersonName') || extractXmlBlock(pb, 'name') || pb;
+      const firstName = cleanPersonNamePart(extractXmlText(nb, 'firstName'));
+      const middleName = cleanPersonNamePart(extractXmlText(nb, 'middleName'));
+      const lastName = cleanPersonNamePart(extractXmlText(nb, 'lastName'));
+      const fullName = [firstName, middleName, lastName].filter(Boolean).join(' ').trim();
       if (!fullName) continue;
-      const roles = extractAllXmlBlocks(pb, 'relationship')
+      const pAddr = extractXmlBlock(pb, 'relatedPersonAddress') || extractXmlBlock(pb, 'address');
+      const roles = [
+        ...extractAllXmlBlocks(pb, 'relationship'),
+        ...extractAllXmlBlocks(pb, 'parentRelationship'),
+      ]
         .map((r) => r.replace(/<[^>]+>/g, '').trim())
         .filter(Boolean);
-      executives.push({ fullName, roles });
+      executives.push({
+        fullName,
+        firstName,
+        lastName,
+        roles,
+        city: extractXmlText(pAddr, 'city'),
+        state: (extractXmlText(pAddr, 'stateOrCountry') || '').toUpperCase() || null,
+      });
     }
     const primaryExec =
       executives.find((e) => e.roles.some((r) => /executive officer/i.test(r))) ||
+      executives.find((e) => e.roles.some((r) => /director/i.test(r))) ||
       executives[0] ||
       null;
 
     items.push({
       recordId: `formd:${f.accessionNumber}`,
-      cik: f.cik.replace(/\D+/g, '').padStart(10, '0'),
+      cik: (extractXmlText(issuer, 'cik') || f.cik).replace(/\D+/g, '').padStart(10, '0'),
       accessionNumber: f.accessionNumber,
-      formType: f.formType,
+      formType: isAmendment ? 'D/A' : 'D',
+      isAmendment,
       filingDate: f.filingDate,
+      dateOfFirstSale,
       companyName,
+      entityType: extractXmlText(issuer, 'entityType'),
+      yearOfIncorporation: parseYearOfIncorporation(issuer),
+      street1: extractXmlText(addr, 'street1'),
       city: extractXmlText(addr, 'city'),
       state,
-      issuerPhone: extractXmlText(issuer, 'issuerPhoneNumber'),
+      zipCode: extractXmlText(addr, 'zipCode'),
+      issuerPhone: formatUsPhone(extractXmlText(issuer, 'issuerPhoneNumber')),
       industryGroupType,
+      isInvestmentFund,
+      revenueRange: extractXmlText(extractXmlBlock(offering, 'issuerSize'), 'revenueRange'),
+      exemptionsClaimed,
+      securityTypes,
       totalOfferingAmountUsd,
+      isIndefiniteOffering,
       totalAmountSoldUsd,
+      totalRemainingUsd,
+      minimumInvestmentUsd,
+      totalInvestorsCount,
       primaryExecutiveName: primaryExec ? primaryExec.fullName : null,
-      primaryExecutiveRole: primaryExec?.roles?.[0] || null,
+      primaryExecutiveRole:
+        primaryExec?.roles?.find((r) => /executive officer/i.test(r)) ||
+        primaryExec?.roles?.[0] ||
+        null,
       executives,
+      filingUrl,
       xmlUrl,
+      inferredDomain: inferDomainSimple(companyName),
+      securityPosture: null,
+      scrapedAt: new Date().toISOString(),
     });
   }
 
@@ -725,6 +869,7 @@ export async function handleToolCall(params, options = {}) {
               text: JSON.stringify(
                 {
                   actor: `thundy/${tool.actorSlug}`,
+                  sourceMode: 'sec-edgar-direct',
                   storeUrl: `https://apify.com/thundy`,
                   count: fallbackItems.length,
                   items: fallbackItems,

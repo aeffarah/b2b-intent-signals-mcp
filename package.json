@@ -1,6 +1,6 @@
 {
   "name": "b2b-intent-signals-mcp",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Zero-dependency MCP server & OpenAPI 3.1 RevOps toolkit for 6 real-time B2B buying-intent radars: SEC Form D newly funded startups + executive phones, Greenhouse/Lever/Ashby tech-stack jobs, HIPAA & State AG breaches + live DMARC posture, municipal pre-RFP budgets, SaaS competitor churn reviews, and CMS healthcare M&A + NPI executive phones.",
   "type": "module",
   "mcpName": "io.github.aeffarah/b2b-intent-signals-mcp",

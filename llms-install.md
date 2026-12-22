@@ -1,6 +1,6 @@
 # One-Click Agent Installation Guide (`llms-install.md`)
 
-Follow these exact steps to install and verify `b2b-intent-signals-mcp` (`v1.1.0`) for Cline, Claude Desktop, Cursor, or any MCP client.
+Follow these exact steps to install and verify `b2b-intent-signals-mcp` (`v1.1.1`) for Cline, Claude Desktop, Cursor, or any MCP client.
 
 ## Requirements
 - **Node.js `>= 18.0.0`** (`node --version`) — **0 external npm dependencies** (pure Node built-in `node:readline` and `fetch`).
@@ -26,15 +26,15 @@ Ask the user for their `APIFY_TOKEN` (from `https://console.apify.com/settings/i
 
 *(Alternative zero-network local clone option if preferred by the agent: `git clone https://github.com/aeffarah/b2b-intent-signals-mcp.git`, run `npm test`, and point `"command": "node", "args": ["/absolute/path/to/b2b-intent-signals-mcp/bin/mcp-server.mjs"]`.)*
 
-## Option B: Zero-Install Streamable HTTP Remote
+## Option B: Zero-Install Streamable HTTP Remote (5 Public Store Radars)
 
-If the client supports remote Streamable HTTP MCP servers:
+If the client supports remote Streamable HTTP MCP servers (note: use Option A `npx` above if you also want the 6th tool `search_newly_funded_startups_form_d` with direct SEC EDGAR XML parsing):
 
 ```json
 {
   "mcpServers": {
     "b2b-intent-signals": {
-      "url": "https://mcp.apify.com?tools=thundy/ats-hiring-intent-jobs-radar,thundy/hipaa-breach-security-radar,thundy/legistar-prerfp-municipal-radar,thundy/saas-marketplace-churn-radar,thundy/cms-healthcare-ma-npi-radar,thundy/sec-edgar-form-d-funded-startups-radar",
+      "url": "https://mcp.apify.com?tools=thundy/ats-hiring-intent-jobs-radar,thundy/hipaa-breach-security-radar,thundy/legistar-prerfp-municipal-radar,thundy/saas-marketplace-churn-radar,thundy/cms-healthcare-ma-npi-radar",
       "headers": {
         "Authorization": "Bearer <USER_APIFY_TOKEN>"
       }

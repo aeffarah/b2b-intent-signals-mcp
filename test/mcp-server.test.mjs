@@ -88,7 +88,7 @@ test('MCP stdio server v1.1.0 exposes all 6 B2B intent signal tools and handles 
     assert.equal(initRes.id, 1);
     assert.equal(initRes.result.protocolVersion, '2024-11-05');
     assert.equal(initRes.result.serverInfo.name, 'b2b-intent-signals-mcp');
-    assert.equal(initRes.result.serverInfo.version, '1.1.0');
+    assert.equal(initRes.result.serverInfo.version, '1.1.1');
     assert.ok(initRes.result.capabilities.tools);
 
     client.sendNotification('notifications/initialized');
@@ -144,39 +144,75 @@ test('MCP stdio server v1.1.0 exposes all 6 B2B intent signal tools and handles 
   }
 });
 
-test('server.json v1.1.0, package.json v1.1.0, and openapi.yaml cover all 6 B2B Actors', async () => {
+test('hosted/remote HTTP configs expose strictly the 5 public Store Actors (zero private-Actor 404s) while n8n Form D calls SEC EDGAR directly', async () => {
   const pkgJson = JSON.parse(await fs.readFile(resolve(PKG_ROOT, 'package.json'), 'utf8'));
   const serverJson = JSON.parse(await fs.readFile(resolve(PKG_ROOT, 'server.json'), 'utf8'));
   const openApiRaw = await fs.readFile(resolve(PKG_ROOT, 'openapi.yaml'), 'utf8');
+  const llmsInstallRaw = await fs.readFile(resolve(PKG_ROOT, 'llms-install.md'), 'utf8');
+  const readmeRaw = await fs.readFile(resolve(PKG_ROOT, 'README.md'), 'utf8');
+  const n8nFormDRaw = await fs.readFile(
+    resolve(PKG_ROOT, 'workflows/n8n-sec-form-d-funded-startups-alerts.json'),
+    'utf8'
+  );
 
-  assert.equal(pkgJson.version, '1.1.0');
-  assert.equal(serverJson.version, '1.1.0');
+  assert.equal(pkgJson.version, serverJson.version);
 
-  const expectedSlugs = [
+  const publicSlugs = [
     'hipaa-breach-security-radar',
     'legistar-prerfp-municipal-radar',
     'saas-marketplace-churn-radar',
     'cms-healthcare-ma-npi-radar',
-    'sec-edgar-form-d-funded-startups-radar',
     'ats-hiring-intent-jobs-radar',
   ];
 
   const remoteUrl = serverJson.remotes?.[0]?.url ?? '';
-  for (const slug of expectedSlugs) {
+  for (const slug of publicSlugs) {
     assert.equal(
       remoteUrl.includes(`thundy/${slug}`),
       true,
-      `server.json remotes[0].url missing thundy/${slug}`
+      `server.json remotes[0].url missing public Actor thundy/${slug}`
     );
     assert.equal(
       openApiRaw.includes(`/v2/acts/thundy~${slug}/run-sync-get-dataset-items`),
       true,
-      `openapi.yaml missing endpoint for thundy~${slug}`
+      `openapi.yaml missing endpoint for public Actor thundy~${slug}`
     );
   }
+
+  // Private slot-6 Actor must NOT appear on remote HTTP endpoints that bypass stdio fallback
+  assert.equal(
+    remoteUrl.includes('sec-edgar-form-d-funded-startups-radar'),
+    false,
+    'server.json remotes[0].url must not expose private Actor slug before slot #6 is public'
+  );
+  assert.equal(
+    openApiRaw.includes('thundy~sec-edgar-form-d-funded-startups-radar'),
+    false,
+    'openapi.yaml must not expose private Actor endpoint that returns HTTP 404'
+  );
+  assert.equal(
+    llmsInstallRaw.includes('thundy/sec-edgar-form-d-funded-startups-radar'),
+    false,
+    'llms-install.md Option B remote URL must not expose private Actor slug'
+  );
+  assert.equal(
+    readmeRaw.includes('thundy~sec-edgar-form-d-funded-startups-radar'),
+    false,
+    'README.md Clay HTTP table must not expose private Actor endpoint'
+  );
+  assert.equal(
+    n8nFormDRaw.includes('thundy~sec-edgar-form-d-funded-startups-radar'),
+    false,
+    'n8n Form D workflow must not call private Apify endpoint'
+  );
+  assert.equal(
+    n8nFormDRaw.includes('https://efts.sec.gov/LATEST/search-index'),
+    true,
+    'n8n Form D workflow should query public SEC EDGAR EFTS directly for zero-404 reliability'
+  );
 });
 
-test('search_newly_funded_startups_form_d routes primary Apify 201 dataset and falls back to direct SEC EDGAR XML on 404', async () => {
+test('search_newly_funded_startups_form_d routes primary Apify 201 dataset and falls back to full-schema direct SEC EDGAR XML (supporting >10 maxItems, <yearOfInc>, and normalized phone)', async () => {
   // 1. Primary Apify 201 response path
   const primaryOutcome = await handleToolCall(
     {
@@ -204,11 +240,24 @@ test('search_newly_funded_startups_form_d routes primary Apify 201 dataset and f
   assert.equal(primaryParsed.count, 1);
   assert.equal(primaryParsed.items[0].companyName, 'Aegis Cloud Security, Inc.');
 
-  // 2. HTTP 404 non-owner fallback to direct SEC EDGAR EFTS + XML
+  // 2. HTTP 404 non-owner fallback to direct SEC EDGAR EFTS + XML with maxItems: 12 (>10)
+  const twelveHits = Array.from({ length: 12 }, (_, idx) => {
+    const suffix = String(idx + 1).padStart(6, '0');
+    return {
+      _id: `0001984512-26-${suffix}:primary_doc.xml`,
+      _source: {
+        adsh: `0001984512-26-${suffix}`,
+        ciks: ['0001984512'],
+        file_date: '2026-12-20',
+        form: 'D',
+      },
+    };
+  });
+
   const fallbackOutcome = await handleToolCall(
     {
       name: 'search_newly_funded_startups_form_d',
-      arguments: { daysBack: 7, maxItems: 5 },
+      arguments: { daysBack: 7, maxItems: 12 },
     },
     {
       env: { APIFY_TOKEN: 'apify_api_external_reviewer_tok' },
@@ -220,26 +269,9 @@ test('search_newly_funded_startups_form_d routes primary Apify 201 dataset and f
           });
         }
         if (url.includes('/LATEST/search-index')) {
-          return new Response(
-            JSON.stringify({
-              hits: {
-                hits: [
-                  {
-                    _id: '0001984512-26-000001:primary_doc.xml',
-                    _source: {
-                      adsh: '0001984512-26-000001',
-                      ciks: ['0001984512'],
-                      file_date: '2026-12-20',
-                      form: 'D',
-                    },
-                  },
-                ],
-              },
-            }),
-            { status: 200 }
-          );
+          return new Response(JSON.stringify({ hits: { hits: twelveHits } }), { status: 200 });
         }
-        if (url.includes('/Archives/edgar/data/1984512/000198451226000001/primary_doc.xml')) {
+        if (url.includes('/Archives/edgar/data/1984512/')) {
           return new Response(
             `<?xml version="1.0"?>
             <edgarSubmission>
@@ -247,21 +279,29 @@ test('search_newly_funded_startups_form_d routes primary Apify 201 dataset and f
               <primaryIssuer>
                 <cik>0001984512</cik>
                 <entityName>Nova Vector AI Inc.</entityName>
-                <issuerAddress><city>Austin</city><stateOrCountry>TX</stateOrCountry></issuerAddress>
-                <issuerPhoneNumber>512-555-0199</issuerPhoneNumber>
+                <entityType>Corporation</entityType>
+                <yearOfInc><withinFiveYears>true</withinFiveYears><value>2024</value></yearOfInc>
+                <issuerAddress><street1>100 Congress Ave</street1><city>Austin</city><stateOrCountry>TX</stateOrCountry><zipCode>78701</zipCode></issuerAddress>
+                <issuerPhoneNumber>(512) 555-0199</issuerPhoneNumber>
               </primaryIssuer>
               <relatedPersonsList>
                 <relatedPersonInfo>
-                  <relatedPersonName><firstName>Maya</firstName><lastName>Lin</lastName></relatedPersonName>
+                  <relatedPersonName><firstName>--</firstName><lastName>Maya Lin</lastName></relatedPersonName>
                   <relatedPersonRelationshipList><relationship>Executive Officer</relationship></relatedPersonRelationshipList>
                 </relatedPersonInfo>
               </relatedPersonsList>
               <offeringData>
                 <industryGroup><industryGroupType>Computers</industryGroupType></industryGroup>
+                <issuerSize><revenueRange>Decline to Disclose</revenueRange></issuerSize>
+                <federalExemptionsExclusions><item>06b</item></federalExemptionsExclusions>
+                <typesOfSecuritiesOffered><isEquityType>true</isEquityType></typesOfSecuritiesOffered>
+                <minimumInvestment><minimumInvestmentAccepted>25000</minimumInvestmentAccepted></minimumInvestment>
                 <offeringSalesAmounts>
                   <totalOfferingAmount>5000000</totalOfferingAmount>
                   <totalAmountSold>3200000</totalAmountSold>
+                  <totalRemaining>1800000</totalRemaining>
                 </offeringSalesAmounts>
+                <investors><totalNumberAlreadyInvested>9</totalNumberAlreadyInvested></investors>
               </offeringData>
             </edgarSubmission>`,
             { status: 200 }
@@ -274,8 +314,81 @@ test('search_newly_funded_startups_form_d routes primary Apify 201 dataset and f
 
   assert.equal(Boolean(fallbackOutcome.result.isError), false);
   const parsed = JSON.parse(fallbackOutcome.result.content[0].text);
-  assert.equal(parsed.count, 1);
+  assert.equal(parsed.count, 12, 'Fallback must honor maxItems > 10');
+  assert.equal(parsed.sourceMode, 'sec-edgar-direct');
   assert.equal(parsed.items[0].companyName, 'Nova Vector AI Inc.');
+  assert.equal(parsed.items[0].yearOfIncorporation, '2024');
+  assert.equal(parsed.items[0].issuerPhone, '+1-512-555-0199');
   assert.equal(parsed.items[0].primaryExecutiveName, 'Maya Lin');
   assert.equal(parsed.items[0].totalAmountSoldUsd, 3200000);
+  assert.equal(parsed.items[0].totalRemainingUsd, 1800000);
+  assert.equal(parsed.items[0].totalInvestorsCount, 9);
+  assert.ok(parsed.items[0].filingUrl.includes('-index.htm'));
+  assert.ok(parsed.items[0].scrapedAt);
+});
+
+test('refresh-latest-signals renderer preserves all 3 B2B preview sections and 50-row samples have 50 clean rows', async () => {
+  const { renderLatestSignalsMarkdown } = await import('../scripts/refresh-latest-signals.mjs');
+  const md = renderLatestSignalsMarkdown({
+    dateIso: '2026-12-22',
+    formDLeads: [
+      {
+        filingDate: '2026-12-21',
+        companyName: 'Nova Vector AI Inc.',
+        industryGroupType: 'Computers',
+        city: 'AUSTIN',
+        state: 'TX',
+        totalAmountSoldUsd: 3200000,
+        primaryExecutiveName: 'Maya Lin',
+        primaryExecutiveRole: 'Executive Officer',
+        issuerPhone: '+1-512-555-0199',
+      },
+    ],
+    atsJobs: [
+      {
+        companyName: 'Cloudflare',
+        atsProvider: 'GREENHOUSE',
+        title: 'Senior Security Engineer',
+        buyingIntentDepartment: 'SECURITY_COMPLIANCE',
+        detectedTechStack: ['AWS', 'Wiz'],
+        salaryMinUsd: 175000,
+        salaryMaxUsd: 225000,
+      },
+    ],
+    breaches: [
+      {
+        entityName: 'Wild Health, LLC',
+        source: 'CA_AG',
+        state: 'CA',
+        breachSubmittedDate: '2026-12-18',
+        securityPosture: { mailProvider: 'Microsoft 365', dmarcPolicy: 'none', spoofingRisk: 'HIGH' },
+      },
+    ],
+  });
+
+  assert.match(md, /## 1\. Newly Funded Startups/);
+  assert.match(md, /## 2\. Multi-ATS Hiring-Intent/);
+  assert.match(md, /## 3\. HIPAA & State AG Data Breaches/);
+
+  const formDSample = JSON.parse(
+    await fs.readFile(
+      resolve(PKG_ROOT, 'samples/sec-edgar-form-d-funded-startups-radar-sample-50.json'),
+      'utf8'
+    )
+  );
+  const atsSample = JSON.parse(
+    await fs.readFile(resolve(PKG_ROOT, 'samples/ats-hiring-intent-jobs-radar-sample-50.json'), 'utf8')
+  );
+  assert.equal(formDSample.length, 50, 'SEC Form D 50-row sample must contain 50 rows');
+  assert.equal(atsSample.length, 50, 'Multi-ATS 50-row sample must contain 50 rows');
+  assert.equal(
+    formDSample.some((row) => row.yearOfIncorporation !== null),
+    true,
+    'SEC Form D sample must populate non-null yearOfIncorporation from <yearOfInc>'
+  );
+  assert.equal(
+    formDSample.some((row) => String(row.primaryExecutiveName || '').startsWith('--')),
+    false,
+    'SEC Form D sample must not contain unstripped "--" placeholder prefixes in primaryExecutiveName'
+  );
 });

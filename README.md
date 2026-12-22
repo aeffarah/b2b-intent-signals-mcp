@@ -1,4 +1,4 @@
-# B2B Intent Signals MCP Server, OpenAPI 3.1 & RevOps Toolkit (`v1.1.0`)
+# B2B Intent Signals MCP Server, OpenAPI 3.1 & RevOps Toolkit (`v1.1.1`)
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
 [![Node.js >= 18](https://img.shields.io/badge/node-%3E%3D18.0.0-brightgreen.svg)](./package.json)
@@ -32,7 +32,7 @@ Every signal returns compact, pre-scored JSON (~250–350 tokens per lead—zero
 
 | MCP Tool Name | Signal Domain & Enrichment | Apify Store Actor |
 | :--- | :--- | :--- |
-| `search_newly_funded_startups_form_d` | Real-time U.S. SEC EDGAR Form D private capital raises (`$100k–$500M+`, hedge/PE funds excluded by default) with amount sold, investor count, named **Executive Officers**, and **direct 10-digit company phone numbers**. | [thundy/sec-edgar-form-d-funded-startups-radar](https://apify.com/thundy) |
+| `search_newly_funded_startups_form_d` | Real-time U.S. SEC EDGAR Form D private capital raises (`$100k–$500M+`, hedge/PE funds excluded by default) with amount sold, investor count, named **Executive Officers**, and **direct 10-digit company phone numbers**. | Live via Local Stdio MCP (`npx` direct SEC EDGAR XML engine) · [thundy Store Profile](https://apify.com/thundy) |
 | `search_hiring_intent_ats_jobs` | Official Greenhouse, Lever (US & EU), and Ashby career APIs normalized with USD salary ranges, GTM buying-intent centers (`SECURITY_COMPLIANCE`, `REVOPS_GTM`, `DATA_AI_INFRA`), and 45+ detected SaaS/cloud tech-stack tags (`Snowflake`, `dbt`, `Kubernetes`, `Wiz`, `Clay`, `Salesforce`, `SOC 2`). | [thundy/ats-hiring-intent-jobs-radar](https://apify.com/thundy/ats-hiring-intent-jobs-radar) |
 | `search_hipaa_and_state_breaches` | U.S. HHS OCR HIPAA "Wall of Shame" (`>=500` affected) + California AG breach filings enriched via live DNS-over-HTTPS (`MX`, Mimecast/Proofpoint gateway, `SPF`, `DMARC` spoofing risk, `securityGapScore`). | [thundy/hipaa-breach-security-radar](https://apify.com/thundy/hipaa-breach-security-radar) |
 | `search_healthcare_ma_and_npi_executives` | Quarterly CMS Hospital & Skilled Nursing Facility Change of Ownership (`CHOW`) M&A filings and Civil Monetary Penalties automatically cross-joined in memory with NPPES NPI v2.1 **Authorized Official full name, title, and direct 10-digit phone number**. | [thundy/cms-healthcare-ma-npi-radar](https://apify.com/thundy/cms-healthcare-ma-npi-radar) |
@@ -43,15 +43,15 @@ Every signal returns compact, pre-scored JSON (~250–350 tokens per lead—zero
 
 ---
 
-## Quick Start 1: Zero-Install Hosted MCP (`mcp.apify.com`)
+## Quick Start 1: Zero-Install Hosted MCP (`mcp.apify.com` — 5 Public Store Radars)
 
-No local runtime required. Mount the B2B signal radars simultaneously in **Claude Desktop**, **Cursor**, **Windsurf**, or the **OpenAI Agents SDK** via Apify's hosted Streamable HTTP MCP gateway:
+No local runtime required. Mount the 5 live public Apify Store B2B signal radars simultaneously in **Claude Desktop**, **Cursor**, **Windsurf**, or the **OpenAI Agents SDK** via Apify's hosted Streamable HTTP MCP gateway (use Quick Start 2 `npx` below for all 6 tools including `search_newly_funded_startups_form_d`):
 
 ```json
 {
   "mcpServers": {
     "b2b-intent-signals": {
-      "url": "https://mcp.apify.com?tools=thundy/ats-hiring-intent-jobs-radar,thundy/hipaa-breach-security-radar,thundy/legistar-prerfp-municipal-radar,thundy/saas-marketplace-churn-radar,thundy/cms-healthcare-ma-npi-radar,thundy/sec-edgar-form-d-funded-startups-radar",
+      "url": "https://mcp.apify.com?tools=thundy/ats-hiring-intent-jobs-radar,thundy/hipaa-breach-security-radar,thundy/legistar-prerfp-municipal-radar,thundy/saas-marketplace-churn-radar,thundy/cms-healthcare-ma-npi-radar",
       "headers": {
         "Authorization": "Bearer <APIFY_TOKEN>"
       }
@@ -111,7 +111,6 @@ Every radar exposes a single synchronous JSON endpoint compatible with **Clay.co
 | Signal Table | Clay `POST` Endpoint | Recommended JSON Body |
 | :--- | :--- | :--- |
 | **Multi-ATS Hiring & Tech Stack** | `https://api.apify.com/v2/acts/thundy~ats-hiring-intent-jobs-radar/run-sync-get-dataset-items` | `{"greenhouseBoards":["cloudflare","datadog","stripe"],"ashbyOrganizations":["linear","ramp"],"buyingIntentDepartments":["SECURITY_COMPLIANCE","REVOPS_GTM","DATA_AI_INFRA"],"maxItems":100}` |
-| **SEC Form D Funded Startups** | `https://api.apify.com/v2/acts/thundy~sec-edgar-form-d-funded-startups-radar/run-sync-get-dataset-items` | `{"daysBack":14,"minAmountSoldUsd":1000000,"excludeInvestmentFunds":true,"maxItems":100}` |
 | **HIPAA & AG Breaches + DMARC** | `https://api.apify.com/v2/acts/thundy~hipaa-breach-security-radar/run-sync-get-dataset-items` | `{"sources":["HHS_OCR","CA_AG"],"enrichDomainSecurity":true,"minIndividualsAffected":1000,"maxItems":100}` |
 | **CMS Healthcare M&A + NPI Phones** | `https://api.apify.com/v2/acts/thundy~cms-healthcare-ma-npi-radar/run-sync-get-dataset-items` | `{"signalTypes":["SNF_CHOW","HOSPITAL_CHOW","NURSING_HOME_PENALTIES"],"state":"FL","maxItems":100}` |
 | **Municipal Pre-RFP Budgets** | `https://api.apify.com/v2/acts/thundy~legistar-prerfp-municipal-radar/run-sync-get-dataset-items` | `{"cities":["seattle","chicago","austin","boston","denver"],"minPreRfpScore":35,"includeAttachments":true,"maxItems":100}` |
