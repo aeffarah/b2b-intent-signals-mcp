@@ -1,0 +1,2620 @@
+[
+  {
+    "recordId": "formd:0002171374-26-000001",
+    "cik": "0002171374",
+    "accessionNumber": "0002171374-26-000001",
+    "formType": "D",
+    "isAmendment": false,
+    "filingDate": "2026-12-21",
+    "dateOfFirstSale": null,
+    "companyName": "PSSF I Seattle Side Car, LLC",
+    "entityType": "Limited Liability Company",
+    "yearOfIncorporation": null,
+    "street1": "3500 LENOX ROAD, SUITE 625",
+    "city": "ATLANTA",
+    "state": "GA",
+    "zipCode": "30326",
+    "issuerPhone": "+1-404-497-4111",
+    "industryGroupType": "Other Real Estate",
+    "isInvestmentFund": false,
+    "revenueRange": "Decline to Disclose",
+    "exemptionsClaimed": [
+      "06b"
+    ],
+    "securityTypes": [
+      "Equity"
+    ],
+    "totalOfferingAmountUsd": 10285714,
+    "isIndefiniteOffering": false,
+    "totalAmountSoldUsd": 0,
+    "totalRemainingUsd": 10285714,
+    "minimumInvestmentUsd": null,
+    "totalInvestorsCount": 0,
+    "primaryExecutiveName": "-- DF Capital II, LLC",
+    "primaryExecutiveRole": "Executive Officer",
+    "executives": [
+      {
+        "fullName": "-- DF Capital II, LLC",
+        "firstName": "--",
+        "lastName": "DF Capital II, LLC",
+        "roles": [
+          "Executive Officer",
+          "Director"
+        ],
+        "city": "Atlanta",
+        "state": "GA"
+      },
+      {
+        "fullName": "-- DF Capital TR, LLC",
+        "firstName": "--",
+        "lastName": "DF Capital TR, LLC",
+        "roles": [
+          "Executive Officer",
+          "Director"
+        ],
+        "city": "Atlanta",
+        "state": "GA"
+      },
+      {
+        "fullName": "Gregory M. Friedman",
+        "firstName": "Gregory",
+        "lastName": "Friedman",
+        "roles": [
+          "Executive Officer",
+          "Director"
+        ],
+        "city": "Atlanta",
+        "state": "GA"
+      },
+      {
+        "fullName": "Jatin Desai",
+        "firstName": "Jatin",
+        "lastName": "Desai",
+        "roles": [
+          "Executive Officer",
+          "Director"
+        ],
+        "city": "Atlanta",
+        "state": "GA"
+      },
+      {
+        "fullName": "Mitul Patel",
+        "firstName": "Mitul",
+        "lastName": "Patel",
+        "roles": [
+          "Executive Officer",
+          "Director"
+        ],
+        "city": "Atlanta",
+        "state": "GA"
+      },
+      {
+        "fullName": "Kevin M. Cadin",
+        "firstName": "Kevin",
+        "lastName": "Cadin",
+        "roles": [
+          "Executive Officer"
+        ],
+        "city": "Atlanta",
+        "state": "GA"
+      }
+    ],
+    "filingUrl": "https://www.sec.gov/Archives/edgar/data/2171374/000217137426000001/0002171374-26-000001-index.htm",
+    "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2171374/000217137426000001/primary_doc.xml",
+    "inferredDomain": "pssfiseattlesidecar.com",
+    "securityPosture": null,
+    "scrapedAt": "2026-12-22T00:50:50.230Z"
+  },
+  {
+    "recordId": "formd:0002171373-26-000001",
+    "cik": "0002171373",
+    "accessionNumber": "0002171373-26-000001",
+    "formType": "D",
+    "isAmendment": false,
+    "filingDate": "2026-12-21",
+    "dateOfFirstSale": "2026-12-11",
+    "companyName": "Pathway RMS Holdings, LP",
+    "entityType": "Limited Partnership",
+    "yearOfIncorporation": null,
+    "street1": "C/O CLARION CAPITAL PARTNERS, LLC",
+    "city": "NEW YORK",
+    "state": "NY",
+    "zipCode": "10022",
+    "issuerPhone": "+1-212-821-0011",
+    "industryGroupType": "Business Services",
+    "isInvestmentFund": false,
+    "revenueRange": "Decline to Disclose",
+    "exemptionsClaimed": [
+      "06b"
+    ],
+    "securityTypes": [
+      "Equity"
+    ],
+    "totalOfferingAmountUsd": 45000000,
+    "isIndefiniteOffering": false,
+    "totalAmountSoldUsd": 45000000,
+    "totalRemainingUsd": 0,
+    "minimumInvestmentUsd": null,
+    "totalInvestorsCount": 1,
+    "primaryExecutiveName": "Eric Kogan",
+    "primaryExecutiveRole": "Executive Officer",
+    "executives": [
+      {
+        "fullName": "Eric Kogan",
+        "firstName": "Eric",
+        "lastName": "Kogan",
+        "roles": [
+          "Executive Officer",
+          "Director"
+        ],
+        "city": "New York",
+        "state": "NY"
+      },
+      {
+        "fullName": "Ajit Bopalkar",
+        "firstName": "Ajit",
+        "lastName": "Bopalkar",
+        "roles": [
+          "Director"
+        ],
+        "city": "New York",
+        "state": "NY"
+      },
+      {
+        "fullName": "Jonathan Haas",
+        "firstName": "Jonathan",
+        "lastName": "Haas",
+        "roles": [
+          "Director"
+        ],
+        "city": "New York",
+        "state": "NY"
+      },
+      {
+        "fullName": "John Till",
+        "firstName": "John",
+        "lastName": "Till",
+        "roles": [
+          "Executive Officer"
+        ],
+        "city": "Largo",
+        "state": "FL"
+      }
+    ],
+    "filingUrl": "https://www.sec.gov/Archives/edgar/data/2171373/000217137326000001/0002171373-26-000001-index.htm",
+    "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2171373/000217137326000001/primary_doc.xml",
+    "inferredDomain": "pathwayrms.com",
+    "securityPosture": null,
+    "scrapedAt": "2026-12-22T00:50:50.420Z"
+  },
+  {
+    "recordId": "formd:0002171332-26-000001",
+    "cik": "0002171332",
+    "accessionNumber": "0002171332-26-000001",
+    "formType": "D",
+    "isAmendment": false,
+    "filingDate": "2026-12-21",
+    "dateOfFirstSale": "2026-12-14",
+    "companyName": "Hammad LLC",
+    "entityType": "Limited Liability Company",
+    "yearOfIncorporation": null,
+    "street1": "38 MELVILLE AVE",
+    "city": "BOSTON",
+    "state": "MA",
+    "zipCode": "02124-2106",
+    "issuerPhone": "+1-617-297-7616",
+    "industryGroupType": "Retailing",
+    "isInvestmentFund": false,
+    "revenueRange": "$1 - $1,000,000",
+    "exemptionsClaimed": [
+      "06b"
+    ],
+    "securityTypes": [
+      "Equity"
+    ],
+    "totalOfferingAmountUsd": 500000,
+    "isIndefiniteOffering": false,
+    "totalAmountSoldUsd": 50000,
+    "totalRemainingUsd": 450000,
+    "minimumInvestmentUsd": null,
+    "totalInvestorsCount": 1,
+    "primaryExecutiveName": "Hammad Ahmed",
+    "primaryExecutiveRole": "Executive Officer",
+    "executives": [
+      {
+        "fullName": "Hammad Ahmed",
+        "firstName": "Hammad",
+        "lastName": "Ahmed",
+        "roles": [
+          "Executive Officer"
+        ],
+        "city": "Dorchester",
+        "state": "MA"
+      }
+    ],
+    "filingUrl": "https://www.sec.gov/Archives/edgar/data/2171332/000217133226000001/0002171332-26-000001-index.htm",
+    "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2171332/000217133226000001/primary_doc.xml",
+    "inferredDomain": "hammad.com",
+    "securityPosture": null,
+    "scrapedAt": "2026-12-22T00:50:50.172Z"
+  },
+  {
+    "recordId": "formd:0002171326-26-000001",
+    "cik": "0002171326",
+    "accessionNumber": "0002171326-26-000001",
+    "formType": "D",
+    "isAmendment": false,
+    "filingDate": "2026-12-21",
+    "dateOfFirstSale": "2026-12-07",
+    "companyName": "Corvus Corax Inc.",
+    "entityType": "Corporation",
+    "yearOfIncorporation": null,
+    "street1": "2093 PHILADELPHIA PIKE #1103",
+    "city": "CLAYMONT",
+    "state": "DE",
+    "zipCode": "19703",
+    "issuerPhone": "+1-518-767-8551",
+    "industryGroupType": "Other",
+    "isInvestmentFund": false,
+    "revenueRange": "No Revenues",
+    "exemptionsClaimed": [
+      "06b"
+    ],
+    "securityTypes": [
+      "Other"
+    ],
+    "totalOfferingAmountUsd": 100000,
+    "isIndefiniteOffering": false,
+    "totalAmountSoldUsd": 5000,
+    "totalRemainingUsd": 95000,
+    "minimumInvestmentUsd": null,
+    "totalInvestorsCount": 1,
+    "primaryExecutiveName": "David Michael Ewalt",
+    "primaryExecutiveRole": "Executive Officer",
+    "executives": [
+      {
+        "fullName": "David Michael Ewalt",
+        "firstName": "David",
+        "lastName": "Ewalt",
+        "roles": [
+          "Executive Officer",
+          "Director"
+        ],
+        "city": "Brooklyn",
+        "state": "NY"
+      }
+    ],
+    "filingUrl": "https://www.sec.gov/Archives/edgar/data/2171326/000217132626000001/0002171326-26-000001-index.htm",
+    "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2171326/000217132626000001/primary_doc.xml",
+    "inferredDomain": "corvuscorax.com",
+    "securityPosture": null,
+    "scrapedAt": "2026-12-22T00:50:51.012Z"
+  },
+  {
+    "recordId": "formd:0002171315-26-000001",
+    "cik": "0002171315",
+    "accessionNumber": "0002171315-26-000001",
+    "formType": "D",
+    "isAmendment": false,
+    "filingDate": "2026-12-21",
+    "dateOfFirstSale": "2026-12-11",
+    "companyName": "Latis Materials PBC",
+    "entityType": "Other",
+    "yearOfIncorporation": null,
+    "street1": "122 PLEASANT ST",
+    "city": "SACO",
+    "state": "ME",
+    "zipCode": "04072",
+    "issuerPhone": "+1-207-751-3687",
+    "industryGroupType": "Manufacturing",
+    "isInvestmentFund": false,
+    "revenueRange": "Decline to Disclose",
+    "exemptionsClaimed": [
+      "04"
+    ],
+    "securityTypes": [
+      "Option / Warrant"
+    ],
+    "totalOfferingAmountUsd": 50000,
+    "isIndefiniteOffering": false,
+    "totalAmountSoldUsd": 50000,
+    "totalRemainingUsd": 0,
+    "minimumInvestmentUsd": null,
+    "totalInvestorsCount": 1,
+    "primaryExecutiveName": "Aidan Salisbury",
+    "primaryExecutiveRole": "Executive Officer",
+    "executives": [
+      {
+        "fullName": "Aidan Salisbury",
+        "firstName": "Aidan",
+        "lastName": "Salisbury",
+        "roles": [
+          "Executive Officer",
+          "Director"
+        ],
+        "city": "Saco",
+        "state": "ME"
+      }
+    ],
+    "filingUrl": "https://www.sec.gov/Archives/edgar/data/2171315/000217131526000001/0002171315-26-000001-index.htm",
+    "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2171315/000217131526000001/primary_doc.xml",
+    "inferredDomain": "latismaterialspbc.com",
+    "securityPosture": null,
+    "scrapedAt": "2026-12-22T00:50:51.040Z"
+  },
+  {
+    "recordId": "formd:0002171290-26-000001",
+    "cik": "0002171290",
+    "accessionNumber": "0002171290-26-000001",
+    "formType": "D",
+    "isAmendment": false,
+    "filingDate": "2026-12-21",
+    "dateOfFirstSale": "2026-12-15",
+    "companyName": "Plutos Savings, Inc.",
+    "entityType": "Corporation",
+    "yearOfIncorporation": null,
+    "street1": "920 BALBOA AVE",
+    "city": "CORONADO",
+    "state": "CA",
+    "zipCode": "92118",
+    "issuerPhone": "+1-619-865-3712",
+    "industryGroupType": "Other Banking and Financial Services",
+    "isInvestmentFund": false,
+    "revenueRange": "Decline to Disclose",
+    "exemptionsClaimed": [
+      "06b"
+    ],
+    "securityTypes": [
+      "Equity"
+    ],
+    "totalOfferingAmountUsd": 175000,
+    "isIndefiniteOffering": false,
+    "totalAmountSoldUsd": 175000,
+    "totalRemainingUsd": 0,
+    "minimumInvestmentUsd": null,
+    "totalInvestorsCount": 1,
+    "primaryExecutiveName": "Ramy Jaibaji",
+    "primaryExecutiveRole": "Executive Officer",
+    "executives": [
+      {
+        "fullName": "Ramy Jaibaji",
+        "firstName": "Ramy",
+        "lastName": "Jaibaji",
+        "roles": [
+          "Executive Officer",
+          "Director"
+        ],
+        "city": "Coronado",
+        "state": "CA"
+      },
+      {
+        "fullName": "Callum Jack Arnaudy",
+        "firstName": "Callum",
+        "lastName": "Arnaudy",
+        "roles": [
+          "Executive Officer",
+          "Director"
+        ],
+        "city": "Coronado",
+        "state": "CA"
+      },
+      {
+        "fullName": "Julius Alexander Salem",
+        "firstName": "Julius",
+        "lastName": "Salem",
+        "roles": [
+          "Director"
+        ],
+        "city": "Coronado",
+        "state": "CA"
+      }
+    ],
+    "filingUrl": "https://www.sec.gov/Archives/edgar/data/2171290/000217129026000001/0002171290-26-000001-index.htm",
+    "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2171290/000217129026000001/primary_doc.xml",
+    "inferredDomain": "plutossavings.com",
+    "securityPosture": null,
+    "scrapedAt": "2026-12-22T00:50:51.161Z"
+  },
+  {
+    "recordId": "formd:0002171276-26-000001",
+    "cik": "0002171276",
+    "accessionNumber": "0002171276-26-000001",
+    "formType": "D",
+    "isAmendment": false,
+    "filingDate": "2026-12-21",
+    "dateOfFirstSale": "2026-12-02",
+    "companyName": "COMPLEXE, INC.",
+    "entityType": "Corporation",
+    "yearOfIncorporation": null,
+    "street1": "161 WATER STREET",
+    "city": "NEW YORK",
+    "state": "NY",
+    "zipCode": "10038",
+    "issuerPhone": "+1-206-669-3362",
+    "industryGroupType": "Other Technology",
+    "isInvestmentFund": false,
+    "revenueRange": "Decline to Disclose",
+    "exemptionsClaimed": [
+      "06b"
+    ],
+    "securityTypes": [
+      "Other"
+    ],
+    "totalOfferingAmountUsd": 450000,
+    "isIndefiniteOffering": false,
+    "totalAmountSoldUsd": 200000,
+    "totalRemainingUsd": 250000,
+    "minimumInvestmentUsd": null,
+    "totalInvestorsCount": 2,
+    "primaryExecutiveName": "Julia Van Orden Delaney",
+    "primaryExecutiveRole": "Executive Officer",
+    "executives": [
+      {
+        "fullName": "Julia Van Orden Delaney",
+        "firstName": "Julia",
+        "lastName": "Delaney",
+        "roles": [
+          "Executive Officer",
+          "Director",
+          "Promoter"
+        ],
+        "city": "NEW YORK",
+        "state": "NY"
+      }
+    ],
+    "filingUrl": "https://www.sec.gov/Archives/edgar/data/2171276/000217127626000001/0002171276-26-000001-index.htm",
+    "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2171276/000217127626000001/primary_doc.xml",
+    "inferredDomain": "complexe.com",
+    "securityPosture": null,
+    "scrapedAt": "2026-12-22T00:50:51.020Z"
+  },
+  {
+    "recordId": "formd:0002171257-26-000001",
+    "cik": "0002171257",
+    "accessionNumber": "0002171257-26-000001",
+    "formType": "D",
+    "isAmendment": false,
+    "filingDate": "2026-12-21",
+    "dateOfFirstSale": "2026-11-19",
+    "companyName": "Unrivaled III, a series of Capitalize Investments LLC",
+    "entityType": "Limited Liability Company",
+    "yearOfIncorporation": null,
+    "street1": "1887 WHITNEY MESA DR #8885",
+    "city": "HENDERSON",
+    "state": "NV",
+    "zipCode": "89014",
+    "issuerPhone": "+1-415-209-5902",
+    "industryGroupType": "Other",
+    "isInvestmentFund": false,
+    "revenueRange": "Not Applicable",
+    "exemptionsClaimed": [
+      "06b"
+    ],
+    "securityTypes": [
+      "Pooled Investment Fund Interest"
+    ],
+    "totalOfferingAmountUsd": 318000,
+    "isIndefiniteOffering": false,
+    "totalAmountSoldUsd": 318000,
+    "totalRemainingUsd": 0,
+    "minimumInvestmentUsd": null,
+    "totalInvestorsCount": 11,
+    "primaryExecutiveName": "Nicholas Tommarello",
+    "primaryExecutiveRole": "Promoter",
+    "executives": [
+      {
+        "fullName": "Nicholas Tommarello",
+        "firstName": "Nicholas",
+        "lastName": "Tommarello",
+        "roles": [
+          "Promoter"
+        ],
+        "city": "Gun Barrel City",
+        "state": "TX"
+      }
+    ],
+    "filingUrl": "https://www.sec.gov/Archives/edgar/data/2171257/000217125726000001/0002171257-26-000001-index.htm",
+    "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2171257/000217125726000001/primary_doc.xml",
+    "inferredDomain": "unrivalediiiaseriesofcapitalizeinvestmen.com",
+    "securityPosture": null,
+    "scrapedAt": "2026-12-22T00:50:51.731Z"
+  },
+  {
+    "recordId": "formd:0002171250-26-000001",
+    "cik": "0002171250",
+    "accessionNumber": "0002171250-26-000001",
+    "formType": "D",
+    "isAmendment": false,
+    "filingDate": "2026-12-21",
+    "dateOfFirstSale": "2026-12-07",
+    "companyName": "Kara I, a series of Capitalize Investments LLC",
+    "entityType": "Limited Liability Company",
+    "yearOfIncorporation": null,
+    "street1": "1887 WHITNEY MESA DR #8885",
+    "city": "HENDERSON",
+    "state": "NV",
+    "zipCode": "89014",
+    "issuerPhone": "+1-415-209-5902",
+    "industryGroupType": "Other",
+    "isInvestmentFund": false,
+    "revenueRange": "Not Applicable",
+    "exemptionsClaimed": [
+      "06b"
+    ],
+    "securityTypes": [
+      "Pooled Investment Fund Interest"
+    ],
+    "totalOfferingAmountUsd": 724175,
+    "isIndefiniteOffering": false,
+    "totalAmountSoldUsd": 724175,
+    "totalRemainingUsd": 0,
+    "minimumInvestmentUsd": null,
+    "totalInvestorsCount": 79,
+    "primaryExecutiveName": "Nicholas Tommarello",
+    "primaryExecutiveRole": "Promoter",
+    "executives": [
+      {
+        "fullName": "Nicholas Tommarello",
+        "firstName": "Nicholas",
+        "lastName": "Tommarello",
+        "roles": [
+          "Promoter"
+        ],
+        "city": "Gun Barrel City",
+        "state": "TX"
+      }
+    ],
+    "filingUrl": "https://www.sec.gov/Archives/edgar/data/2171250/000217125026000001/0002171250-26-000001-index.htm",
+    "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2171250/000217125026000001/primary_doc.xml",
+    "inferredDomain": "karaiaseriesofcapitalizeinvestments.com",
+    "securityPosture": null,
+    "scrapedAt": "2026-12-22T00:50:51.753Z"
+  },
+  {
+    "recordId": "formd:0002171180-26-000001",
+    "cik": "0002171180",
+    "accessionNumber": "0002171180-26-000001",
+    "formType": "D",
+    "isAmendment": false,
+    "filingDate": "2026-12-21",
+    "dateOfFirstSale": "2026-11-16",
+    "companyName": "Grace Care Navigation Services, Inc",
+    "entityType": "Corporation",
+    "yearOfIncorporation": null,
+    "street1": "251 Little Falls Drive",
+    "city": "Wilmington",
+    "state": "DE",
+    "zipCode": "19808",
+    "issuerPhone": "+1-623-226-4953",
+    "industryGroupType": "Other Health Care",
+    "isInvestmentFund": false,
+    "revenueRange": "$1 - $1,000,000",
+    "exemptionsClaimed": [
+      "06b"
+    ],
+    "securityTypes": [
+      "Option / Warrant",
+      "Other"
+    ],
+    "totalOfferingAmountUsd": 2000000,
+    "isIndefiniteOffering": false,
+    "totalAmountSoldUsd": 1324286,
+    "totalRemainingUsd": 675714,
+    "minimumInvestmentUsd": null,
+    "totalInvestorsCount": 7,
+    "primaryExecutiveName": "Yishai Knobel",
+    "primaryExecutiveRole": "Executive Officer",
+    "executives": [
+      {
+        "fullName": "Yishai Knobel",
+        "firstName": "Yishai",
+        "lastName": "Knobel",
+        "roles": [
+          "Executive Officer",
+          "Director"
+        ],
+        "city": "Wilmington",
+        "state": "DE"
+      },
+      {
+        "fullName": "Kfir Eyal",
+        "firstName": "Kfir",
+        "lastName": "Eyal",
+        "roles": [
+          "Executive Officer",
+          "Director"
+        ],
+        "city": "Wilmington",
+        "state": "DE"
+      }
+    ],
+    "filingUrl": "https://www.sec.gov/Archives/edgar/data/2171180/000217118026000001/0002171180-26-000001-index.htm",
+    "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2171180/000217118026000001/primary_doc.xml",
+    "inferredDomain": "gracecarenavigationservices.com",
+    "securityPosture": null,
+    "scrapedAt": "2026-12-22T00:50:52.280Z"
+  },
+  {
+    "recordId": "formd:0002171142-26-000001",
+    "cik": "0002171142",
+    "accessionNumber": "0002171142-26-000001",
+    "formType": "D",
+    "isAmendment": false,
+    "filingDate": "2026-12-21",
+    "dateOfFirstSale": "2026-12-10",
+    "companyName": "Save Hivemind, Inc.",
+    "entityType": "Corporation",
+    "yearOfIncorporation": null,
+    "street1": "407 W UNIVERSITY AVENUE",
+    "city": "CHAMPAIGN",
+    "state": "IL",
+    "zipCode": "61820",
+    "issuerPhone": "+1-302-303-4290",
+    "industryGroupType": "Other Technology",
+    "isInvestmentFund": false,
+    "revenueRange": "Decline to Disclose",
+    "exemptionsClaimed": [
+      "06b"
+    ],
+    "securityTypes": [
+      "Other"
+    ],
+    "totalOfferingAmountUsd": 100000,
+    "isIndefiniteOffering": false,
+    "totalAmountSoldUsd": 5000,
+    "totalRemainingUsd": 95000,
+    "minimumInvestmentUsd": null,
+    "totalInvestorsCount": 1,
+    "primaryExecutiveName": "Andrew Miller",
+    "primaryExecutiveRole": "Executive Officer",
+    "executives": [
+      {
+        "fullName": "Andrew Miller",
+        "firstName": "Andrew",
+        "lastName": "Miller",
+        "roles": [
+          "Executive Officer",
+          "Director"
+        ],
+        "city": "Champaign",
+        "state": "IL"
+      },
+      {
+        "fullName": "Xinyuan Sun",
+        "firstName": "Xinyuan",
+        "lastName": "Sun",
+        "roles": [
+          "Executive Officer",
+          "Director"
+        ],
+        "city": "Queens",
+        "state": "NY"
+      }
+    ],
+    "filingUrl": "https://www.sec.gov/Archives/edgar/data/2171142/000217114226000001/0002171142-26-000001-index.htm",
+    "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2171142/000217114226000001/primary_doc.xml",
+    "inferredDomain": "savehivemind.com",
+    "securityPosture": null,
+    "scrapedAt": "2026-12-22T00:50:52.508Z"
+  },
+  {
+    "recordId": "formd:0002171128-26-000001",
+    "cik": "0002171128",
+    "accessionNumber": "0002171128-26-000001",
+    "formType": "D",
+    "isAmendment": false,
+    "filingDate": "2026-12-21",
+    "dateOfFirstSale": "2026-12-06",
+    "companyName": "Eubiosis Labs Inc.",
+    "entityType": "Corporation",
+    "yearOfIncorporation": null,
+    "street1": "888 Hilgard Ave, #215",
+    "city": "Los Angeles",
+    "state": "CA",
+    "zipCode": "90024",
+    "issuerPhone": "+1-302-730-8212",
+    "industryGroupType": "Biotechnology",
+    "isInvestmentFund": false,
+    "revenueRange": "No Revenues",
+    "exemptionsClaimed": [
+      "06b"
+    ],
+    "securityTypes": [
+      "SAFE / Security to be Acquired"
+    ],
+    "totalOfferingAmountUsd": 5000000,
+    "isIndefiniteOffering": false,
+    "totalAmountSoldUsd": 1250000,
+    "totalRemainingUsd": 3750000,
+    "minimumInvestmentUsd": null,
+    "totalInvestorsCount": 4,
+    "primaryExecutiveName": "David Meriwether III",
+    "primaryExecutiveRole": "Executive Officer",
+    "executives": [
+      {
+        "fullName": "David Meriwether III",
+        "firstName": "David",
+        "lastName": "Meriwether III",
+        "roles": [
+          "Executive Officer",
+          "Director"
+        ],
+        "city": "Los Angeles",
+        "state": "CA"
+      },
+      {
+        "fullName": "Jay Wohlgemuth",
+        "firstName": "Jay",
+        "lastName": "Wohlgemuth",
+        "roles": [
+          "Executive Officer",
+          "Director"
+        ],
+        "city": "Los Angeles",
+        "state": "CA"
+      },
+      {
+        "fullName": "Julie Burrage",
+        "firstName": "Julie",
+        "lastName": "Burrage",
+        "roles": [
+          "Executive Officer"
+        ],
+        "city": "Los Angeles",
+        "state": "CA"
+      }
+    ],
+    "filingUrl": "https://www.sec.gov/Archives/edgar/data/2171128/000217112826000001/0002171128-26-000001-index.htm",
+    "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2171128/000217112826000001/primary_doc.xml",
+    "inferredDomain": "eubiosislabs.com",
+    "securityPosture": null,
+    "scrapedAt": "2026-12-22T00:50:53.268Z"
+  },
+  {
+    "recordId": "formd:0002171037-26-000001",
+    "cik": "0002171037",
+    "accessionNumber": "0002171037-26-000001",
+    "formType": "D",
+    "isAmendment": false,
+    "filingDate": "2026-12-21",
+    "dateOfFirstSale": "2026-12-17",
+    "companyName": "PEP A Holdings, LLC",
+    "entityType": "Limited Liability Company",
+    "yearOfIncorporation": null,
+    "street1": "1111 WEST 6TH STREET, BLDG. A, SUITE 200",
+    "city": "AUSTIN",
+    "state": "TX",
+    "zipCode": "78703",
+    "issuerPhone": "+1-512-610-2910",
+    "industryGroupType": "REITS and Finance",
+    "isInvestmentFund": false,
+    "revenueRange": "Decline to Disclose",
+    "exemptionsClaimed": [
+      "06b",
+      "3C",
+      "3C.7"
+    ],
+    "securityTypes": [
+      "Equity",
+      "Other"
+    ],
+    "totalOfferingAmountUsd": 125000,
+    "isIndefiniteOffering": false,
+    "totalAmountSoldUsd": 125000,
+    "totalRemainingUsd": 0,
+    "minimumInvestmentUsd": null,
+    "totalInvestorsCount": 125,
+    "primaryExecutiveName": "Timothy P. Berry",
+    "primaryExecutiveRole": "Director",
+    "executives": [
+      {
+        "fullName": "Timothy P. Berry",
+        "firstName": "Timothy",
+        "lastName": "Berry",
+        "roles": [
+          "Director"
+        ],
+        "city": "AUSTIN",
+        "state": "TX"
+      },
+      {
+        "fullName": "Vincent P. Reyna",
+        "firstName": "Vincent",
+        "lastName": "Reyna",
+        "roles": [
+          "Director"
+        ],
+        "city": "AUSTIN",
+        "state": "TX"
+      },
+      {
+        "fullName": "Thomas Beier",
+        "firstName": "Thomas",
+        "lastName": "Beier",
+        "roles": [
+          "Director"
+        ],
+        "city": "AUSTIN",
+        "state": "TX"
+      },
+      {
+        "fullName": "Richard Long",
+        "firstName": "Richard",
+        "lastName": "Long",
+        "roles": [
+          "Director"
+        ],
+        "city": "AUSTIN",
+        "state": "TX"
+      },
+      {
+        "fullName": "Lindsey Jacot",
+        "firstName": "Lindsey",
+        "lastName": "Jacot",
+        "roles": [
+          "Director"
+        ],
+        "city": "AUSTIN",
+        "state": "TX"
+      }
+    ],
+    "filingUrl": "https://www.sec.gov/Archives/edgar/data/2171037/000217103726000001/0002171037-26-000001-index.htm",
+    "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2171037/000217103726000001/primary_doc.xml",
+    "inferredDomain": "pepa.com",
+    "securityPosture": null,
+    "scrapedAt": "2026-12-22T00:50:53.990Z"
+  },
+  {
+    "recordId": "formd:0002171025-26-000001",
+    "cik": "0002171025",
+    "accessionNumber": "0002171025-26-000001",
+    "formType": "D",
+    "isAmendment": false,
+    "filingDate": "2026-12-21",
+    "dateOfFirstSale": "2026-12-01",
+    "companyName": "Cadenza AI, Inc.",
+    "entityType": "Corporation",
+    "yearOfIncorporation": null,
+    "street1": "1801 CENTURY PARK EAST",
+    "city": "LOS ANGELES",
+    "state": "CA",
+    "zipCode": "90067",
+    "issuerPhone": "+1-424-229-2402",
+    "industryGroupType": "Other Technology",
+    "isInvestmentFund": false,
+    "revenueRange": "No Revenues",
+    "exemptionsClaimed": [
+      "06b"
+    ],
+    "securityTypes": [
+      "Option / Warrant",
+      "SAFE / Security to be Acquired",
+      "Other"
+    ],
+    "totalOfferingAmountUsd": null,
+    "isIndefiniteOffering": true,
+    "totalAmountSoldUsd": 100000,
+    "totalRemainingUsd": null,
+    "minimumInvestmentUsd": null,
+    "totalInvestorsCount": 1,
+    "primaryExecutiveName": "Meir Alelov",
+    "primaryExecutiveRole": "Executive Officer",
+    "executives": [
+      {
+        "fullName": "Meir Alelov",
+        "firstName": "Meir",
+        "lastName": "Alelov",
+        "roles": [
+          "Executive Officer",
+          "Director",
+          "Promoter"
+        ],
+        "city": "Los Angeles",
+        "state": "CA"
+      }
+    ],
+    "filingUrl": "https://www.sec.gov/Archives/edgar/data/2171025/000217102526000001/0002171025-26-000001-index.htm",
+    "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2171025/000217102526000001/primary_doc.xml",
+    "inferredDomain": "cadenzaai.com",
+    "securityPosture": null,
+    "scrapedAt": "2026-12-22T00:50:53.868Z"
+  },
+  {
+    "recordId": "formd:0002170983-26-000001",
+    "cik": "0002170983",
+    "accessionNumber": "0002170983-26-000001",
+    "formType": "D",
+    "isAmendment": false,
+    "filingDate": "2026-12-21",
+    "dateOfFirstSale": "2026-12-04",
+    "companyName": "SiTera Inc.",
+    "entityType": "Corporation",
+    "yearOfIncorporation": null,
+    "street1": "4427 NEWTON STREET",
+    "city": "TORRANCE",
+    "state": "CA",
+    "zipCode": "90505",
+    "issuerPhone": "+1-310-428-7571",
+    "industryGroupType": "Other",
+    "isInvestmentFund": false,
+    "revenueRange": "Decline to Disclose",
+    "exemptionsClaimed": [
+      "06b"
+    ],
+    "securityTypes": [
+      "Equity"
+    ],
+    "totalOfferingAmountUsd": 3000000,
+    "isIndefiniteOffering": false,
+    "totalAmountSoldUsd": 1024999,
+    "totalRemainingUsd": 1975001,
+    "minimumInvestmentUsd": null,
+    "totalInvestorsCount": 1,
+    "primaryExecutiveName": "Timothy LaRocca",
+    "primaryExecutiveRole": "Executive Officer",
+    "executives": [
+      {
+        "fullName": "Timothy LaRocca",
+        "firstName": "Timothy",
+        "lastName": "LaRocca",
+        "roles": [
+          "Executive Officer",
+          "Director"
+        ],
+        "city": "Torrance",
+        "state": "CA"
+      },
+      {
+        "fullName": "Daquan Huang",
+        "firstName": "Daquan",
+        "lastName": "Huang",
+        "roles": [
+          "Director"
+        ],
+        "city": "Torrance",
+        "state": "CA"
+      }
+    ],
+    "filingUrl": "https://www.sec.gov/Archives/edgar/data/2170983/000217098326000001/0002170983-26-000001-index.htm",
+    "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2170983/000217098326000001/primary_doc.xml",
+    "inferredDomain": "sitera.com",
+    "securityPosture": null,
+    "scrapedAt": "2026-12-22T00:50:54.931Z"
+  },
+  {
+    "recordId": "formd:0002170881-26-000001",
+    "cik": "0002170881",
+    "accessionNumber": "0002170881-26-000001",
+    "formType": "D",
+    "isAmendment": false,
+    "filingDate": "2026-12-21",
+    "dateOfFirstSale": "2026-12-17",
+    "companyName": "Exeter 4002 Galvin, L.P.",
+    "entityType": "Limited Partnership",
+    "yearOfIncorporation": null,
+    "street1": "FIVE RADNOR CORPORATE CENTER",
+    "city": "RADNOR",
+    "state": "PA",
+    "zipCode": "19087",
+    "issuerPhone": "+1-610-828-3200",
+    "industryGroupType": "REITS and Finance",
+    "isInvestmentFund": false,
+    "revenueRange": "Decline to Disclose",
+    "exemptionsClaimed": [
+      "06b",
+      "3C",
+      "3C.7"
+    ],
+    "securityTypes": [
+      "Equity",
+      "Other"
+    ],
+    "totalOfferingAmountUsd": 125000,
+    "isIndefiniteOffering": false,
+    "totalAmountSoldUsd": 125000,
+    "totalRemainingUsd": 0,
+    "minimumInvestmentUsd": null,
+    "totalInvestorsCount": 125,
+    "primaryExecutiveName": "Henry Steinberg",
+    "primaryExecutiveRole": "Director",
+    "executives": [
+      {
+        "fullName": "Henry Steinberg",
+        "firstName": "Henry",
+        "lastName": "Steinberg",
+        "roles": [
+          "Director"
+        ],
+        "city": "RADNOR",
+        "state": "PA"
+      },
+      {
+        "fullName": "Brian M. Fogarty",
+        "firstName": "Brian",
+        "lastName": "Fogarty",
+        "roles": [
+          "Director"
+        ],
+        "city": "RADNOR",
+        "state": "PA"
+      }
+    ],
+    "filingUrl": "https://www.sec.gov/Archives/edgar/data/2170881/000217088126000001/0002170881-26-000001-index.htm",
+    "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2170881/000217088126000001/primary_doc.xml",
+    "inferredDomain": "exeter4002galvinlp.com",
+    "securityPosture": null,
+    "scrapedAt": "2026-12-22T00:50:55.509Z"
+  },
+  {
+    "recordId": "formd:0002170870-26-000001",
+    "cik": "0002170870",
+    "accessionNumber": "0002170870-26-000001",
+    "formType": "D",
+    "isAmendment": false,
+    "filingDate": "2026-12-21",
+    "dateOfFirstSale": "2026-12-10",
+    "companyName": "Sabrina Inc.",
+    "entityType": "Corporation",
+    "yearOfIncorporation": null,
+    "street1": "12A WINSHIP LANE",
+    "city": "WALNUT CREEK",
+    "state": "CA",
+    "zipCode": "94595",
+    "issuerPhone": "+1-925-239-4832",
+    "industryGroupType": "Other Technology",
+    "isInvestmentFund": false,
+    "revenueRange": "Decline to Disclose",
+    "exemptionsClaimed": [
+      "06b"
+    ],
+    "securityTypes": [
+      "Other"
+    ],
+    "totalOfferingAmountUsd": null,
+    "isIndefiniteOffering": true,
+    "totalAmountSoldUsd": 10000,
+    "totalRemainingUsd": null,
+    "minimumInvestmentUsd": null,
+    "totalInvestorsCount": 1,
+    "primaryExecutiveName": "Jeffrey Neal McCracken",
+    "primaryExecutiveRole": "Executive Officer",
+    "executives": [
+      {
+        "fullName": "Jeffrey Neal McCracken",
+        "firstName": "Jeffrey",
+        "lastName": "McCracken",
+        "roles": [
+          "Executive Officer",
+          "Director"
+        ],
+        "city": "Walnut Creek",
+        "state": "CA"
+      }
+    ],
+    "filingUrl": "https://www.sec.gov/Archives/edgar/data/2170870/000217087026000001/0002170870-26-000001-index.htm",
+    "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2170870/000217087026000001/primary_doc.xml",
+    "inferredDomain": "sabrina.com",
+    "securityPosture": null,
+    "scrapedAt": "2026-12-22T00:50:55.449Z"
+  },
+  {
+    "recordId": "formd:0002170773-26-000001",
+    "cik": "0002170773",
+    "accessionNumber": "0002170773-26-000001",
+    "formType": "D",
+    "isAmendment": false,
+    "filingDate": "2026-12-21",
+    "dateOfFirstSale": null,
+    "companyName": "4901 Timberline, LLC",
+    "entityType": "Limited Liability Company",
+    "yearOfIncorporation": null,
+    "street1": "17470 E REED PARKS RD",
+    "city": "JONESTOWN",
+    "state": "TX",
+    "zipCode": "78645",
+    "issuerPhone": "+1-512-680-7885",
+    "industryGroupType": "Residential",
+    "isInvestmentFund": false,
+    "revenueRange": "No Revenues",
+    "exemptionsClaimed": [
+      "06b"
+    ],
+    "securityTypes": [
+      "Equity"
+    ],
+    "totalOfferingAmountUsd": 600000,
+    "isIndefiniteOffering": false,
+    "totalAmountSoldUsd": 0,
+    "totalRemainingUsd": 600000,
+    "minimumInvestmentUsd": null,
+    "totalInvestorsCount": 0,
+    "primaryExecutiveName": "Mike Lawrence",
+    "primaryExecutiveRole": "Executive Officer",
+    "executives": [
+      {
+        "fullName": "Mike Lawrence",
+        "firstName": "Mike",
+        "lastName": "Lawrence",
+        "roles": [
+          "Executive Officer"
+        ],
+        "city": "Jonestown",
+        "state": "TX"
+      },
+      {
+        "fullName": "Liana Leordeanu",
+        "firstName": "Liana",
+        "lastName": "Leordeanu",
+        "roles": [
+          "Executive Officer"
+        ],
+        "city": "Jonestown",
+        "state": "TX"
+      }
+    ],
+    "filingUrl": "https://www.sec.gov/Archives/edgar/data/2170773/000217077326000001/0002170773-26-000001-index.htm",
+    "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2170773/000217077326000001/primary_doc.xml",
+    "inferredDomain": "4901timberline.com",
+    "securityPosture": null,
+    "scrapedAt": "2026-12-22T00:50:56.098Z"
+  },
+  {
+    "recordId": "formd:0002170717-26-000001",
+    "cik": "0002170717",
+    "accessionNumber": "0002170717-26-000001",
+    "formType": "D",
+    "isAmendment": false,
+    "filingDate": "2026-12-21",
+    "dateOfFirstSale": "2026-12-04",
+    "companyName": "Hokali, Inc.",
+    "entityType": "Corporation",
+    "yearOfIncorporation": null,
+    "street1": "4310 IRVING STREET",
+    "city": "SAN FRANCISCO",
+    "state": "CA",
+    "zipCode": "94122",
+    "issuerPhone": "+1-415-209-5091",
+    "industryGroupType": "Other Technology",
+    "isInvestmentFund": false,
+    "revenueRange": "Decline to Disclose",
+    "exemptionsClaimed": [
+      "06b"
+    ],
+    "securityTypes": [
+      "Equity",
+      "Option / Warrant",
+      "SAFE / Security to be Acquired",
+      "Other"
+    ],
+    "totalOfferingAmountUsd": 6230834,
+    "isIndefiniteOffering": false,
+    "totalAmountSoldUsd": 6230834,
+    "totalRemainingUsd": 0,
+    "minimumInvestmentUsd": null,
+    "totalInvestorsCount": 24,
+    "primaryExecutiveName": "Ignacio Javier Viau",
+    "primaryExecutiveRole": "Executive Officer",
+    "executives": [
+      {
+        "fullName": "Ignacio Javier Viau",
+        "firstName": "Ignacio",
+        "lastName": "Viau",
+        "roles": [
+          "Executive Officer",
+          "Director",
+          "Promoter"
+        ],
+        "city": "San Francisco",
+        "state": "CA"
+      },
+      {
+        "fullName": "Tomas Bisi",
+        "firstName": "Tomas",
+        "lastName": "Bisi",
+        "roles": [
+          "Executive Officer",
+          "Director",
+          "Promoter"
+        ],
+        "city": "San Francisco",
+        "state": "CA"
+      }
+    ],
+    "filingUrl": "https://www.sec.gov/Archives/edgar/data/2170717/000217071726000001/0002170717-26-000001-index.htm",
+    "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2170717/000217071726000001/primary_doc.xml",
+    "inferredDomain": "hokali.com",
+    "securityPosture": null,
+    "scrapedAt": "2026-12-22T00:50:56.029Z"
+  },
+  {
+    "recordId": "formd:0002170664-26-000001",
+    "cik": "0002170664",
+    "accessionNumber": "0002170664-26-000001",
+    "formType": "D",
+    "isAmendment": false,
+    "filingDate": "2026-12-21",
+    "dateOfFirstSale": "2026-12-09",
+    "companyName": "Huckleberry Signals, Inc.",
+    "entityType": "Corporation",
+    "yearOfIncorporation": null,
+    "street1": "15316 SAVIK LANE",
+    "city": "FRENCHTOWN",
+    "state": "MT",
+    "zipCode": "59834",
+    "issuerPhone": "+1-406-802-0077",
+    "industryGroupType": "Other Technology",
+    "isInvestmentFund": false,
+    "revenueRange": "Decline to Disclose",
+    "exemptionsClaimed": [
+      "06b"
+    ],
+    "securityTypes": [
+      "Option / Warrant"
+    ],
+    "totalOfferingAmountUsd": 500000,
+    "isIndefiniteOffering": false,
+    "totalAmountSoldUsd": 500000,
+    "totalRemainingUsd": 0,
+    "minimumInvestmentUsd": null,
+    "totalInvestorsCount": 1,
+    "primaryExecutiveName": "Joseph Andrew Vargas",
+    "primaryExecutiveRole": "Executive Officer",
+    "executives": [
+      {
+        "fullName": "Joseph Andrew Vargas",
+        "firstName": "Joseph",
+        "lastName": "Vargas",
+        "roles": [
+          "Executive Officer",
+          "Director"
+        ],
+        "city": "Frenchtown",
+        "state": "MT"
+      },
+      {
+        "fullName": "Amanda Kuelker",
+        "firstName": "Amanda",
+        "lastName": "Kuelker",
+        "roles": [
+          "Executive Officer",
+          "Director"
+        ],
+        "city": "Frenchtown",
+        "state": "MT"
+      }
+    ],
+    "filingUrl": "https://www.sec.gov/Archives/edgar/data/2170664/000217066426000001/0002170664-26-000001-index.htm",
+    "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2170664/000217066426000001/primary_doc.xml",
+    "inferredDomain": "huckleberrysignals.com",
+    "securityPosture": null,
+    "scrapedAt": "2026-12-22T00:50:56.570Z"
+  },
+  {
+    "recordId": "formd:0002170636-26-000001",
+    "cik": "0002170636",
+    "accessionNumber": "0002170636-26-000001",
+    "formType": "D",
+    "isAmendment": false,
+    "filingDate": "2026-12-21",
+    "dateOfFirstSale": "2026-12-18",
+    "companyName": "Doogo Research, Inc.",
+    "entityType": "Corporation",
+    "yearOfIncorporation": null,
+    "street1": "13624 Paigewood Road",
+    "city": "Midlothian",
+    "state": "VA",
+    "zipCode": "23114",
+    "issuerPhone": "+1-202-967-7659",
+    "industryGroupType": "Other Technology",
+    "isInvestmentFund": false,
+    "revenueRange": "No Revenues",
+    "exemptionsClaimed": [
+      "06b"
+    ],
+    "securityTypes": [
+      "Other"
+    ],
+    "totalOfferingAmountUsd": 1200000,
+    "isIndefiniteOffering": false,
+    "totalAmountSoldUsd": 25000,
+    "totalRemainingUsd": 1175000,
+    "minimumInvestmentUsd": null,
+    "totalInvestorsCount": 1,
+    "primaryExecutiveName": "Azarakhsh Keipour",
+    "primaryExecutiveRole": "Executive Officer",
+    "executives": [
+      {
+        "fullName": "Azarakhsh Keipour",
+        "firstName": "Azarakhsh",
+        "lastName": "Keipour",
+        "roles": [
+          "Executive Officer",
+          "Director",
+          "Promoter"
+        ],
+        "city": "Arlington",
+        "state": "VA"
+      }
+    ],
+    "filingUrl": "https://www.sec.gov/Archives/edgar/data/2170636/000217063626000001/0002170636-26-000001-index.htm",
+    "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2170636/000217063626000001/primary_doc.xml",
+    "inferredDomain": "doogoresearch.com",
+    "securityPosture": null,
+    "scrapedAt": "2026-12-22T00:50:56.611Z"
+  },
+  {
+    "recordId": "formd:0002170485-26-000001",
+    "cik": "0002170485",
+    "accessionNumber": "0002170485-26-000001",
+    "formType": "D",
+    "isAmendment": false,
+    "filingDate": "2026-12-21",
+    "dateOfFirstSale": "2026-12-08",
+    "companyName": "Digital Economy Real Estate Partners REIT II LLC",
+    "entityType": "Limited Liability Company",
+    "yearOfIncorporation": null,
+    "street1": "9830 COLONNADE BLVD, SUITE 700",
+    "city": "SAN ANTONIO",
+    "state": "TX",
+    "zipCode": "78230",
+    "issuerPhone": "000000000",
+    "industryGroupType": "REITS and Finance",
+    "isInvestmentFund": false,
+    "revenueRange": "Decline to Disclose",
+    "exemptionsClaimed": [
+      "06b"
+    ],
+    "securityTypes": [
+      "Equity"
+    ],
+    "totalOfferingAmountUsd": 125000,
+    "isIndefiniteOffering": false,
+    "totalAmountSoldUsd": 125000,
+    "totalRemainingUsd": 0,
+    "minimumInvestmentUsd": null,
+    "totalInvestorsCount": 125,
+    "primaryExecutiveName": "Rachel Donnelly",
+    "primaryExecutiveRole": "Director",
+    "executives": [
+      {
+        "fullName": "Rachel Donnelly",
+        "firstName": "Rachel",
+        "lastName": "Donnelly",
+        "roles": [
+          "Director"
+        ],
+        "city": "San Antonio",
+        "state": "TX"
+      }
+    ],
+    "filingUrl": "https://www.sec.gov/Archives/edgar/data/2170485/000217048526000001/0002170485-26-000001-index.htm",
+    "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2170485/000217048526000001/primary_doc.xml",
+    "inferredDomain": "digitaleconomyrealestatepartnersreitii.com",
+    "securityPosture": null,
+    "scrapedAt": "2026-12-22T00:50:56.761Z"
+  },
+  {
+    "recordId": "formd:0002170484-26-000001",
+    "cik": "0002170484",
+    "accessionNumber": "0002170484-26-000001",
+    "formType": "D",
+    "isAmendment": false,
+    "filingDate": "2026-12-21",
+    "dateOfFirstSale": "2026-12-08",
+    "companyName": "Digital Economy Real Estate Partners REIT III LLC",
+    "entityType": "Limited Liability Company",
+    "yearOfIncorporation": null,
+    "street1": "9830 COLONNADE BLVD, SUITE 700",
+    "city": "SAN ANTONIO",
+    "state": "TX",
+    "zipCode": "78230",
+    "issuerPhone": "+1-000-000-0000",
+    "industryGroupType": "REITS and Finance",
+    "isInvestmentFund": false,
+    "revenueRange": "Decline to Disclose",
+    "exemptionsClaimed": [
+      "06b"
+    ],
+    "securityTypes": [
+      "Equity"
+    ],
+    "totalOfferingAmountUsd": 125000,
+    "isIndefiniteOffering": false,
+    "totalAmountSoldUsd": 125000,
+    "totalRemainingUsd": 0,
+    "minimumInvestmentUsd": null,
+    "totalInvestorsCount": 125,
+    "primaryExecutiveName": "Rachel Donnelly",
+    "primaryExecutiveRole": "Director",
+    "executives": [
+      {
+        "fullName": "Rachel Donnelly",
+        "firstName": "Rachel",
+        "lastName": "Donnelly",
+        "roles": [
+          "Director"
+        ],
+        "city": "San Antonio",
+        "state": "TX"
+      }
+    ],
+    "filingUrl": "https://www.sec.gov/Archives/edgar/data/2170484/000217048426000001/0002170484-26-000001-index.htm",
+    "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2170484/000217048426000001/primary_doc.xml",
+    "inferredDomain": "digitaleconomyrealestatepartnersreitiii.com",
+    "securityPosture": null,
+    "scrapedAt": "2026-12-22T00:50:57.330Z"
+  },
+  {
+    "recordId": "formd:0002170483-26-000001",
+    "cik": "0002170483",
+    "accessionNumber": "0002170483-26-000001",
+    "formType": "D",
+    "isAmendment": false,
+    "filingDate": "2026-12-21",
+    "dateOfFirstSale": "2026-12-08",
+    "companyName": "Digital Economy Real Estate Partners REIT IV LLC",
+    "entityType": "Limited Liability Company",
+    "yearOfIncorporation": null,
+    "street1": "9830 COLONNADE BLVD, SUITE 700",
+    "city": "SAN ANTONIO",
+    "state": "TX",
+    "zipCode": "78230",
+    "issuerPhone": "+1-000-000-0000",
+    "industryGroupType": "REITS and Finance",
+    "isInvestmentFund": false,
+    "revenueRange": "Decline to Disclose",
+    "exemptionsClaimed": [
+      "06b"
+    ],
+    "securityTypes": [
+      "Equity"
+    ],
+    "totalOfferingAmountUsd": 125000,
+    "isIndefiniteOffering": false,
+    "totalAmountSoldUsd": 125000,
+    "totalRemainingUsd": 0,
+    "minimumInvestmentUsd": null,
+    "totalInvestorsCount": 125,
+    "primaryExecutiveName": "Rachel Donnelly",
+    "primaryExecutiveRole": "Director",
+    "executives": [
+      {
+        "fullName": "Rachel Donnelly",
+        "firstName": "Rachel",
+        "lastName": "Donnelly",
+        "roles": [
+          "Director"
+        ],
+        "city": "San Antonio",
+        "state": "TX"
+      }
+    ],
+    "filingUrl": "https://www.sec.gov/Archives/edgar/data/2170483/000217048326000001/0002170483-26-000001-index.htm",
+    "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2170483/000217048326000001/primary_doc.xml",
+    "inferredDomain": "digitaleconomyrealestatepartnersreitiv.com",
+    "securityPosture": null,
+    "scrapedAt": "2026-12-22T00:50:57.346Z"
+  },
+  {
+    "recordId": "formd:0002170112-26-000003",
+    "cik": "0002170112",
+    "accessionNumber": "0002170112-26-000003",
+    "formType": "D",
+    "isAmendment": false,
+    "filingDate": "2026-12-21",
+    "dateOfFirstSale": "2026-12-10",
+    "companyName": "Avid Holdings LLC",
+    "entityType": "Limited Liability Company",
+    "yearOfIncorporation": null,
+    "street1": "14 EAST 33RD STREET",
+    "city": "NEW YORK",
+    "state": "NY",
+    "zipCode": "10016",
+    "issuerPhone": "+1-314-495-6665",
+    "industryGroupType": "Insurance",
+    "isInvestmentFund": false,
+    "revenueRange": "Decline to Disclose",
+    "exemptionsClaimed": [
+      "06c"
+    ],
+    "securityTypes": [
+      "Debt"
+    ],
+    "totalOfferingAmountUsd": null,
+    "isIndefiniteOffering": true,
+    "totalAmountSoldUsd": 850000,
+    "totalRemainingUsd": null,
+    "minimumInvestmentUsd": null,
+    "totalInvestorsCount": 6,
+    "primaryExecutiveName": "Craig Scott Berger",
+    "primaryExecutiveRole": "Executive Officer",
+    "executives": [
+      {
+        "fullName": "Craig Scott Berger",
+        "firstName": "Craig",
+        "lastName": "Berger",
+        "roles": [
+          "Executive Officer"
+        ],
+        "city": "New York",
+        "state": "NY"
+      }
+    ],
+    "filingUrl": "https://www.sec.gov/Archives/edgar/data/2170112/000217011226000003/0002170112-26-000003-index.htm",
+    "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2170112/000217011226000003/primary_doc.xml",
+    "inferredDomain": "avid.com",
+    "securityPosture": null,
+    "scrapedAt": "2026-12-22T00:50:58.551Z"
+  },
+  {
+    "recordId": "formd:0002170043-26-000002",
+    "cik": "0002170043",
+    "accessionNumber": "0002170043-26-000002",
+    "formType": "D",
+    "isAmendment": false,
+    "filingDate": "2026-12-21",
+    "dateOfFirstSale": "2023-12-29",
+    "companyName": "Ability.AI Inc.",
+    "entityType": "Corporation",
+    "yearOfIncorporation": null,
+    "street1": "254 CHAPMAN ROAD",
+    "city": "NEWARK",
+    "state": "DE",
+    "zipCode": "19702",
+    "issuerPhone": "+1-929-237-1166",
+    "industryGroupType": "Other",
+    "isInvestmentFund": false,
+    "revenueRange": "Decline to Disclose",
+    "exemptionsClaimed": [
+      "06b"
+    ],
+    "securityTypes": [
+      "Equity",
+      "Option / Warrant",
+      "SAFE / Security to be Acquired",
+      "Other"
+    ],
+    "totalOfferingAmountUsd": 1057500,
+    "isIndefiniteOffering": false,
+    "totalAmountSoldUsd": 1057500,
+    "totalRemainingUsd": 0,
+    "minimumInvestmentUsd": null,
+    "totalInvestorsCount": 22,
+    "primaryExecutiveName": "IEVGEN VYBOROV",
+    "primaryExecutiveRole": "Executive Officer",
+    "executives": [
+      {
+        "fullName": "IEVGEN VYBOROV",
+        "firstName": "IEVGEN",
+        "lastName": "VYBOROV",
+        "roles": [
+          "Executive Officer",
+          "Director"
+        ],
+        "city": "NEWARK",
+        "state": "DE"
+      }
+    ],
+    "filingUrl": "https://www.sec.gov/Archives/edgar/data/2170043/000217004326000002/0002170043-26-000002-index.htm",
+    "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2170043/000217004326000002/primary_doc.xml",
+    "inferredDomain": "abilityai.com",
+    "securityPosture": null,
+    "scrapedAt": "2026-12-22T00:50:58.565Z"
+  },
+  {
+    "recordId": "formd:0002169988-26-000001",
+    "cik": "0002169988",
+    "accessionNumber": "0002169988-26-000001",
+    "formType": "D",
+    "isAmendment": false,
+    "filingDate": "2026-12-21",
+    "dateOfFirstSale": "2026-11-20",
+    "companyName": "Tops Foods Inc.",
+    "entityType": "Corporation",
+    "yearOfIncorporation": null,
+    "street1": "2600 E. SOUTHLAKE BLVD.",
+    "city": "SOUTHLAKE",
+    "state": "TX",
+    "zipCode": "76092",
+    "issuerPhone": "+1-404-841-4221",
+    "industryGroupType": "Retailing",
+    "isInvestmentFund": false,
+    "revenueRange": "Decline to Disclose",
+    "exemptionsClaimed": [
+      "06b"
+    ],
+    "securityTypes": [
+      "Equity"
+    ],
+    "totalOfferingAmountUsd": 38226258,
+    "isIndefiniteOffering": false,
+    "totalAmountSoldUsd": 38226251,
+    "totalRemainingUsd": 7,
+    "minimumInvestmentUsd": null,
+    "totalInvestorsCount": 32,
+    "primaryExecutiveName": "Sameer Mehta",
+    "primaryExecutiveRole": "Executive Officer",
+    "executives": [
+      {
+        "fullName": "Sameer Mehta",
+        "firstName": "Sameer",
+        "lastName": "Mehta",
+        "roles": [
+          "Executive Officer",
+          "Director",
+          "Promoter"
+        ],
+        "city": "Southlake",
+        "state": "TX"
+      },
+      {
+        "fullName": "Sean Kane",
+        "firstName": "Sean",
+        "lastName": "Kane",
+        "roles": [
+          "Executive Officer",
+          "Director"
+        ],
+        "city": "Southlake",
+        "state": "TX"
+      },
+      {
+        "fullName": "Andrew Montgomery",
+        "firstName": "Andrew",
+        "lastName": "Montgomery",
+        "roles": [
+          "Director"
+        ],
+        "city": "Southlake",
+        "state": "TX"
+      },
+      {
+        "fullName": "Federico Bolnick Muyshondt",
+        "firstName": "Federico",
+        "lastName": "Muyshondt",
+        "roles": [
+          "Director"
+        ],
+        "city": "Southlake",
+        "state": "TX"
+      }
+    ],
+    "filingUrl": "https://www.sec.gov/Archives/edgar/data/2169988/000216998826000001/0002169988-26-000001-index.htm",
+    "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2169988/000216998826000001/primary_doc.xml",
+    "inferredDomain": "topsfoods.com",
+    "securityPosture": null,
+    "scrapedAt": "2026-12-22T00:50:59.298Z"
+  },
+  {
+    "recordId": "formd:0002169963-26-000001",
+    "cik": "0002169963",
+    "accessionNumber": "0002169963-26-000001",
+    "formType": "D",
+    "isAmendment": false,
+    "filingDate": "2026-12-21",
+    "dateOfFirstSale": "2026-12-10",
+    "companyName": "ARAME, Inc.",
+    "entityType": "Corporation",
+    "yearOfIncorporation": null,
+    "street1": "65 Rock Rd",
+    "city": "Englewood Cliffs",
+    "state": "NJ",
+    "zipCode": "07632",
+    "issuerPhone": "+1-516-270-4179",
+    "industryGroupType": "Retailing",
+    "isInvestmentFund": false,
+    "revenueRange": "Decline to Disclose",
+    "exemptionsClaimed": [
+      "06b"
+    ],
+    "securityTypes": [
+      "Option / Warrant",
+      "SAFE / Security to be Acquired",
+      "Other"
+    ],
+    "totalOfferingAmountUsd": 500000,
+    "isIndefiniteOffering": false,
+    "totalAmountSoldUsd": 100000,
+    "totalRemainingUsd": 400000,
+    "minimumInvestmentUsd": null,
+    "totalInvestorsCount": 1,
+    "primaryExecutiveName": "Brittany Lea Arnett",
+    "primaryExecutiveRole": "Executive Officer",
+    "executives": [
+      {
+        "fullName": "Brittany Lea Arnett",
+        "firstName": "Brittany",
+        "lastName": "Arnett",
+        "roles": [
+          "Executive Officer",
+          "Director"
+        ],
+        "city": "Englewood Cliffs",
+        "state": "NJ"
+      }
+    ],
+    "filingUrl": "https://www.sec.gov/Archives/edgar/data/2169963/000216996326000001/0002169963-26-000001-index.htm",
+    "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2169963/000216996326000001/primary_doc.xml",
+    "inferredDomain": "arame.com",
+    "securityPosture": null,
+    "scrapedAt": "2026-12-22T00:50:59.247Z"
+  },
+  {
+    "recordId": "formd:0002169834-26-000002",
+    "cik": "0002169834",
+    "accessionNumber": "0002169834-26-000002",
+    "formType": "D",
+    "isAmendment": false,
+    "filingDate": "2026-12-21",
+    "dateOfFirstSale": "2026-12-07",
+    "companyName": "Radix Capital Management LLC",
+    "entityType": "Limited Liability Company",
+    "yearOfIncorporation": null,
+    "street1": "100 W MATSONFORD RD, SUITE 2-104",
+    "city": "WAYNE",
+    "state": "PA",
+    "zipCode": "19087-4541",
+    "issuerPhone": "+1-610-755-7772",
+    "industryGroupType": "Other Banking and Financial Services",
+    "isInvestmentFund": false,
+    "revenueRange": "Decline to Disclose",
+    "exemptionsClaimed": [
+      "06b"
+    ],
+    "securityTypes": [
+      "Equity"
+    ],
+    "totalOfferingAmountUsd": 1000000,
+    "isIndefiniteOffering": false,
+    "totalAmountSoldUsd": 150000,
+    "totalRemainingUsd": 850000,
+    "minimumInvestmentUsd": null,
+    "totalInvestorsCount": 2,
+    "primaryExecutiveName": "WINGATE WEBSTER GRIM",
+    "primaryExecutiveRole": "Executive Officer",
+    "executives": [
+      {
+        "fullName": "WINGATE WEBSTER GRIM",
+        "firstName": "WINGATE",
+        "lastName": "GRIM",
+        "roles": [
+          "Executive Officer",
+          "Director"
+        ],
+        "city": "WAYNE",
+        "state": "PA"
+      },
+      {
+        "fullName": "JOSEPH WITTHOHN",
+        "firstName": "JOSEPH",
+        "lastName": "WITTHOHN",
+        "roles": [
+          "Executive Officer",
+          "Director"
+        ],
+        "city": "WAYNE",
+        "state": "PA"
+      },
+      {
+        "fullName": "PETER RAFFERTY",
+        "firstName": "PETER",
+        "lastName": "RAFFERTY",
+        "roles": [
+          "Executive Officer"
+        ],
+        "city": "WAYNE",
+        "state": "PA"
+      }
+    ],
+    "filingUrl": "https://www.sec.gov/Archives/edgar/data/2169834/000216983426000002/0002169834-26-000002-index.htm",
+    "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2169834/000216983426000002/primary_doc.xml",
+    "inferredDomain": "radixcapitalmanagement.com",
+    "securityPosture": null,
+    "scrapedAt": "2026-12-22T00:50:59.878Z"
+  },
+  {
+    "recordId": "formd:0002169705-26-000001",
+    "cik": "0002169705",
+    "accessionNumber": "0002169705-26-000001",
+    "formType": "D",
+    "isAmendment": false,
+    "filingDate": "2026-12-21",
+    "dateOfFirstSale": "2026-12-08",
+    "companyName": "PRESSPREO REIT I LLC",
+    "entityType": "Limited Liability Company",
+    "yearOfIncorporation": null,
+    "street1": "650 Newport Center Dr.",
+    "city": "Newport Beach",
+    "state": "CA",
+    "zipCode": "92660",
+    "issuerPhone": "+1-949-720-6000",
+    "industryGroupType": "REITS and Finance",
+    "isInvestmentFund": false,
+    "revenueRange": "Decline to Disclose",
+    "exemptionsClaimed": [
+      "06b",
+      "3C.7",
+      "3C"
+    ],
+    "securityTypes": [
+      "Equity",
+      "Pooled Investment Fund Interest"
+    ],
+    "totalOfferingAmountUsd": 125000,
+    "isIndefiniteOffering": false,
+    "totalAmountSoldUsd": 125000,
+    "totalRemainingUsd": 0,
+    "minimumInvestmentUsd": null,
+    "totalInvestorsCount": 125,
+    "primaryExecutiveName": "John Lane",
+    "primaryExecutiveRole": "Director",
+    "executives": [
+      {
+        "fullName": "John Lane",
+        "firstName": "John",
+        "lastName": "Lane",
+        "roles": [
+          "Director"
+        ],
+        "city": "Newport Beach",
+        "state": "CA"
+      },
+      {
+        "fullName": "Charles Nightingale",
+        "firstName": "Charles",
+        "lastName": "Nightingale",
+        "roles": [
+          "Director"
+        ],
+        "city": "Newport Beach",
+        "state": "CA"
+      },
+      {
+        "fullName": "Jason Mandinach",
+        "firstName": "Jason",
+        "lastName": "Mandinach",
+        "roles": [
+          "Director"
+        ],
+        "city": "Newport Beach",
+        "state": "CA"
+      }
+    ],
+    "filingUrl": "https://www.sec.gov/Archives/edgar/data/2169705/000216970526000001/0002169705-26-000001-index.htm",
+    "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2169705/000216970526000001/primary_doc.xml",
+    "inferredDomain": "presspreoreiti.com",
+    "securityPosture": null,
+    "scrapedAt": "2026-12-22T00:51:00.063Z"
+  },
+  {
+    "recordId": "formd:0002169434-26-000001",
+    "cik": "0002169434",
+    "accessionNumber": "0002169434-26-000001",
+    "formType": "D",
+    "isAmendment": false,
+    "filingDate": "2026-12-21",
+    "dateOfFirstSale": "2026-12-09",
+    "companyName": "Phoros OGD LLC",
+    "entityType": "Limited Liability Company",
+    "yearOfIncorporation": null,
+    "street1": "202 WASHINGTON STREET",
+    "city": "BROOKLINE",
+    "state": "MA",
+    "zipCode": "02445",
+    "issuerPhone": "+1-617-651-1873",
+    "industryGroupType": "Residential",
+    "isInvestmentFund": false,
+    "revenueRange": "No Revenues",
+    "exemptionsClaimed": [
+      "06b"
+    ],
+    "securityTypes": [
+      "Equity"
+    ],
+    "totalOfferingAmountUsd": 5550000,
+    "isIndefiniteOffering": false,
+    "totalAmountSoldUsd": 5550000,
+    "totalRemainingUsd": 0,
+    "minimumInvestmentUsd": null,
+    "totalInvestorsCount": 7,
+    "primaryExecutiveName": "Matthew Ross Gottesdiener",
+    "primaryExecutiveRole": "Executive Officer",
+    "executives": [
+      {
+        "fullName": "Matthew Ross Gottesdiener",
+        "firstName": "Matthew",
+        "lastName": "Gottesdiener",
+        "roles": [
+          "Executive Officer"
+        ],
+        "city": "Brookline",
+        "state": "MA"
+      },
+      {
+        "fullName": "Rebecca Rose Roberts Krumholz",
+        "firstName": "Rebecca",
+        "lastName": "Krumholz",
+        "roles": [
+          "Executive Officer"
+        ],
+        "city": "Brookline",
+        "state": "MA"
+      }
+    ],
+    "filingUrl": "https://www.sec.gov/Archives/edgar/data/2169434/000216943426000001/0002169434-26-000001-index.htm",
+    "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2169434/000216943426000001/primary_doc.xml",
+    "inferredDomain": "phorosogd.com",
+    "securityPosture": null,
+    "scrapedAt": "2026-12-22T00:51:01.308Z"
+  },
+  {
+    "recordId": "formd:0002169052-26-000003",
+    "cik": "0002169052",
+    "accessionNumber": "0002169052-26-000003",
+    "formType": "D",
+    "isAmendment": false,
+    "filingDate": "2026-12-21",
+    "dateOfFirstSale": "2026-11-24",
+    "companyName": "Monokrew, Inc",
+    "entityType": "Corporation",
+    "yearOfIncorporation": null,
+    "street1": "836 MCCAULEY WAY",
+    "city": "SAINT CHARLES",
+    "state": "MO",
+    "zipCode": "63303",
+    "issuerPhone": "+1-314-609-4093",
+    "industryGroupType": "Other Technology",
+    "isInvestmentFund": false,
+    "revenueRange": "No Revenues",
+    "exemptionsClaimed": [
+      "04",
+      "06b",
+      "04.1",
+      "04.2",
+      "04.3"
+    ],
+    "securityTypes": [
+      "Other"
+    ],
+    "totalOfferingAmountUsd": 100000,
+    "isIndefiniteOffering": false,
+    "totalAmountSoldUsd": 100000,
+    "totalRemainingUsd": 0,
+    "minimumInvestmentUsd": null,
+    "totalInvestorsCount": 1,
+    "primaryExecutiveName": "Subbarao Siddabattula",
+    "primaryExecutiveRole": "Executive Officer",
+    "executives": [
+      {
+        "fullName": "Subbarao Siddabattula",
+        "firstName": "Subbarao",
+        "lastName": "Siddabattula",
+        "roles": [
+          "Executive Officer"
+        ],
+        "city": "Saint Charles",
+        "state": "MO"
+      }
+    ],
+    "filingUrl": "https://www.sec.gov/Archives/edgar/data/2169052/000216905226000003/0002169052-26-000003-index.htm",
+    "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2169052/000216905226000003/primary_doc.xml",
+    "inferredDomain": "monokrew.com",
+    "securityPosture": null,
+    "scrapedAt": "2026-12-22T00:51:01.998Z"
+  },
+  {
+    "recordId": "formd:0002168024-26-000002",
+    "cik": "0002168024",
+    "accessionNumber": "0002168024-26-000002",
+    "formType": "D",
+    "isAmendment": false,
+    "filingDate": "2026-12-21",
+    "dateOfFirstSale": "2026-12-08",
+    "companyName": "BH Real Property Investments, LLC",
+    "entityType": "Limited Liability Company",
+    "yearOfIncorporation": null,
+    "street1": "4020 ASPEN GROVE DRIVE, SUITE 900",
+    "city": "FRANKLIN",
+    "state": "TN",
+    "zipCode": "37067",
+    "issuerPhone": "+1-615-861-6000",
+    "industryGroupType": "REITS and Finance",
+    "isInvestmentFund": false,
+    "revenueRange": "Decline to Disclose",
+    "exemptionsClaimed": [
+      "06b",
+      "3C.7",
+      "3C"
+    ],
+    "securityTypes": [
+      "Equity",
+      "Pooled Investment Fund Interest"
+    ],
+    "totalOfferingAmountUsd": 125000,
+    "isIndefiniteOffering": false,
+    "totalAmountSoldUsd": 125000,
+    "totalRemainingUsd": 0,
+    "minimumInvestmentUsd": null,
+    "totalInvestorsCount": 125,
+    "primaryExecutiveName": "David Duckworth",
+    "primaryExecutiveRole": "Director",
+    "executives": [
+      {
+        "fullName": "David Duckworth",
+        "firstName": "David",
+        "lastName": "Duckworth",
+        "roles": [
+          "Director"
+        ],
+        "city": "FRANKLIN",
+        "state": "TN"
+      },
+      {
+        "fullName": "Brian Farley",
+        "firstName": "Brian",
+        "lastName": "Farley",
+        "roles": [
+          "Director"
+        ],
+        "city": "FRANKLIN",
+        "state": "TN"
+      },
+      {
+        "fullName": "Tim Sides",
+        "firstName": "Tim",
+        "lastName": "Sides",
+        "roles": [
+          "Director"
+        ],
+        "city": "FRANKLIN",
+        "state": "TN"
+      }
+    ],
+    "filingUrl": "https://www.sec.gov/Archives/edgar/data/2168024/000216802426000002/0002168024-26-000002-index.htm",
+    "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2168024/000216802426000002/primary_doc.xml",
+    "inferredDomain": "bhrealpropertyinvestments.com",
+    "securityPosture": null,
+    "scrapedAt": "2026-12-22T00:51:02.605Z"
+  },
+  {
+    "recordId": "formd:0002167779-26-000001",
+    "cik": "0002167779",
+    "accessionNumber": "0002167779-26-000001",
+    "formType": "D",
+    "isAmendment": false,
+    "filingDate": "2026-12-21",
+    "dateOfFirstSale": "2026-12-16",
+    "companyName": "RoadGame, Inc.",
+    "entityType": "Corporation",
+    "yearOfIncorporation": null,
+    "street1": "11155 MERIDIAN HILL WAY",
+    "city": "UPPER MARLBORO",
+    "state": "MD",
+    "zipCode": "20772",
+    "issuerPhone": "+1-401-644-5618",
+    "industryGroupType": "Other Technology",
+    "isInvestmentFund": false,
+    "revenueRange": "$1 - $1,000,000",
+    "exemptionsClaimed": [
+      "06b"
+    ],
+    "securityTypes": [
+      "Option / Warrant",
+      "SAFE / Security to be Acquired",
+      "Other"
+    ],
+    "totalOfferingAmountUsd": 350000,
+    "isIndefiniteOffering": false,
+    "totalAmountSoldUsd": 100000,
+    "totalRemainingUsd": 250000,
+    "minimumInvestmentUsd": null,
+    "totalInvestorsCount": 1,
+    "primaryExecutiveName": "Corey Benjamin Daugherty",
+    "primaryExecutiveRole": "Executive Officer",
+    "executives": [
+      {
+        "fullName": "Corey Benjamin Daugherty",
+        "firstName": "Corey",
+        "lastName": "Daugherty",
+        "roles": [
+          "Executive Officer"
+        ],
+        "city": "Brooklyn",
+        "state": "NY"
+      }
+    ],
+    "filingUrl": "https://www.sec.gov/Archives/edgar/data/2167779/000216777926000001/0002167779-26-000001-index.htm",
+    "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2167779/000216777926000001/primary_doc.xml",
+    "inferredDomain": "roadgame.com",
+    "securityPosture": null,
+    "scrapedAt": "2026-12-22T00:51:03.089Z"
+  },
+  {
+    "recordId": "formd:0002167566-26-000001",
+    "cik": "0002167566",
+    "accessionNumber": "0002167566-26-000001",
+    "formType": "D",
+    "isAmendment": false,
+    "filingDate": "2026-12-21",
+    "dateOfFirstSale": "2026-12-04",
+    "companyName": "Laevon Holdings, Inc.",
+    "entityType": "Corporation",
+    "yearOfIncorporation": null,
+    "street1": "680 Route 211 E",
+    "city": "Middletown",
+    "state": "NY",
+    "zipCode": "10941",
+    "issuerPhone": "+1-347-767-6388",
+    "industryGroupType": "Manufacturing",
+    "isInvestmentFund": false,
+    "revenueRange": "No Revenues",
+    "exemptionsClaimed": [
+      "04"
+    ],
+    "securityTypes": [
+      "Equity"
+    ],
+    "totalOfferingAmountUsd": 150000,
+    "isIndefiniteOffering": false,
+    "totalAmountSoldUsd": 30000,
+    "totalRemainingUsd": 120000,
+    "minimumInvestmentUsd": null,
+    "totalInvestorsCount": 1,
+    "primaryExecutiveName": "Hai Li",
+    "primaryExecutiveRole": "Executive Officer",
+    "executives": [
+      {
+        "fullName": "Hai Li",
+        "firstName": "Hai",
+        "lastName": "Li",
+        "roles": [
+          "Executive Officer",
+          "Director"
+        ],
+        "city": "Middletown",
+        "state": "NY"
+      }
+    ],
+    "filingUrl": "https://www.sec.gov/Archives/edgar/data/2167566/000216756626000001/0002167566-26-000001-index.htm",
+    "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2167566/000216756626000001/primary_doc.xml",
+    "inferredDomain": "laevon.com",
+    "securityPosture": null,
+    "scrapedAt": "2026-12-22T00:51:03.172Z"
+  },
+  {
+    "recordId": "formd:0002167139-26-000001",
+    "cik": "0002167139",
+    "accessionNumber": "0002167139-26-000001",
+    "formType": "D",
+    "isAmendment": false,
+    "filingDate": "2026-12-21",
+    "dateOfFirstSale": "2026-12-08",
+    "companyName": "Vin Apartments REIT LLC",
+    "entityType": "Limited Liability Company",
+    "yearOfIncorporation": null,
+    "street1": "777 S. CALIFORNIA AVE.",
+    "city": "PALO ALTO",
+    "state": "CA",
+    "zipCode": "94304",
+    "issuerPhone": "+1-650-842-2390",
+    "industryGroupType": "REITS and Finance",
+    "isInvestmentFund": false,
+    "revenueRange": "Decline to Disclose",
+    "exemptionsClaimed": [
+      "06b"
+    ],
+    "securityTypes": [
+      "Equity"
+    ],
+    "totalOfferingAmountUsd": 125000,
+    "isIndefiniteOffering": false,
+    "totalAmountSoldUsd": 125000,
+    "totalRemainingUsd": 0,
+    "minimumInvestmentUsd": null,
+    "totalInvestorsCount": 125,
+    "primaryExecutiveName": "Alex Yarmolinsky",
+    "primaryExecutiveRole": "Executive Officer",
+    "executives": [
+      {
+        "fullName": "Alex Yarmolinsky",
+        "firstName": "Alex",
+        "lastName": "Yarmolinsky",
+        "roles": [
+          "Executive Officer",
+          "Director"
+        ],
+        "city": "PALO ALTO",
+        "state": "CA"
+      },
+      {
+        "fullName": "Rory Gardner",
+        "firstName": "Rory",
+        "lastName": "Gardner",
+        "roles": [
+          "Executive Officer",
+          "Director"
+        ],
+        "city": "PALO ALTO",
+        "state": "CA"
+      },
+      {
+        "fullName": "Alfred Pace",
+        "firstName": "Alfred",
+        "lastName": "Pace",
+        "roles": [
+          "Executive Officer",
+          "Director"
+        ],
+        "city": "PALO ALTO",
+        "state": "CA"
+      }
+    ],
+    "filingUrl": "https://www.sec.gov/Archives/edgar/data/2167139/000216713926000001/0002167139-26-000001-index.htm",
+    "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2167139/000216713926000001/primary_doc.xml",
+    "inferredDomain": "vinapartmentsreit.com",
+    "securityPosture": null,
+    "scrapedAt": "2026-12-22T00:51:03.830Z"
+  },
+  {
+    "recordId": "formd:0002167137-26-000001",
+    "cik": "0002167137",
+    "accessionNumber": "0002167137-26-000001",
+    "formType": "D",
+    "isAmendment": false,
+    "filingDate": "2026-12-21",
+    "dateOfFirstSale": "2026-12-08",
+    "companyName": "Next on Sixth REIT LLC",
+    "entityType": "Limited Liability Company",
+    "yearOfIncorporation": null,
+    "street1": "777 S. CALIFORNIA AVE.",
+    "city": "PALO ALTO",
+    "state": "CA",
+    "zipCode": "94304",
+    "issuerPhone": "+1-650-842-2390",
+    "industryGroupType": "REITS and Finance",
+    "isInvestmentFund": false,
+    "revenueRange": "Decline to Disclose",
+    "exemptionsClaimed": [
+      "06b"
+    ],
+    "securityTypes": [
+      "Equity"
+    ],
+    "totalOfferingAmountUsd": 125000,
+    "isIndefiniteOffering": false,
+    "totalAmountSoldUsd": 125000,
+    "totalRemainingUsd": 0,
+    "minimumInvestmentUsd": null,
+    "totalInvestorsCount": 125,
+    "primaryExecutiveName": "Alex Yarmolinsky",
+    "primaryExecutiveRole": "Executive Officer",
+    "executives": [
+      {
+        "fullName": "Alex Yarmolinsky",
+        "firstName": "Alex",
+        "lastName": "Yarmolinsky",
+        "roles": [
+          "Executive Officer",
+          "Director"
+        ],
+        "city": "PALO ALTO",
+        "state": "CA"
+      },
+      {
+        "fullName": "Rory Gardner",
+        "firstName": "Rory",
+        "lastName": "Gardner",
+        "roles": [
+          "Executive Officer",
+          "Director"
+        ],
+        "city": "PALO ALTO",
+        "state": "CA"
+      },
+      {
+        "fullName": "Alfred Pace",
+        "firstName": "Alfred",
+        "lastName": "Pace",
+        "roles": [
+          "Executive Officer",
+          "Director"
+        ],
+        "city": "PALO ALTO",
+        "state": "CA"
+      }
+    ],
+    "filingUrl": "https://www.sec.gov/Archives/edgar/data/2167137/000216713726000001/0002167137-26-000001-index.htm",
+    "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2167137/000216713726000001/primary_doc.xml",
+    "inferredDomain": "nextonsixthreit.com",
+    "securityPosture": null,
+    "scrapedAt": "2026-12-22T00:51:03.959Z"
+  },
+  {
+    "recordId": "formd:0002167030-26-000001",
+    "cik": "0002167030",
+    "accessionNumber": "0002167030-26-000001",
+    "formType": "D",
+    "isAmendment": false,
+    "filingDate": "2026-12-21",
+    "dateOfFirstSale": "2026-12-17",
+    "companyName": "Missing Piece Guardian, LLC",
+    "entityType": "Limited Liability Company",
+    "yearOfIncorporation": null,
+    "street1": "503 HIGHLAND AVE",
+    "city": "JEANNETE",
+    "state": "PA",
+    "zipCode": "15644",
+    "issuerPhone": "+1-412-965-4054",
+    "industryGroupType": "Other",
+    "isInvestmentFund": false,
+    "revenueRange": "Decline to Disclose",
+    "exemptionsClaimed": [
+      "06b"
+    ],
+    "securityTypes": [
+      "Equity"
+    ],
+    "totalOfferingAmountUsd": 125000,
+    "isIndefiniteOffering": false,
+    "totalAmountSoldUsd": 75000,
+    "totalRemainingUsd": 50000,
+    "minimumInvestmentUsd": null,
+    "totalInvestorsCount": 2,
+    "primaryExecutiveName": "Veronica Michleski",
+    "primaryExecutiveRole": "Executive Officer",
+    "executives": [
+      {
+        "fullName": "Veronica Michleski",
+        "firstName": "Veronica",
+        "lastName": "Michleski",
+        "roles": [
+          "Executive Officer"
+        ],
+        "city": "Jeannette",
+        "state": "PA"
+      }
+    ],
+    "filingUrl": "https://www.sec.gov/Archives/edgar/data/2167030/000216703026000001/0002167030-26-000001-index.htm",
+    "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2167030/000216703026000001/primary_doc.xml",
+    "inferredDomain": "missingpieceguardian.com",
+    "securityPosture": null,
+    "scrapedAt": "2026-12-22T00:51:04.529Z"
+  },
+  {
+    "recordId": "formd:0002166827-26-000001",
+    "cik": "0002166827",
+    "accessionNumber": "0002166827-26-000001",
+    "formType": "D",
+    "isAmendment": false,
+    "filingDate": "2026-12-21",
+    "dateOfFirstSale": "2026-12-09",
+    "companyName": "Flipside 38, LLC",
+    "entityType": "Limited Liability Company",
+    "yearOfIncorporation": null,
+    "street1": "1344 LA FRANCE STREET NE",
+    "city": "ATLANTA",
+    "state": "GA",
+    "zipCode": "30307",
+    "issuerPhone": "+1-404-732-5910",
+    "industryGroupType": "Other Real Estate",
+    "isInvestmentFund": false,
+    "revenueRange": "Decline to Disclose",
+    "exemptionsClaimed": [
+      "06b"
+    ],
+    "securityTypes": [
+      "Equity"
+    ],
+    "totalOfferingAmountUsd": 7700300,
+    "isIndefiniteOffering": false,
+    "totalAmountSoldUsd": 5794705,
+    "totalRemainingUsd": 1905595,
+    "minimumInvestmentUsd": null,
+    "totalInvestorsCount": 84,
+    "primaryExecutiveName": "Seed InvestCo, LLC",
+    "primaryExecutiveRole": "Director",
+    "executives": [
+      {
+        "fullName": "Seed InvestCo, LLC",
+        "firstName": "Seed",
+        "lastName": "InvestCo, LLC",
+        "roles": [
+          "Director"
+        ],
+        "city": "Atlanta",
+        "state": "GA"
+      },
+      {
+        "fullName": "Larry Dorfman",
+        "firstName": "Larry",
+        "lastName": "Dorfman",
+        "roles": [
+          "Director"
+        ],
+        "city": "Atlanta",
+        "state": "GA"
+      },
+      {
+        "fullName": "Daniel Dorfman",
+        "firstName": "Daniel",
+        "lastName": "Dorfman",
+        "roles": [
+          "Director"
+        ],
+        "city": "Atlanta",
+        "state": "GA"
+      }
+    ],
+    "filingUrl": "https://www.sec.gov/Archives/edgar/data/2166827/000216682726000001/0002166827-26-000001-index.htm",
+    "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2166827/000216682726000001/primary_doc.xml",
+    "inferredDomain": "flipside38.com",
+    "securityPosture": null,
+    "scrapedAt": "2026-12-22T00:51:04.629Z"
+  },
+  {
+    "recordId": "formd:0002166634-26-000001",
+    "cik": "0002166634",
+    "accessionNumber": "0002166634-26-000001",
+    "formType": "D",
+    "isAmendment": false,
+    "filingDate": "2026-12-21",
+    "dateOfFirstSale": "2026-12-12",
+    "companyName": "Evolve Veterinary Care, Inc",
+    "entityType": "Corporation",
+    "yearOfIncorporation": null,
+    "street1": "4836 FOX HUNT TRL",
+    "city": "BOCA RATON",
+    "state": "FL",
+    "zipCode": "33487",
+    "issuerPhone": "+1-617-877-3518",
+    "industryGroupType": "Other Technology",
+    "isInvestmentFund": false,
+    "revenueRange": "No Revenues",
+    "exemptionsClaimed": [
+      "06b"
+    ],
+    "securityTypes": [
+      "Other"
+    ],
+    "totalOfferingAmountUsd": 150000,
+    "isIndefiniteOffering": false,
+    "totalAmountSoldUsd": 20000,
+    "totalRemainingUsd": 130000,
+    "minimumInvestmentUsd": null,
+    "totalInvestorsCount": 1,
+    "primaryExecutiveName": "Jay Katz",
+    "primaryExecutiveRole": "Executive Officer",
+    "executives": [
+      {
+        "fullName": "Jay Katz",
+        "firstName": "Jay",
+        "lastName": "Katz",
+        "roles": [
+          "Executive Officer"
+        ],
+        "city": "Boca Raton",
+        "state": "FL"
+      },
+      {
+        "fullName": "David Walker",
+        "firstName": "David",
+        "lastName": "Walker",
+        "roles": [
+          "Executive Officer"
+        ],
+        "city": "Boca Raton",
+        "state": "FL"
+      }
+    ],
+    "filingUrl": "https://www.sec.gov/Archives/edgar/data/2166634/000216663426000001/0002166634-26-000001-index.htm",
+    "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2166634/000216663426000001/primary_doc.xml",
+    "inferredDomain": "evolveveterinarycare.com",
+    "securityPosture": null,
+    "scrapedAt": "2026-12-22T00:51:05.129Z"
+  },
+  {
+    "recordId": "formd:0002166533-26-000001",
+    "cik": "0002166533",
+    "accessionNumber": "0002166533-26-000001",
+    "formType": "D",
+    "isAmendment": false,
+    "filingDate": "2026-12-21",
+    "dateOfFirstSale": "2026-12-10",
+    "companyName": "Gaingels Marble LLC",
+    "entityType": "Limited Liability Company",
+    "yearOfIncorporation": null,
+    "street1": "C/O GAINGELS MANAGEMENT LLC",
+    "city": "BURLINGTON",
+    "state": "VT",
+    "zipCode": "05401",
+    "issuerPhone": "+1-773-837-1889",
+    "industryGroupType": "Other",
+    "isInvestmentFund": false,
+    "revenueRange": "Decline to Disclose",
+    "exemptionsClaimed": [
+      "06b",
+      "3C",
+      "3C.1"
+    ],
+    "securityTypes": [
+      "Equity",
+      "Pooled Investment Fund Interest"
+    ],
+    "totalOfferingAmountUsd": 65067,
+    "isIndefiniteOffering": false,
+    "totalAmountSoldUsd": 65067,
+    "totalRemainingUsd": 0,
+    "minimumInvestmentUsd": null,
+    "totalInvestorsCount": 5,
+    "primaryExecutiveName": "Paul Grossinger",
+    "primaryExecutiveRole": "Executive Officer",
+    "executives": [
+      {
+        "fullName": "Paul Grossinger",
+        "firstName": "Paul",
+        "lastName": "Grossinger",
+        "roles": [
+          "Executive Officer"
+        ],
+        "city": "Burlington",
+        "state": "VT"
+      }
+    ],
+    "filingUrl": "https://www.sec.gov/Archives/edgar/data/2166533/000216653326000001/0002166533-26-000001-index.htm",
+    "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2166533/000216653326000001/primary_doc.xml",
+    "inferredDomain": "gaingelsmarble.com",
+    "securityPosture": null,
+    "scrapedAt": "2026-12-22T00:51:05.203Z"
+  },
+  {
+    "recordId": "formd:0002166304-26-000001",
+    "cik": "0002166304",
+    "accessionNumber": "0002166304-26-000001",
+    "formType": "D",
+    "isAmendment": false,
+    "filingDate": "2026-12-21",
+    "dateOfFirstSale": "2026-12-18",
+    "companyName": "Acretrader 301 LLC",
+    "entityType": "Limited Liability Company",
+    "yearOfIncorporation": null,
+    "street1": "112 WEST CENTER STREET",
+    "city": "FAYETTEVILLE",
+    "state": "AR",
+    "zipCode": "72701",
+    "issuerPhone": "+1-479-335-5660",
+    "industryGroupType": "Other Real Estate",
+    "isInvestmentFund": false,
+    "revenueRange": "No Revenues",
+    "exemptionsClaimed": [
+      "06c"
+    ],
+    "securityTypes": [
+      "Equity"
+    ],
+    "totalOfferingAmountUsd": 819000,
+    "isIndefiniteOffering": false,
+    "totalAmountSoldUsd": 819000,
+    "totalRemainingUsd": 0,
+    "minimumInvestmentUsd": null,
+    "totalInvestorsCount": 18,
+    "primaryExecutiveName": "ROBERT THOMAS MOORE",
+    "primaryExecutiveRole": "Executive Officer",
+    "executives": [
+      {
+        "fullName": "ROBERT THOMAS MOORE",
+        "firstName": "ROBERT",
+        "lastName": "MOORE",
+        "roles": [
+          "Executive Officer"
+        ],
+        "city": "FAYETTEVILLE",
+        "state": "AR"
+      }
+    ],
+    "filingUrl": "https://www.sec.gov/Archives/edgar/data/2166304/000216630426000001/0002166304-26-000001-index.htm",
+    "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2166304/000216630426000001/primary_doc.xml",
+    "inferredDomain": "acretrader301.com",
+    "securityPosture": null,
+    "scrapedAt": "2026-12-22T00:51:05.906Z"
+  }
+]

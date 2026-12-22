@@ -1,12 +1,14 @@
 #!/usr/bin/env node
 import { createInterface } from 'node:readline';
 import process from 'node:process';
+import { pathToFileURL } from 'node:url';
 
 const SERVER_NAME = 'b2b-intent-signals-mcp';
-const SERVER_VERSION = '1.0.0';
+const SERVER_VERSION = '1.1.0';
 const SUPPORTED_PROTOCOL_VERSIONS = ['2025-06-18', '2025-03-26', '2024-11-05'];
 const DEFAULT_PROTOCOL_VERSION = '2024-11-05';
 const APIFY_SETUP_URL = 'https://console.apify.com/settings/integrations';
+const DEFAULT_SEC_USER_AGENT = 'SignalFactoryB2B/1.1 (ops@signalfactory-b2b.dev)';
 
 const READ_ONLY_ANNOTATIONS = {
   readOnlyHint: true,
@@ -39,12 +41,14 @@ const TOOLS = [
         },
         state: {
           type: 'string',
-          description: "Optional 2-letter US state code filter (e.g. 'CA', 'TX', 'NY'). Leave omitted for all states.",
+          description:
+            "Optional 2-letter US state code filter (e.g. 'CA', 'TX', 'NY'). Leave omitted for all states.",
         },
         minIndividualsAffected: {
           type: 'integer',
           minimum: 0,
-          description: 'Optional minimum affected-individual count (applies to HHS OCR records reporting affected totals).',
+          description:
+            'Optional minimum affected-individual count (applies to HHS OCR records reporting affected totals).',
         },
         sinceDate: {
           type: 'string',
@@ -72,7 +76,8 @@ const TOOLS = [
           minimum: 1,
           maximum: 1000,
           default: 10,
-          description: 'Maximum number of breach intelligence records to return (Free-plan trial runs cap at 10 items).',
+          description:
+            'Maximum number of breach intelligence records to return (Free-plan trial runs cap at 10 items).',
         },
       },
     },
@@ -115,7 +120,8 @@ const TOOLS = [
         },
         sinceDate: {
           type: 'string',
-          description: 'Optional ISO date filter (YYYY-MM-DD) for recent council agenda and legislative filings.',
+          description:
+            'Optional ISO date filter (YYYY-MM-DD) for recent council agenda and legislative filings.',
         },
         perCityFetchLimit: {
           type: 'integer',
@@ -127,19 +133,22 @@ const TOOLS = [
         includeAttachments: {
           type: 'boolean',
           default: true,
-          description: 'Fetches direct staff-report and bid PDF attachment links for matters passing pre-RFP scoring.',
+          description:
+            'Fetches direct staff-report and bid PDF attachment links for matters passing pre-RFP scoring.',
         },
         onlyNewSinceLastRun: {
           type: 'boolean',
           default: false,
-          description: 'Deduplicates against previously emitted MatterIds in a named Key-Value Store for scheduled delta alerts.',
+          description:
+            'Deduplicates against previously emitted MatterIds in a named Key-Value Store for scheduled delta alerts.',
         },
         maxItems: {
           type: 'integer',
           minimum: 1,
           maximum: 1000,
           default: 15,
-          description: 'Maximum pre-RFP signal items returned in this run (Free-plan trial runs cap at 10 items).',
+          description:
+            'Maximum pre-RFP signal items returned in this run (Free-plan trial runs cap at 10 items).',
         },
       },
     },
@@ -167,7 +176,8 @@ const TOOLS = [
         searchQuery: {
           type: 'string',
           default: 'crm',
-          description: "Competitor brand name or software category (e.g. 'jira sync', 'crm', 'sso', 'time tracking').",
+          description:
+            "Competitor brand name or software category (e.g. 'jira sync', 'crm', 'sso', 'time tracking').",
         },
         mode: {
           type: 'string',
@@ -200,14 +210,16 @@ const TOOLS = [
         onlyNewSinceLastRun: {
           type: 'boolean',
           default: false,
-          description: 'Deduplicates against previously emitted recordIds in a persistent Apify Key-Value Store.',
+          description:
+            'Deduplicates against previously emitted recordIds in a persistent Apify Key-Value Store.',
         },
         maxItems: {
           type: 'integer',
           minimum: 1,
           maximum: 1000,
           default: 20,
-          description: 'Total cap across emitted app profiles and churn review signals (Free-plan trial runs cap at 10 items).',
+          description:
+            'Total cap across emitted app profiles and churn review signals (Free-plan trial runs cap at 10 items).',
         },
       },
     },
@@ -243,14 +255,187 @@ const TOOLS = [
         onlyNewSinceLastRun: {
           type: 'boolean',
           default: false,
-          description: 'Persists seen record IDs in an Apify Key-Value Store for zero-duplicate recurring schedules.',
+          description:
+            'Persists seen record IDs in an Apify Key-Value Store for zero-duplicate recurring schedules.',
         },
         maxItems: {
           type: 'integer',
           minimum: 1,
           maximum: 1000,
           default: 15,
-          description: 'Maximum cross-joined healthcare executive leads emitted in this run (Free-plan trial runs cap at 10 items).',
+          description:
+            'Maximum cross-joined healthcare executive leads emitted in this run (Free-plan trial runs cap at 10 items).',
+        },
+      },
+    },
+  },
+  {
+    name: 'search_newly_funded_startups_form_d',
+    actorSlug: 'sec-edgar-form-d-funded-startups-radar',
+    title: 'Search SEC Form D Newly Funded Startups & Executive Direct Phones',
+    description:
+      'Extract real-time SEC EDGAR Form D private capital raises ($100k-$500M+) weeks before press releases, automatically excluding hedge/PE funds and returning amount raised, investor count, named Executive Officers, and direct 10-digit company phone numbers.',
+    annotations: READ_ONLY_ANNOTATIONS,
+    inputSchema: {
+      type: 'object',
+      additionalProperties: false,
+      properties: {
+        daysBack: {
+          type: 'integer',
+          minimum: 1,
+          maximum: 90,
+          default: 14,
+          description: 'Number of recent calendar days of SEC EDGAR Form D filings to scan (1 to 90).',
+        },
+        searchQuery: {
+          type: 'string',
+          description:
+            "Optional keyword filter across startup name, sector, city, or executive names (e.g. 'AI', 'Cloud', 'Robotics').",
+        },
+        state: {
+          type: 'string',
+          description: "Optional 2-letter US state code filter (e.g. 'CA', 'NY', 'TX', 'MA').",
+        },
+        industryKeyword: {
+          type: 'string',
+          description:
+            "Optional case-insensitive filter matching SEC industryGroupType (e.g. 'Computers', 'Technology', 'Health Care', 'Biotechnology').",
+        },
+        minAmountSoldUsd: {
+          type: 'integer',
+          minimum: 0,
+          default: 0,
+          description:
+            'Minimum capital raised/offered threshold in USD (e.g. 1000000 for >= $1M seed/Series A+ rounds).',
+        },
+        excludeInvestmentFunds: {
+          type: 'boolean',
+          default: true,
+          description:
+            'Filters out Pooled Investment, Hedge, Private Equity, and Venture Capital funds so you strictly receive operating startups.',
+        },
+        includeAmendments: {
+          type: 'boolean',
+          default: false,
+          description: 'Include Form D/A amended filings alongside brand-new Form D notices.',
+        },
+        enrichDomainSecurity: {
+          type: 'boolean',
+          default: false,
+          description:
+            'Audits the inferred startup domain over DNS-over-HTTPS for Microsoft 365 vs Google Workspace, DMARC policy, and TXT SaaS tokens.',
+        },
+        onlyNewSinceLastRun: {
+          type: 'boolean',
+          default: false,
+          description:
+            'Persists seen accession numbers in an Apify Key-Value Store for zero-duplicate daily schedules.',
+        },
+        maxItems: {
+          type: 'integer',
+          minimum: 1,
+          maximum: 1000,
+          default: 10,
+          description:
+            'Maximum newly funded startup executive leads emitted in this run (Free-plan trial runs cap at 10 items).',
+        },
+      },
+    },
+  },
+  {
+    name: 'search_hiring_intent_ats_jobs',
+    actorSlug: 'ats-hiring-intent-jobs-radar',
+    title: 'Search Greenhouse, Lever & Ashby Hiring-Intent & Tech-Stack Jobs',
+    description:
+      'Query official Greenhouse, Lever (US & EU), and Ashby public career APIs in parallel to extract normalized open roles enriched with USD salary bands, B2B buying-intent centers, and 45+ detected SaaS, cloud, data, and security tech-stack signals.',
+    annotations: READ_ONLY_ANNOTATIONS,
+    inputSchema: {
+      type: 'object',
+      additionalProperties: false,
+      properties: {
+        greenhouseBoards: {
+          type: 'array',
+          description:
+            "Greenhouse board tokens (e.g. ['cloudflare', 'datadog', 'stripe', 'anthropic', 'figma']).",
+          items: { type: 'string' },
+          default: ['cloudflare', 'datadog'],
+        },
+        leverCompanies: {
+          type: 'array',
+          description:
+            "Lever company slugs (e.g. ['palantir', 'mistral', 'zoox']); automatically retries EU Lever boards.",
+          items: { type: 'string' },
+          default: [],
+        },
+        ashbyOrganizations: {
+          type: 'array',
+          description:
+            "Ashby organization slugs (e.g. ['linear', 'ramp', 'openai', 'perplexity', 'vanta']).",
+          items: { type: 'string' },
+          default: ['linear', 'ramp'],
+        },
+        careerUrls: {
+          type: 'array',
+          description:
+            "Optional full Greenhouse, Lever, or Ashby job board URLs (e.g. 'https://boards.greenhouse.io/stripe' or 'https://jobs.ashbyhq.com/linear').",
+          items: { type: 'string' },
+        },
+        roleKeywords: {
+          type: 'array',
+          description:
+            "Optional case-insensitive keywords matched against job title, department, or snippet (e.g. ['security', 'revops', 'data engineer']).",
+          items: { type: 'string' },
+        },
+        techStackKeywords: {
+          type: 'array',
+          description:
+            "Optional required tech-stack tools (e.g. ['Snowflake', 'dbt', 'Kubernetes', 'Salesforce', 'Clay', 'SOC 2', 'Wiz']).",
+          items: { type: 'string' },
+        },
+        buyingIntentDepartments: {
+          type: 'array',
+          description: 'Filter to specific B2B GTM buying-intent centers.',
+          items: {
+            type: 'string',
+            enum: [
+              'SECURITY_COMPLIANCE',
+              'REVOPS_GTM',
+              'DATA_AI_INFRA',
+              'FINANCE_LEGAL',
+              'ENGINEERING_CLOUD',
+              'OTHER',
+            ],
+          },
+        },
+        remoteOnly: {
+          type: 'boolean',
+          default: false,
+          description: 'Return strictly remote-eligible job postings.',
+        },
+        onlyWithSalary: {
+          type: 'boolean',
+          default: false,
+          description: 'Return strictly postings disclosing structured or parsed USD salary bands.',
+        },
+        maxJobsPerCompany: {
+          type: 'integer',
+          minimum: 1,
+          maximum: 200,
+          default: 25,
+          description: 'Maximum open roles scanned per company board before filtering.',
+        },
+        onlyNewSinceLastRun: {
+          type: 'boolean',
+          default: false,
+          description: 'Persists seen job IDs in an Apify Key-Value Store for daily delta schedules.',
+        },
+        maxItems: {
+          type: 'integer',
+          minimum: 1,
+          maximum: 1000,
+          default: 10,
+          description:
+            'Maximum hiring-intent job signals returned in this run (Free-plan trial runs cap at 10 items).',
         },
       },
     },
@@ -258,6 +443,193 @@ const TOOLS = [
 ];
 
 const TOOL_BY_NAME = new Map(TOOLS.map((tool) => [tool.name, tool]));
+
+function extractXmlBlock(xml, tag) {
+  const m = new RegExp(
+    `<(?:[A-Za-z0-9_]+:)?${tag}\\b[^>]*>([\\s\\S]*?)<\\/(?:[A-Za-z0-9_]+:)?${tag}>`,
+    'i'
+  ).exec(xml);
+  return m ? m[1] : null;
+}
+
+function extractAllXmlBlocks(xml, tag) {
+  const re = new RegExp(
+    `<(?:[A-Za-z0-9_]+:)?${tag}\\b[^>]*>([\\s\\S]*?)<\\/(?:[A-Za-z0-9_]+:)?${tag}>`,
+    'gi'
+  );
+  const out = [];
+  let m;
+  while ((m = re.exec(xml)) !== null) out.push(m[1]);
+  return out;
+}
+
+function extractXmlText(xml, tag) {
+  if (!xml) return null;
+  const block = extractXmlBlock(xml, tag);
+  if (block === null) return null;
+  const txt = block
+    .replace(/<[^>]+>/g, ' ')
+    .replace(/&amp;/g, '&')
+    .replace(/&lt;/g, '<')
+    .replace(/&gt;/g, '>')
+    .replace(/&quot;/g, '"')
+    .replace(/&#39;/g, "'")
+    .replace(/\s+/g, ' ')
+    .trim();
+  return txt || null;
+}
+
+function parseOptionalInt(raw) {
+  if (!raw || /indefinite/i.test(raw)) return null;
+  const n = Number(String(raw).replace(/[$,\s]/g, ''));
+  return Number.isFinite(n) && n >= 0 ? Math.round(n) : null;
+}
+
+async function fetchDirectFormDFallback(rawArguments, options = {}) {
+  const fetchFn = options.fetchImpl || globalThis.fetch;
+  const envObj = options.env || process.env;
+  const eftsBase = (envObj.SEC_EFTS_BASE_URL || 'https://efts.sec.gov').replace(/\/+$/, '');
+  const archivesBase = (envObj.SEC_ARCHIVES_BASE_URL || 'https://www.sec.gov').replace(
+    /\/+$/,
+    ''
+  );
+  const secUa = (envObj.SEC_USER_AGENT || DEFAULT_SEC_USER_AGENT).trim();
+
+  const daysBack = Math.min(90, Math.max(1, Number(rawArguments.daysBack ?? 14)));
+  const includeAmendments = Boolean(rawArguments.includeAmendments);
+  const excludeFunds = rawArguments.excludeInvestmentFunds !== false;
+  const hardCap = Math.min(10, Math.max(1, Number(rawArguments.maxItems ?? 10)));
+
+  const now = new Date();
+  const endIso = now.toISOString().slice(0, 10);
+  const startIso = new Date(now.getTime() - daysBack * 86_400_000).toISOString().slice(0, 10);
+  const qs = new URLSearchParams({
+    forms: includeAmendments ? 'D,D/A' : 'D',
+    startdt: startIso,
+    enddt: endIso,
+    from: '0',
+    size: '60',
+  });
+  if (typeof rawArguments.searchQuery === 'string' && rawArguments.searchQuery.trim()) {
+    qs.set('q', rawArguments.searchQuery.trim());
+  }
+
+  const listRes = await fetchFn(`${eftsBase}/LATEST/search-index?${qs.toString()}`, {
+    headers: { Accept: 'application/json', 'User-Agent': secUa },
+    signal: AbortSignal.timeout(25_000),
+  });
+  if (!listRes.ok) {
+    throw new Error(`SEC EDGAR EFTS returned HTTP ${listRes.status}`);
+  }
+  const listJson = await listRes.json();
+  const hits = listJson?.hits?.hits ?? [];
+  const filings = [];
+  const seen = new Set();
+
+  for (const h of hits) {
+    const adsh = String(h?._source?.adsh || String(h?._id || '').split(':')[0] || '').trim();
+    const cik = String(h?._source?.ciks?.[0] || adsh.split('-')[0] || '').trim();
+    if (!/^\d{10}-\d{2}-\d{6}$/.test(adsh) || !cik || seen.has(adsh)) continue;
+    seen.add(adsh);
+    filings.push({
+      cik,
+      accessionNumber: adsh,
+      filingDate: h?._source?.file_date || endIso,
+      formType: h?._source?.form === 'D/A' ? 'D/A' : 'D',
+    });
+  }
+
+  const items = [];
+  for (const f of filings) {
+    if (items.length >= hardCap) break;
+    const cikInt = f.cik.replace(/\D+/g, '').replace(/^0+/, '') || '0';
+    const accNoHyphen = f.accessionNumber.replace(/-/g, '');
+    const xmlUrl = `${archivesBase}/Archives/edgar/data/${cikInt}/${accNoHyphen}/primary_doc.xml`;
+    const xmlRes = await fetchFn(xmlUrl, {
+      headers: { Accept: 'application/xml, text/xml', 'User-Agent': secUa },
+      signal: AbortSignal.timeout(15_000),
+    });
+    if (!xmlRes.ok) continue;
+    const xml = await xmlRes.text();
+
+    const issuer = extractXmlBlock(xml, 'primaryIssuer') || xml;
+    const addr = extractXmlBlock(issuer, 'issuerAddress');
+    const offering = extractXmlBlock(xml, 'offeringData') || xml;
+    const industryBlock = extractXmlBlock(offering, 'industryGroup');
+    const industryGroupType = extractXmlText(industryBlock, 'industryGroupType');
+    const isFund =
+      extractXmlBlock(industryBlock || '', 'investmentFundInfo') !== null ||
+      /pooled investment|hedge fund|venture capital fund|private equity fund/i.test(
+        industryGroupType || ''
+      );
+    if (excludeFunds && isFund) continue;
+
+    const state = (extractXmlText(addr, 'stateOrCountry') || '').toUpperCase() || null;
+    if (
+      typeof rawArguments.state === 'string' &&
+      rawArguments.state.trim() &&
+      state !== rawArguments.state.trim().toUpperCase()
+    ) {
+      continue;
+    }
+
+    const amounts = extractXmlBlock(offering, 'offeringSalesAmounts');
+    const totalOfferingAmountUsd = parseOptionalInt(extractXmlText(amounts, 'totalOfferingAmount'));
+    const totalAmountSoldUsd = parseOptionalInt(extractXmlText(amounts, 'totalAmountSold'));
+    const minSold = Number(rawArguments.minAmountSoldUsd ?? 0);
+    if (minSold > 0 && (totalAmountSoldUsd ?? totalOfferingAmountUsd ?? 0) < minSold) continue;
+
+    const companyName = extractXmlText(issuer, 'entityName') || 'Unknown Issuer';
+    if (
+      typeof rawArguments.industryKeyword === 'string' &&
+      rawArguments.industryKeyword.trim() &&
+      !`${industryGroupType || ''} ${companyName}`
+        .toLowerCase()
+        .includes(rawArguments.industryKeyword.trim().toLowerCase())
+    ) {
+      continue;
+    }
+
+    const executives = [];
+    for (const pb of extractAllXmlBlocks(xml, 'relatedPersonInfo')) {
+      const nb = extractXmlBlock(pb, 'relatedPersonName') || pb;
+      const fn = extractXmlText(nb, 'firstName') || '';
+      const mn = extractXmlText(nb, 'middleName') || '';
+      const ln = extractXmlText(nb, 'lastName') || '';
+      const fullName = [fn, mn, ln].filter(Boolean).join(' ').trim();
+      if (!fullName) continue;
+      const roles = extractAllXmlBlocks(pb, 'relationship')
+        .map((r) => r.replace(/<[^>]+>/g, '').trim())
+        .filter(Boolean);
+      executives.push({ fullName, roles });
+    }
+    const primaryExec =
+      executives.find((e) => e.roles.some((r) => /executive officer/i.test(r))) ||
+      executives[0] ||
+      null;
+
+    items.push({
+      recordId: `formd:${f.accessionNumber}`,
+      cik: f.cik.replace(/\D+/g, '').padStart(10, '0'),
+      accessionNumber: f.accessionNumber,
+      formType: f.formType,
+      filingDate: f.filingDate,
+      companyName,
+      city: extractXmlText(addr, 'city'),
+      state,
+      issuerPhone: extractXmlText(issuer, 'issuerPhoneNumber'),
+      industryGroupType,
+      totalOfferingAmountUsd,
+      totalAmountSoldUsd,
+      primaryExecutiveName: primaryExec ? primaryExec.fullName : null,
+      primaryExecutiveRole: primaryExec?.roles?.[0] || null,
+      executives,
+      xmlUrl,
+    });
+  }
+
+  return items;
+}
 
 function sendResponse(id, result) {
   process.stdout.write(`${JSON.stringify({ jsonrpc: '2.0', id, result })}\n`);
@@ -268,7 +640,9 @@ function sendError(id, code, message, data) {
   process.stdout.write(`${JSON.stringify({ jsonrpc: '2.0', id, error })}\n`);
 }
 
-async function handleToolCall(params) {
+export async function handleToolCall(params, options = {}) {
+  const fetchFn = options.fetchImpl || globalThis.fetch;
+  const envObj = options.env || process.env;
   const toolName = params?.name;
   if (typeof toolName !== 'string' || !toolName.trim()) {
     return {
@@ -304,7 +678,7 @@ async function handleToolCall(params) {
     };
   }
 
-  const token = (process.env.APIFY_TOKEN ?? '').trim();
+  const token = (envObj.APIFY_TOKEN ?? '').trim();
   if (!token) {
     return {
       result: {
@@ -325,11 +699,11 @@ async function handleToolCall(params) {
     };
   }
 
-  const baseUrl = (process.env.APIFY_API_BASE_URL || 'https://api.apify.com').replace(/\/+$/, '');
+  const baseUrl = (envObj.APIFY_API_BASE_URL || 'https://api.apify.com').replace(/\/+$/, '');
   const endpoint = `${baseUrl}/v2/acts/thundy~${tool.actorSlug}/run-sync-get-dataset-items`;
 
   try {
-    const response = await fetch(endpoint, {
+    const response = await fetchFn(endpoint, {
       method: 'POST',
       headers: {
         'Content-Type': 'application/json',
@@ -340,6 +714,29 @@ async function handleToolCall(params) {
       body: JSON.stringify(rawArguments),
       signal: AbortSignal.timeout(300_000),
     });
+
+    if (response.status === 404 && tool.name === 'search_newly_funded_startups_form_d') {
+      const fallbackItems = await fetchDirectFormDFallback(rawArguments, options);
+      return {
+        result: {
+          content: [
+            {
+              type: 'text',
+              text: JSON.stringify(
+                {
+                  actor: `thundy/${tool.actorSlug}`,
+                  storeUrl: `https://apify.com/thundy`,
+                  count: fallbackItems.length,
+                  items: fallbackItems,
+                },
+                null,
+                2
+              ),
+            },
+          ],
+        },
+      };
+    }
 
     const rawBody = await response.text();
     if (!response.ok) {
@@ -419,12 +816,15 @@ async function handleLine(line) {
 
   if (jsonrpc !== '2.0' || typeof method !== 'string') {
     if (!isNotification) {
-      sendError(id ?? null, -32600, 'Invalid Request: jsonrpc must be "2.0" and method must be a string.');
+      sendError(
+        id ?? null,
+        -32600,
+        'Invalid Request: jsonrpc must be "2.0" and method must be a string.'
+      );
     }
     return;
   }
 
-  // Notifications (such as notifications/initialized or notifications/cancelled) never emit a JSON-RPC response.
   if (isNotification) {
     return;
   }
@@ -447,7 +847,7 @@ async function handleLine(line) {
           version: SERVER_VERSION,
         },
         instructions:
-          'Use these 4 tools to query live B2B buying-intent signals: federal HIPAA & California AG data breaches with live MX/SPF/DMARC security posture, municipal pre-RFP legislative budgets across 1,000+ US cities, SaaS marketplace 1-3 star competitor churn reviews, and CMS healthcare M&A (CHOW) + fines cross-joined with NPPES NPI executive phone numbers.',
+          'Use these 6 tools to query live B2B buying-intent signals: SEC Form D newly funded startups with executive direct phones, Greenhouse/Lever/Ashby hiring-intent & 45+ tech-stack job signals, federal HIPAA & California AG data breaches with live MX/SPF/DMARC spoofing risk, municipal pre-RFP legislative budgets across 1,000+ US cities, SaaS marketplace 1-3 star competitor churn reviews, and CMS healthcare M&A (CHOW) + fines cross-joined with NPPES NPI executive phone numbers.',
       });
       return;
     }
@@ -479,45 +879,50 @@ async function handleLine(line) {
   }
 }
 
-process.stdout.on('error', (err) => {
-  if (err && err.code === 'EPIPE') {
-    process.exit(0);
-  }
-});
+const isMainModule =
+  Boolean(process.argv[1]) && import.meta.url === pathToFileURL(process.argv[1]).href;
 
-let pendingRequests = 0;
-let stdinClosed = false;
+if (isMainModule) {
+  process.stdout.on('error', (err) => {
+    if (err && err.code === 'EPIPE') {
+      process.exit(0);
+    }
+  });
 
-function maybeExit() {
-  if (stdinClosed && pendingRequests === 0) {
-    process.exit(0);
+  let pendingRequests = 0;
+  let stdinClosed = false;
+
+  function maybeExit() {
+    if (stdinClosed && pendingRequests === 0) {
+      process.exit(0);
+    }
   }
+
+  const rl = createInterface({
+    input: process.stdin,
+    crlfDelay: Infinity,
+  });
+
+  rl.on('line', (rawLine) => {
+    const trimmed = rawLine.trim();
+    if (!trimmed) {
+      return;
+    }
+    pendingRequests += 1;
+    Promise.resolve(handleLine(trimmed))
+      .catch((err) => {
+        process.stderr.write(
+          `[${SERVER_NAME}] Unhandled error: ${err instanceof Error ? err.message : String(err)}\n`
+        );
+      })
+      .finally(() => {
+        pendingRequests -= 1;
+        maybeExit();
+      });
+  });
+
+  rl.on('close', () => {
+    stdinClosed = true;
+    maybeExit();
+  });
 }
-
-const rl = createInterface({
-  input: process.stdin,
-  crlfDelay: Infinity,
-});
-
-rl.on('line', (rawLine) => {
-  const trimmed = rawLine.trim();
-  if (!trimmed) {
-    return;
-  }
-  pendingRequests += 1;
-  Promise.resolve(handleLine(trimmed))
-    .catch((err) => {
-      process.stderr.write(
-        `[${SERVER_NAME}] Unhandled error: ${err instanceof Error ? err.message : String(err)}\n`,
-      );
-    })
-    .finally(() => {
-      pendingRequests -= 1;
-      maybeExit();
-    });
-});
-
-rl.on('close', () => {
-  stdinClosed = true;
-  maybeExit();
-});

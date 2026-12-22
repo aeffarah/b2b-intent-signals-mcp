@@ -1,9 +1,9 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.aeffarah/b2b-intent-signals-mcp",
-  "title": "B2B Buying-Intent Signals (HIPAA, Pre-RFP, Churn & CMS M&A)",
-  "description": "Real-time HIPAA breach + DMARC, municipal pre-RFP, SaaS churn, and CMS M&A NPI phone leads.",
-  "version": "1.0.0",
+  "title": "B2B Buying-Intent Signals (Funding, Hiring, Breaches, Pre-RFP & M&A)",
+  "description": "SEC Form D startups, multi-ATS jobs, HIPAA breaches + DMARC, CMS M&A phones, pre-RFP & SaaS churn.",
+  "version": "1.1.0",
   "websiteUrl": "https://apify.com/thundy",
   "repository": {
     "url": "https://github.com/aeffarah/b2b-intent-signals-mcp",
@@ -12,7 +12,7 @@
   "remotes": [
     {
       "type": "streamable-http",
-      "url": "https://mcp.apify.com?tools=thundy/hipaa-breach-security-radar,thundy/legistar-prerfp-municipal-radar,thundy/saas-marketplace-churn-radar,thundy/cms-healthcare-ma-npi-radar",
+      "url": "https://mcp.apify.com?tools=thundy/ats-hiring-intent-jobs-radar,thundy/hipaa-breach-security-radar,thundy/legistar-prerfp-municipal-radar,thundy/saas-marketplace-churn-radar,thundy/cms-healthcare-ma-npi-radar,thundy/sec-edgar-form-d-funded-startups-radar",
       "headers": [
         {
           "name": "Authorization",

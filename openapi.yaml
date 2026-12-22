@@ -1,0 +1,250 @@
+openapi: 3.1.0
+info:
+  title: B2B Buying-Intent Signals API (6-Pillar GTM & RevOps Suite)
+  version: 1.1.0
+  description: >
+    Synchronous HTTP JSON endpoints for Custom GPT Actions, Dify, Relevance AI,
+    CrewAI, Clay.com, and n8n exposing six real-time B2B buying-intent radars:
+    (1) Greenhouse, Lever & Ashby Hiring-Intent & 45+ Tech-Stack Jobs,
+    (2) SEC EDGAR Form D Newly Funded Startups + Executive Direct Phones,
+    (3) Federal HHS HIPAA & California AG Data Breaches + Live DNS/DMARC Posture,
+    (4) CMS Hospital & Nursing Home M&A (CHOW) & Fines + NPPES NPI Executive Phones,
+    (5) Granicus Legistar Municipal Pre-RFP Budgets across 1,000+ US Cities, and
+    (6) Atlassian, Salesforce AppExchange, WordPress & VS Code 1-3 Star Churn Reviews.
+servers:
+  - url: https://api.apify.com
+    description: Apify Production Synchronous Dataset Gateway
+security:
+  - ApifyBearerAuth: []
+components:
+  securitySchemes:
+    ApifyBearerAuth:
+      type: http
+      scheme: bearer
+      description: Free or paid Apify API token from https://console.apify.com/settings/integrations
+paths:
+  /v2/acts/thundy~ats-hiring-intent-jobs-radar/run-sync-get-dataset-items:
+    post:
+      operationId: searchHiringIntentAtsJobs
+      summary: Search Greenhouse, Lever & Ashby Hiring-Intent & Tech-Stack Jobs
+      description: Queries official Greenhouse, Lever (US & EU), and Ashby job board APIs in parallel with USD salary normalization, GTM buying-intent classification, and 45+ detected SaaS/cloud tech-stack tags.
+      requestBody:
+        required: false
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                greenhouseBoards:
+                  type: array
+                  items: { type: string }
+                leverCompanies:
+                  type: array
+                  items: { type: string }
+                ashbyOrganizations:
+                  type: array
+                  items: { type: string }
+                careerUrls:
+                  type: array
+                  items: { type: string }
+                roleKeywords:
+                  type: array
+                  items: { type: string }
+                techStackKeywords:
+                  type: array
+                  items: { type: string }
+                buyingIntentDepartments:
+                  type: array
+                  items:
+                    type: string
+                    enum: [SECURITY_COMPLIANCE, REVOPS_GTM, DATA_AI_INFRA, FINANCE_LEGAL, ENGINEERING_CLOUD, OTHER]
+                remoteOnly:
+                  type: boolean
+                onlyWithSalary:
+                  type: boolean
+                onlyNewSinceLastRun:
+                  type: boolean
+                maxItems:
+                  type: integer
+                  default: 10
+      responses:
+        '201':
+          description: Array of normalized multi-ATS hiring-intent job signal objects.
+  /v2/acts/thundy~sec-edgar-form-d-funded-startups-radar/run-sync-get-dataset-items:
+    post:
+      operationId: searchNewlyFundedStartupsFormD
+      summary: Search SEC Form D Newly Funded Startups & Executive Direct Phones
+      description: Extracts official U.S. SEC EDGAR Form D private capital raises (excluding hedge/PE funds by default) with amount raised, investor count, named Executive Officers, and direct 10-digit company phone numbers.
+      requestBody:
+        required: false
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                daysBack:
+                  type: integer
+                  default: 14
+                searchQuery:
+                  type: string
+                state:
+                  type: string
+                industryKeyword:
+                  type: string
+                minAmountSoldUsd:
+                  type: integer
+                excludeInvestmentFunds:
+                  type: boolean
+                  default: true
+                includeAmendments:
+                  type: boolean
+                  default: false
+                enrichDomainSecurity:
+                  type: boolean
+                  default: false
+                onlyNewSinceLastRun:
+                  type: boolean
+                  default: false
+                maxItems:
+                  type: integer
+                  default: 10
+      responses:
+        '201':
+          description: Array of structured SEC Form D newly funded startup executive lead objects.
+  /v2/acts/thundy~hipaa-breach-security-radar/run-sync-get-dataset-items:
+    post:
+      operationId: searchHipaaAndStateBreaches
+      summary: Search HHS HIPAA & California AG Data Breaches + Live DMARC Security Posture
+      description: Extracts federal HHS OCR HIPAA (>=500 affected) and California Attorney General breach filings enriched via DNS-over-HTTPS with MX, SPF, DMARC spoofingRisk, and securityGapScore.
+      requestBody:
+        required: false
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                sources:
+                  type: array
+                  items:
+                    type: string
+                    enum: [HHS_OCR, CA_AG]
+                state:
+                  type: string
+                minIndividualsAffected:
+                  type: integer
+                sinceDate:
+                  type: string
+                searchQuery:
+                  type: string
+                enrichDomainSecurity:
+                  type: boolean
+                  default: true
+                onlyNewSinceLastRun:
+                  type: boolean
+                  default: false
+                maxItems:
+                  type: integer
+                  default: 10
+      responses:
+        '201':
+          description: Array of breach disclosure records enriched with live DNS email-security posture.
+  /v2/acts/thundy~cms-healthcare-ma-npi-radar/run-sync-get-dataset-items:
+    post:
+      operationId: searchHealthcareMaAndNpiExecutives
+      summary: Search CMS Healthcare M&A (CHOW), Fines & NPPES NPI Executive Direct Phones
+      description: Cross-joins federal CMS Hospital and Skilled Nursing Change of Ownership (CHOW) filings and Civil Monetary Penalties with NPPES NPI v2.1 Authorized Official names, titles, and direct phone numbers.
+      requestBody:
+        required: false
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                signalTypes:
+                  type: array
+                  items:
+                    type: string
+                    enum: [SNF_CHOW, HOSPITAL_CHOW, NURSING_HOME_PENALTIES]
+                state:
+                  type: string
+                sinceDate:
+                  type: string
+                onlyNewSinceLastRun:
+                  type: boolean
+                  default: false
+                maxItems:
+                  type: integer
+                  default: 10
+      responses:
+        '201':
+          description: Array of cross-joined CMS healthcare M&A and penalty executive contact leads.
+  /v2/acts/thundy~legistar-prerfp-municipal-radar/run-sync-get-dataset-items:
+    post:
+      operationId: searchMunicipalPreRfpContracts
+      summary: Search Municipal & City Council Pre-RFP Government Contract Budgets
+      description: Monitors Granicus Legistar city council agendas, ordinances, and capital appropriations across 1,000+ US municipalities with 0-100 preRfpScore, extracted dollar ceilings, and staff-report PDFs.
+      requestBody:
+        required: false
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                cities:
+                  type: array
+                  items: { type: string }
+                keywords:
+                  type: array
+                  items: { type: string }
+                minPreRfpScore:
+                  type: integer
+                  default: 20
+                sinceDate:
+                  type: string
+                includeAttachments:
+                  type: boolean
+                  default: true
+                onlyNewSinceLastRun:
+                  type: boolean
+                  default: false
+                maxItems:
+                  type: integer
+                  default: 10
+      responses:
+        '201':
+          description: Array of scored pre-RFP municipal legislative signal objects.
+  /v2/acts/thundy~saas-marketplace-churn-radar/run-sync-get-dataset-items:
+    post:
+      operationId: searchSaasCompetitorChurnReviews
+      summary: Search Atlassian, AppExchange, WordPress & VS Code Competitor Churn Reviews
+      description: Extracts vendor install metrics and 1-to-3 star churn-intent reviews classified by pricing, bug, support, and competitor-switching drivers.
+      requestBody:
+        required: false
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                marketplaces:
+                  type: array
+                  items:
+                    type: string
+                    enum: [ATLASSIAN, SALESFORCE_APPEXCHANGE, WORDPRESS, VSCODE]
+                searchQuery:
+                  type: string
+                  default: crm
+                mode:
+                  type: string
+                  enum: [APPS_AND_CHURN_REVIEWS, APPS_ONLY]
+                maxRatingForChurn:
+                  type: integer
+                  default: 3
+                onlyNewSinceLastRun:
+                  type: boolean
+                  default: false
+                maxItems:
+                  type: integer
+                  default: 10
+      responses:
+        '201':
+          description: Array of SaaS marketplace app profiles and churn-classified review signal objects.

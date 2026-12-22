@@ -1,0 +1,72 @@
+name: Refresh Daily Live B2B Signal Preview
+
+on:
+  schedule:
+    - cron: '45 12 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  refresh-preview:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Refresh LATEST_SIGNALS.md when APIFY_TOKEN is configured
+        env:
+          APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
+        run: |
+          if [ -z "$APIFY_TOKEN" ]; then
+            echo "APIFY_TOKEN secret not configured on public repo; keeping existing LATEST_SIGNALS.md snapshot."
+            exit 0
+          fi
+          node -e '
+            const fs = require("node:fs");
+            (async () => {
+              const tok = process.env.APIFY_TOKEN;
+              const post = async (slug, body) => {
+                const r = await fetch(`https://api.apify.com/v2/acts/thundy~${slug}/run-sync-get-dataset-items`, {
+                  method: "POST",
+                  headers: { "content-type": "application/json", authorization: `Bearer ${tok}` },
+                  body: JSON.stringify(body),
+                });
+                return r.ok ? r.json() : [];
+              };
+              const jobs = await post("ats-hiring-intent-jobs-radar", { maxItems: 5 });
+              const breaches = await post("hipaa-breach-security-radar", { maxItems: 5, enrichDomainSecurity: true });
+              if (jobs.length === 0 && breaches.length === 0) process.exit(0);
+              const ts = new Date().toISOString().slice(0, 10);
+              const lines = [
+                "# Live B2B Buying-Intent Signals Preview",
+                "",
+                `Last Refreshed: \`${ts}\` — Full historical & delta APIs on [Apify Store (\`thundy\`)](https://apify.com/thundy).`,
+                "",
+                "## Latest Multi-ATS Tech-Stack & Hiring Signals (`thundy/ats-hiring-intent-jobs-radar`)",
+                "",
+                "| Company | Role | Buying Center | Detected Tech Stack | Salary Range |",
+                "|---|---|---|---|---|",
+                ...jobs.slice(0, 5).map(j => `| ${j.companyName} | ${j.title} | \`${j.buyingIntentDepartment}\` | ${(j.detectedTechStack || []).slice(0, 5).join(", ") || "—"} | ${j.salaryMinUsd ? "$" + j.salaryMinUsd.toLocaleString() + "–$" + (j.salaryMaxUsd || j.salaryMinUsd).toLocaleString() : "Unlisted"} |`),
+                "",
+                "## Latest HIPAA & State AG Breach + DMARC Signals (`thundy/hipaa-breach-security-radar`)",
+                "",
+                "| Entity | Source | State | Submitted | DMARC Policy | Spoofing Risk |",
+                "|---|---|---|---|---|---|",
+                ...breaches.slice(0, 5).map(b => `| ${b.entityName} | \`${b.source}\` | ${b.state || "US"} | ${b.breachSubmittedDate || "—"} | \`${b.securityPosture?.dmarcPolicy || "missing"}\` | **${b.securityPosture?.spoofingRisk || "HIGH"}** |`),
+                ""
+              ];
+              fs.writeFileSync("LATEST_SIGNALS.md", lines.join("\n"));
+            })();
+          '
+          if [ -n "$(git status --porcelain LATEST_SIGNALS.md)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add LATEST_SIGNALS.md
+            git commit -m "chore(samples): refresh daily live B2B intent signal snapshot [skip ci]"
+            git push origin main
+          fi
